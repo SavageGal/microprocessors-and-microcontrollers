@@ -1,0 +1,75 @@
+{
+ "kind": "timeline",
+ "title": "The order of the work, in eleven steps",
+ "events": [
+  {
+   "date": "Step 1",
+   "title": "Set the limits",
+   "text": "The team decides which programs matter, how much power and silicon the chip may use, and when it must sell. The usual starting point is a program’s running time, which has three factors: instruction count, clock cycles per instruction and the length of a cycle. The compiler and the instruction set settle most of the first. AMD’s stated aim for its first Zen core was 40% more instructions in each clock cycle than the generation before. The steps give the order, not the time each one takes, and a late step can send the work back.",
+   "picture": "../visuals/04-lesson-running-time.svg",
+   "source": "https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/pipelining.html"
+  },
+  {
+   "date": "Step 2",
+   "title": "Choose the instruction set",
+   "text": "The instruction set is the contract with software. Many different chips can sit behind one such contract, as the RISC-V manual says of its own. A team can license a finished core, license the instruction set and design its own core, or build on an open instruction set.",
+   "picture": "../visuals/04-lesson-contract.svg",
+   "source": "https://docs.riscv.org/reference/isa/v20260120/unpriv/intro.html"
+  },
+  {
+   "date": "Step 3",
+   "title": "Compare ideas on a model",
+   "text": "Architects first test ideas on a simulator, a program that imitates the planned machine and counts its clock cycles. The price is speed. In one set of tests, the gem5 simulator ran about 29,000 times slower than the real machine.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2011.04567"
+  },
+  {
+   "date": "Step 4",
+   "title": "Write the design as code",
+   "text": "The chosen design is written as register-transfer level (RTL) code. It says what each register will hold next, and which logic works that out from other registers.",
+   "picture": "../visuals/04-lesson-rtl.svg",
+   "source": "https://ewhansen.host.dartmouth.edu/engs31book/section-datapath-RTL.html"
+  },
+  {
+   "date": "Step 5",
+   "title": "Try to prove the code wrong",
+   "text": "This can take more people than writing the code. In 2022 a survey by Siemens, which sells verification tools, and Wilson Research Group found that some processor projects have five verification engineers for each designer.",
+   "source": "https://blogs.sw.siemens.com/verificationhorizons/2022/12/12/part-8-the-2022-wilson-research-group-functional-verification-study/"
+  },
+  {
+   "date": "Step 6",
+   "title": "Turn the code into logic cells",
+   "text": "Software picks small logic blocks, called cells, that together do what the RTL says. This is synthesis, and its result is called the netlist. The tools work to limits that the designers set, such as the clock period.",
+   "source": "https://openlane2.readthedocs.io/en/latest/getting_started/newcomers/index.html"
+  },
+  {
+   "date": "Step 7",
+   "title": "Lay out the chip",
+   "text": "Software sets the chip’s area, its outside connections and its power wiring. It then finds a spot for every cell, evens out the clock’s arrival and draws the wires in the metal layers (the wiring above the transistors). The way back: The team of BOOM, an open-source core, worked from trial layouts and then changed the internal design for its second version.",
+   "source": "https://openroad.readthedocs.io/en/latest/main/README.html"
+  },
+  {
+   "date": "Step 8",
+   "title": "Sign off",
+   "text": "The last check before manufacture asks several questions. Two of them: Does any shape break a rule of the foundry (a company that makes chips that others designed)? Is the drawing still the circuit in the netlist?",
+   "source": "https://openlane2.readthedocs.io/en/latest/getting_started/newcomers/index.html"
+  },
+  {
+   "date": "Step 9",
+   "title": "Tape out",
+   "text": "Tape-out is the hand-over of the finished design files. From them the foundry makes its masks. A mask works rather like the negative of a photograph: chips are copied from it.",
+   "source": "https://newsletter.semianalysis.com/p/the-eda-primer-from-rtl-to-silicon"
+  },
+  {
+   "date": "Step 10",
+   "title": "Bring up the first samples",
+   "text": "Bring-up is the work of getting the samples to run, and they show what was missed. Debugging them is hard, because little of the inside can be watched. The way back: In the 2026 Siemens and Wilson survey of custom chips in general, a second attempt or more was the normal case. Only 5% of the projects reported success with first silicon, the first samples. Harry Foster of Siemens says that this figure should not be taken at face value. Making a chip again with at least some new masks is called a respin.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1907.12901"
+  },
+  {
+   "date": "Step 11",
+   "title": "Repair it, or publish the fault",
+   "text": "A revised version of the chip is called a stepping. Some repairs change the wiring alone. Faults that remain are published as errata. For some faults in Arm’s own processors, the Linux documentation describes a workaround in software.",
+   "source": "https://docs.kernel.org/arch/arm64/silicon-errata.html"
+  }
+ ]
+}

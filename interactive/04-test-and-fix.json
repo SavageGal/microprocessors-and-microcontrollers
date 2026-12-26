@@ -1,0 +1,120 @@
+{
+ "kind": "flow",
+ "title": "Test, fix and test again before tape-out",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Write or change the design code",
+   "text": "The code is at register-transfer level, or RTL.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Check the code",
+   "text": "Three methods share the work: simulation, formal proof and emulation.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Is the team’s bar met?",
+   "text": "For Pete Hardee of Cadence, the bar is a coverage target that has been met, with no check still failing. Checking is never entirely finished: Sean Safarpour of Synopsys calls complete verification “a myth”. A guess: what is missing decides which way back to take.",
+   "next": [
+    {
+     "to": "d",
+     "label": "Yes"
+    },
+    {
+     "to": "a",
+     "label": "No, a check still fails"
+    },
+    {
+     "to": "b",
+     "label": "No, too little is covered"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Synthesis",
+   "text": "Software picks small logic blocks, called cells. The result is the netlist.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Layout",
+   "text": "Software places the cells and draws the wires.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Does every path meet its timing limits?",
+   "text": "Data that arrives too late breaks the setup limit. Data that changes too early breaks the hold limit.",
+   "next": [
+    {
+     "to": "i",
+     "label": "Yes"
+    },
+    {
+     "to": "g",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Are small repairs enough?",
+   "text": "Examples are a cell of another size or an added buffer.",
+   "next": [
+    {
+     "to": "f",
+     "label": "Yes, repair and look again"
+    },
+    {
+     "to": "h",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Change the internal design",
+   "text": "BOOM’s second version was such a case. Its cycle after layout fell from 65 to 50 standard inverter delays. The bill was up to 20% fewer instructions per clock.",
+   "next": [
+    {
+     "to": "a"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "Sign-off",
+   "text": "The last check before manufacture. Would heat or a low supply, within the chip’s stated limits, make any path late? Does any shape break a rule of the foundry (a company that makes chips that others designed)? Is the drawing still the circuit in the netlist? Is too much voltage lost on the way to the cells? The chart does not show what happens after a bad answer.",
+   "next": [
+    {
+     "to": "j"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "title": "Tape-out",
+   "text": "The finished design files are handed over, and the foundry makes its masks from them. Chips are copied from a mask, rather like a photograph from its negative."
+  }
+ ]
+}

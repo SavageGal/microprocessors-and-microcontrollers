@@ -1,0 +1,139 @@
+{
+ "kind": "flow",
+ "title": "Five questions to ask about a part, with examples as of December 2026",
+ "steps": [
+  {
+   "id": "a",
+   "title": "1. How far along is the part?",
+   "text": "Look for the maker’s own word and its date. The order of the five questions is only for reading. The chart recommends no maker and no part.",
+   "next": [
+    {
+     "to": "b",
+     "label": "Announced, sampling or preproduction"
+    },
+    {
+     "to": "c",
+     "label": "Active, in production or on sale"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Treat the date as a plan",
+   "text": "The analyst firm ABI Research expected NXP’s MCX A5 to become available in the last quarter of 2026. On December 24 NXP’s own page still marked it as preproduction.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "2. Is a delivery date known for this exact part?",
+   "text": "Published delivery times describe whole groups of parts at one seller, so a given chip can differ.",
+   "next": [
+    {
+     "to": "e",
+     "label": "Yes"
+    },
+    {
+     "to": "d",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Allow for a wait",
+   "text": "The distributor Avnet Silica put every class of microcontroller at 26 weeks or more, in a report of August 2026. Such figures change.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "3. Does the maker promise years of supply for it?",
+   "next": [
+    {
+     "to": "f",
+     "label": "Yes"
+    },
+    {
+     "to": "g",
+     "label": "No, or not clear"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Read when the years start and what can end them",
+   "text": "NXP counts from launch, and its promise may change after 12 months without substantial orders. ST promises 10 years for STM32 parts in its program, and renews that each year while a part stays in it.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "See what the maker says instead",
+   "text": "For all of TI’s products together, no fixed number of years was found. TI says that a life of 10 to 15 years is usual, and a longer one common.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "4. Does the product need software that may run on one maker’s chips only?",
+   "text": "Look in the software’s license. A public copy of one from ST, in its 2018 version, allowed the software only on or with an ST device. Newer versions could not be read, so check the current text.",
+   "next": [
+    {
+     "to": "i",
+     "label": "Yes"
+    },
+    {
+     "to": "j",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "Changing maker will probably cost more",
+   "text": "This is a guess: the cost is highest where a product leans on such code.",
+   "next": [
+    {
+     "to": "j"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "title": "5. Do the maker’s chips come from more than one place?",
+   "next": [
+    {
+     "to": "k",
+     "label": "Yes"
+    },
+    {
+     "to": "l",
+     "label": "No, or not known"
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "title": "Check which parts this is true of",
+   "text": "Since March 2026 some STM32 chips for customers in China have been made from wafers of the Chinese foundry Huahong. In March only the first models of the STM32H7 series were being mass-produced there. ST says that buyers in China now have two sources of supply."
+  },
+  {
+   "id": "l",
+   "title": "Supply may hang on one place",
+   "text": "An example of what can follow: some older NXP products made in Chandler, Arizona, are to be dropped because the site is being sold. Customers can place last orders until August 6, 2027."
+  }
+ ]
+}

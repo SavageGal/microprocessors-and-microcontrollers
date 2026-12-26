@@ -1,0 +1,144 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: microcontroller architecture",
+ "cards": [
+  {
+   "front": "What does a microcontroller carry beside the processor?",
+   "back": "Its own program memory and RAM, and its own peripherals, such as timers and converters. There are exceptions: RP2040 has no flash on the chip.",
+   "hint": "Ideas",
+   "source": "https://aws.amazon.com/compare/the-difference-between-microprocessors-and-microcontrollers/"
+  },
+  {
+   "front": "Why does a cache make timing uneven?",
+   "back": "Because a miss means a wait.",
+   "hint": "Ideas",
+   "source": "https://docs.kernel.org/arch/arm/tcm.html"
+  },
+  {
+   "front": "How does ST’s STM32F205 hide slow flash?",
+   "back": "It reads 128 bits at a time, and it adds a prefetch queue and a cache for branches. ST claims the effect of zero wait states up to 120 MHz, judged by a benchmark.",
+   "hint": "Ideas",
+   "source": "https://www.manualslib.com/manual/1586275/St-Stm32f205.html?page=9"
+  },
+  {
+   "front": "Where do ESP32 functions live unless the programmer says otherwise?",
+   "back": "In flash. Espressif suggests internal RAM for the few that cannot wait on a cache miss.",
+   "hint": "Ideas",
+   "source": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/memory-types.html"
+  },
+  {
+   "front": "How does Arm’s option on the Cortex-M0 and M0+ remove jitter?",
+   "back": "It makes every response as slow as the worst one. Arm offers it for special designs.",
+   "hint": "Ideas",
+   "source": "https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/beginner-guide-on-interrupt-latency-and-interrupt-latency-of-the-arm-cortex-m-processors"
+  },
+  {
+   "front": "By which two routes can other pins disturb the ADC, in ST’s guide for STM32?",
+   "back": "A switching pin can disturb an analog pin through stray capacitance. Pins that carry high current can make the supply dip.",
+   "hint": "Ideas",
+   "source": "https://www.manualslib.com/manual/1573810/St-Stm32.html?page=21"
+  },
+  {
+   "front": "When is a lighter sleep the better choice?",
+   "back": "When the nap is shorter than the deeper state’s break-even time. The Zephyr operating system works with such a time for each state.",
+   "hint": "Ideas",
+   "source": "https://docs.zephyrproject.org/latest/services/pm/system.html"
+  },
+  {
+   "front": "How far apart can two standby figures for one chip be?",
+   "back": "For TI’s MSPM0L1305, with one timer on at 3.3 V: typically 1.0 µA at 25 °C, but up to 25 µA at 125 °C.",
+   "hint": "Ideas",
+   "source": "https://www.ti.com/document-viewer/MSPM0L1305/datasheet/GUID-XXXXXXXX-SF0T-XXXX-XXXX-000000327702"
+  },
+  {
+   "front": "What can good hardware and firmware design improve, says TI: whether the chip survives, or whether the product misbehaves?",
+   "back": "Only the second. Whether the chip survives can be improved only by changing the chip.",
+   "hint": "Ideas",
+   "source": "https://www.ti.com/document-viewer/lit/html/SLAAET8A/GUID-86A5285F-1392-426D-993D-D550B23AEFAE"
+  },
+  {
+   "front": "What does the first code on a SAMD21 do before it calls main?",
+   "back": "It fills variables in RAM with starting values kept in flash, then sets the remaining static variables to zero.",
+   "hint": "Ideas",
+   "source": "https://interrupt.nordicsemi.com/blog/zero-to-main-1"
+  },
+  {
+   "front": "What if the power is cut while an ESP32 application is updated over the air?",
+   "back": "Given two slots in flash, the old application still starts.",
+   "hint": "Ideas",
+   "source": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/ota.html"
+  },
+  {
+   "front": "Can secure boot be beaten?",
+   "back": "Yes, on RP2350: a 2025 paper describes five attacks, with voltage, electromagnetic pulses and lasers. A guess: that means having the chip in hand.",
+   "hint": "Ideas",
+   "source": "https://www.usenix.org/conference/woot25/presentation/muench"
+  },
+  {
+   "front": "Wait state",
+   "back": "An extra cycle that the core sits out when memory cannot deliver within one processor clock.",
+   "hint": "Words",
+   "source": "https://www.ti.com/document-viewer/TMS570LC4357-SEP/datasheet/GUID-68060CB7-3214-4F99-B770-79505ED700BE"
+  },
+  {
+   "front": "Interrupt latency",
+   "back": "The time from an interrupt request to the first instruction of its handler.",
+   "hint": "Words",
+   "source": "https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/beginner-guide-on-interrupt-latency-and-interrupt-latency-of-the-arm-cortex-m-processors"
+  },
+  {
+   "front": "Jitter",
+   "back": "Variation in interrupt latency.",
+   "hint": "Words",
+   "source": "https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/beginner-guide-on-interrupt-latency-and-interrupt-latency-of-the-arm-cortex-m-processors"
+  },
+  {
+   "front": "Tightly coupled memory (TCM)",
+   "back": "RAM whose access time never changes. Some Cortex-M7 parts have it.",
+   "hint": "Words",
+   "source": "https://onlinedocs.microchip.com/oxy/GUID-BE362C91-6400-481F-9D86-10A1C40CA77C-en-US-8/GUID-87C2CF9F-75CC-4D13-8FA6-288FE57E34DF.html"
+  },
+  {
+   "front": "DMA",
+   "back": "Direct memory access: a controller moves data without the processor, for example from the ADC to RAM.",
+   "hint": "Words",
+   "source": "https://ti.com/document-viewer/MSPM0G1106/datasheet/GUID-9D0862A3-ACA9-4329-ACEF-6FC77364079B"
+  },
+  {
+   "front": "Clock gating and power gating",
+   "back": "Clock gating stops the clock of a part. Power gating takes away its power altogether. The ESP32 uses the first in light sleep and the second in deep sleep.",
+   "hint": "Words",
+   "source": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/sleep_modes.html"
+  },
+  {
+   "front": "Brown-out detector",
+   "back": "A guard against a sagging supply. A drop past a chosen voltage brings a restart or an interrupt, in Microchip’s description.",
+   "hint": "Words",
+   "source": "https://onlinedocs.microchip.com/oxy/GUID-2D8BBA90-9B0E-4610-9FDC-FC84B7F5C2D2-en-US-4/GUID-3314AF2A-8DAE-4CEA-8361-897799173E17.html"
+  },
+  {
+   "front": "eFuse",
+   "back": "A bit that can be set once and never cleared. In the ESP32’s current secure boot, such bits hold a fingerprint of the public key.",
+   "hint": "Words",
+   "source": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/efuse.html"
+  },
+  {
+   "front": "JTAG",
+   "back": "A debug connection. On the ESP32, an engineer can use it to pause the chip and look into its memory. The highest protection level of ST’s STM32F205 shuts it for good.",
+   "hint": "Words",
+   "source": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/jtag-debugging/index.html"
+  },
+  {
+   "front": "Lockstep",
+   "back": "The core has a twin. Both work through one program, while a separate circuit checks that they agree.",
+   "hint": "Words",
+   "source": "https://onlinedocs.microchip.com/oxy/GUID-DBD827FF-30F8-4370-93C9-7EC3C6244FB4-en-US-7/GUID-E658F3C3-4DAE-4871-B3FC-30F1AD4D8D43.html"
+  },
+  {
+   "front": "Devicetree",
+   "back": "A description of the hardware as data, used by the Zephyr operating system.",
+   "hint": "Words",
+   "source": "https://docs.zephyrproject.org/latest/build/dts/intro-scope-purpose.html"
+  }
+ ]
+}

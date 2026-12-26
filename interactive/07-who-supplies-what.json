@@ -1,0 +1,55 @@
+{
+ "kind": "diagram",
+ "title": "Who supplies what: a simplified map, as of December 2026",
+ "picture": "../visuals/07-lesson-who-does-what.svg",
+ "parts": [
+  {
+   "x": 21.7,
+   "y": 50.3,
+   "name": "Processor designers",
+   "text": "They design the chips that run operating systems and ordinary programs in phones, PCs and servers. A server is a computer that does work for others over a network. AMD and Intel design x86 processors, and Apple, Qualcomm and MediaTek Arm-based ones. Alibaba and Tenstorrent design RISC-V cores that others can build into their own chips. Some designers also make their chips themselves."
+  },
+  {
+   "x": 13.3,
+   "y": 17,
+   "name": "Design software",
+   "text": "Also called electronic design automation, or EDA. In May 2026 the research firm SemiAnalysis put the three largest suppliers, Synopsys, Cadence and Siemens EDA, at over 85% of the market together, without saying exactly what it counts. Added up, TrendForce’s 2024 figures give 74%."
+  },
+  {
+   "x": 35.6,
+   "y": 17,
+   "name": "Ready-made cores",
+   "text": "One firm designs a block, and others build it into their own chips. SiFive sells RISC-V cores this way. Arm reported $773 million from licenses and other sources, and $670 million from royalties, for one quarter on November 4, 2026."
+  },
+  {
+   "x": 60.6,
+   "y": 50.3,
+   "name": "Chip factories",
+   "text": "A foundry makes chips for other companies. TSMC does only that. Samsung and Intel also make chips that they design themselves. SMIC is a Chinese foundry. Rapidus, which the Japanese state is funding, is still working toward volume production."
+  },
+  {
+   "x": 59.4,
+   "y": 17,
+   "name": "Machines for making chips",
+   "text": "The smallest features are printed with extreme ultraviolet (EUV) light. ASML is the only company selling machines for that, according to Reuters in September 2026. Applied Materials, Lam Research, KLA and Tokyo Electron supply other equipment."
+  },
+  {
+   "x": 86.7,
+   "y": 17,
+   "name": "Mirrors and lasers",
+   "text": "Parts of ASML’s EUV machines. Fortune reported on December 18, 2026, that Zeiss is the only source of the mirrors, and ASML’s 2023 annual report also calls it the sole supplier. Trumpf supplies the lasers."
+  },
+  {
+   "x": 60.6,
+   "y": 83.6,
+   "name": "Materials",
+   "text": "Silicon wafers are the slices that chips are made on and then cut from. The Japanese news site Mynavi put the joint share of Shin-Etsu, SUMCO and GlobalWafers at 75% or more in April 2026, without naming a source. Photoresist reacts to light and is used to print the pattern. Build-up film insulates the base under a chip."
+  },
+  {
+   "x": 88.9,
+   "y": 50.3,
+   "name": "Packaging and test",
+   "text": "Some chip makers, Intel and TSMC among them, do advanced packaging themselves. ASE and Amkor are outside firms. The test machines come from makers such as Advantest and Teradyne. The map does not show those machines."
+  }
+ ]
+}

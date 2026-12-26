@@ -1,0 +1,72 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself",
+ "questions": [
+  {
+   "question": "What did the 8080 improve over the 8008?",
+   "choices": [
+    "It had a cache",
+    "It could address 64 KB",
+    "It had two cores"
+   ],
+   "answer": "It could address 64 KB",
+   "why": "By Intel’s figures, the 8008 reached 16 KB and the 8080 reached 64 KB.",
+   "source": "https://www.intel.com/pressroom/kits/quickreffam.htm"
+  },
+  {
+   "question": "Why did IBM pick the 8088 over the 8086?",
+   "choices": [
+    "It ran at a higher clock speed",
+    "Its narrower data bus made the rest cheaper",
+    "It had more registers"
+   ],
+   "answer": "Its narrower data bus made the rest cheaper",
+   "why": "IBM engineer David Bradley wrote that its 8-bit data bus cut the cost of memory and logic.",
+   "source": "https://ardent-tool.com/5150/PC_origins.html"
+  },
+  {
+   "question": "Which chip first moved Intel’s x86 family to 32 bits?",
+   "choices": [
+    "386",
+    "286",
+    "Pentium"
+   ],
+   "answer": "386",
+   "why": "The 386 of 1985 took x86 to 32 bits.",
+   "source": "https://www.righto.com/2023/10/intel-386-die-versions.html"
+  },
+  {
+   "question": "What does a wrong branch guess cost?",
+   "choices": [
+    "The program stops",
+    "The work done ahead is wasted",
+    "The cache is erased"
+   ],
+   "answer": "The work done ahead is wasted",
+   "why": "Work on the wrong path is thrown away.",
+   "source": "https://www.lighterra.com/papers/modernmicroprocessors/"
+  },
+  {
+   "question": "Why did Itanium sell slowly, according to Computerworld?",
+   "choices": [
+    "It was only 32-bit",
+    "It ran 32-bit programs poorly",
+    "It had no cache"
+   ],
+   "answer": "It ran 32-bit programs poorly",
+   "why": "In 2004 Computerworld blamed its poor support for 32-bit programs.",
+   "source": "https://www.computerworld.com/article/1704794/64-bit-cpus.html"
+  },
+  {
+   "question": "What is the price of using chiplets?",
+   "choices": [
+    "Fewer cores",
+    "More silicon in total",
+    "Lower yield"
+   ],
+   "answer": "More silicon in total",
+   "why": "By AMD’s estimate, links and repeated logic brought its first Epyc to 852 mm², against about 777 mm² for one large die.",
+   "source": "https://www.pcgameshardware.de/AMD-Zen-Architektur-261795/News/Ryzen-Threadripper-Epyc-Multi-Die-Kosten-1250731/"
+  }
+ ]
+}

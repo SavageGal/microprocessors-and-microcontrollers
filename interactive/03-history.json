@@ -1,0 +1,92 @@
+{
+ "kind": "timeline",
+ "title": "Sixty years in fourteen steps",
+ "events": [
+  {
+   "date": "1963",
+   "title": "CMOS",
+   "text": "C. T. Sah and Frank Wanlass showed a circuit that, left idle, hardly drew on its supply. Complementary MOS, or CMOS, joins two opposite kinds of transistor network to each output, and in a settled gate only one of the two is on. The catch: At first it could not match its rivals’ performance.",
+   "source": "https://www.computerhistory.org/siliconengine/complementary-mos-circuit-configuration-is-invented/"
+  },
+  {
+   "date": "1965",
+   "title": "Moore’s Law",
+   "text": "Gordon Moore plotted the number of components at which each one was cheapest to make. He predicted roughly yearly doublings until about 1975. This was a law about economics, not physics.",
+   "source": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/moores-law.html"
+  },
+  {
+   "date": "1972",
+   "title": "Rules for shrinking",
+   "text": "Robert Dennard and colleagues at IBM, and separately Bruce Hoeneisen and Carver Mead at Caltech, published scaling rules. Halve a transistor’s dimensions, for example, and it runs twice as fast. The condition: Power per square millimeter stays level if each shrink also cuts the voltage and the current to match.",
+   "source": "https://www.computerhistory.org/siliconengine/scaling-of-ic-process-design-rules-quantified/"
+  },
+  {
+   "date": "1975",
+   "title": "Moore slows the pace",
+   "text": "Moore halved the pace of his forecast, to one doubling in two years. Later: In 2023 Our World in Data, a statistics publisher, wrote that transistor counts had kept to this pace.",
+   "source": "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/"
+  },
+  {
+   "date": "By 1978",
+   "title": "CMOS catches up",
+   "text": "CMOS had closed the gap in performance, helped by silicon gates and smaller features. What followed: Heat decided the matter. No rival coped better with crowded chips.",
+   "source": "https://www.computerhistory.org/siliconengine/complementary-mos-circuit-configuration-is-invented/"
+  },
+  {
+   "date": "Mid-1990s",
+   "title": "Names stop being measurements",
+   "text": "A process is the series of steps by which a factory makes a chip. Until the mid-1990s, its name gave the transistor’s gate length. Later: By the time FinFETs arrived, the number had “absolutely no meaning”, says Paolo Gargini, described in 2020 as chairman of the IEEE’s device roadmap.",
+   "source": "https://spectrum.ieee.org/a-better-way-to-measure-progress-in-semiconductors"
+  },
+  {
+   "date": "1998",
+   "title": "No two are alike",
+   "text": "Dopants are the added atoms that give silicon its charge carriers. Asen Asenov’s simulations showed that a transistor’s threshold, the gate voltage that turns it on, shifts with how many dopant atoms the channel has and how they are scattered. The catch: Two transistors drawn alike are not alike.",
+   "source": "https://ntrs.nasa.gov/citations/20010007252"
+  },
+  {
+   "date": "2003 to 2007",
+   "title": "The old bargain ends",
+   "text": "Dennard’s rule failed when the supply voltage came down to about as low as transistors could work with. Sources disagree about when: around 2003 for EE Journal, by 2005 for IBM, between 2005 and 2007 for Rambus. A guess: The change was gradual, and they look at different signs of it.",
+   "source": "https://spectrum.ieee.org/hot-chips"
+  },
+  {
+   "date": "2011",
+   "title": "The fin",
+   "text": "In May Intel announced that its coming 22 nm process would use the FinFET, whose channel stands up as a fin with the gate on three sides. Computers with the first such processors went on sale from April 2012. The catch: The gate cannot reach the fin’s underside, where some current still escapes.",
+   "picture": "../visuals/03-lesson-fin.svg",
+   "source": "https://www.intc.com/news-events/press-releases/detail/655/intel-reinvents-transistors-using-new-3-d-structure"
+  },
+  {
+   "date": "2015",
+   "title": "A limit for the gate",
+   "text": "Denis Mamaluy and Xujiao Gao calculated that thermal energy, present even at room temperature, would make transistors err too often at gate lengths of about 5 nm. The catch: A different channel material would not help. This is a real length, not a process name such as “5 nm”.",
+   "source": "https://sandia.gov/ccr/publications/details/the-fundamental-downscaling-limit-of-field-effect-transistors-2015-05-11"
+  },
+  {
+   "date": "By 2020",
+   "title": "The wires fall behind",
+   "text": "A new process no longer delivered its transistors’ full gain in speed, because its wires were slower. A thinner line resists current more. Rado Danilak, head of the chip company Tachyum, said that a millimeter of wire had gone from about 100 to 1,200 picoseconds of delay in roughly 20 years.",
+   "source": "https://semiengineering.com/slower-metal-bogs-down-soc-performance"
+  },
+  {
+   "date": "2022",
+   "title": "Is Moore’s Law dead?",
+   "text": "In September Jensen Huang of Nvidia said that it no longer brought more performance for the same money. Within days Pat Gelsinger, then head of Intel, called it “alive and well”. A guess: Both had something to sell.",
+   "source": "https://www.cnbc.com/2022/09/27/intel-says-moores-law-is-still-alive-nvidia-says-its-ended.html"
+  },
+  {
+   "date": "2025",
+   "title": "Nanosheets in production",
+   "text": "TSMC says that volume production of its N2 process began in the fourth quarter. Its transistors are nanosheets: stacked sheets of silicon with no side left without a gate. Also: As of December 2026, Intel says that its own nanosheet process, 18A, is in high-volume production.",
+   "picture": "../visuals/03-lesson-sheets.svg",
+   "source": "https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm"
+  },
+  {
+   "date": "2026",
+   "title": "Films a few atoms thick",
+   "text": "In June the research center imec, with ASML and TSMC, reported making both halves of CMOS from such films on one 300 mm wafer. The catch: As of December 2026 this is research only. Moving the films onto the wafer was not yet both clean and fast enough for a factory. Imec is reported to expect the switch in about 2041.",
+   "source": "https://www.tomshardware.com/tech-industry/semiconductors/imec-asml-and-tsmc-build-complementary-2d-material-transistors-at-50nm-pitch-on-a-300mm-wafer"
+  }
+ ]
+}

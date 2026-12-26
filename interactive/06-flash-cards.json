@@ -1,0 +1,138 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: how chips are made",
+ "cards": [
+  {
+   "front": "How did small design firms get chips made before there were foundries?",
+   "back": "They depended on big chipmakers. Their orders waited for idle capacity, and the price often included the design itself.",
+   "hint": "Ideas",
+   "source": "https://spectrum.ieee.org/morris-chang-foundry-father"
+  },
+  {
+   "front": "How does a mask for EUV light differ from one for ordinary light?",
+   "back": "It reflects, with a stack of thin molybdenum and silicon films. In a mask for ordinary light, the pattern lies in a chrome film on glass.",
+   "hint": "Ideas",
+   "source": "https://patents.google.com/patent/US7935460"
+  },
+  {
+   "front": "After implanting, why can a short, very hot treatment be better than a long, cooler one?",
+   "back": "Too long at heat makes the implanted atoms drift. So 20 seconds or less at 1,050 °C can be better than 30 minutes at 900 °C.",
+   "hint": "Ideas",
+   "source": "https://www.mks.com/n/thermal-annealing"
+  },
+  {
+   "front": "Why must an uneven wafer be polished flat?",
+   "back": "Printing tools stay sharp over only a limited range of heights.",
+   "hint": "Ideas",
+   "source": "https://technav.ieee.org/topic/planarization/"
+  },
+  {
+   "front": "How can one printed line become two?",
+   "back": "A film is deposited over the line and etched. It survives as a spacer on each side of the line.",
+   "hint": "Ideas",
+   "source": "https://semiengineering.com/self-aligned-double-patterning-part-deux/"
+  },
+  {
+   "front": "What does the “7 nm” in “7 nm process” measure?",
+   "back": "Nothing on the chip. It is the name of a process, not a size.",
+   "hint": "Ideas",
+   "source": "https://spectrum.ieee.org/a-better-way-to-measure-progress-in-semiconductors"
+  },
+  {
+   "front": "How does ASML say its source makes EUV light?",
+   "back": "One laser pulse flattens a tin droplet some 25 µm wide, and a stronger one turns it into glowing plasma, 50,000 times a second.",
+   "hint": "Ideas",
+   "source": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+  },
+  {
+   "front": "Why does chance matter more when printing with EUV?",
+   "back": "An equal dose holds a fourteenth as many photons as 193 nm light. Some lines come out with gaps, and some contacts do not open.",
+   "hint": "Ideas",
+   "source": "https://semiengineering.com/finding-predicting-euv-stochastic-defects"
+  },
+  {
+   "front": "In a nanosheet transistor, what holds the silicon sheets while the filling between them is dissolved?",
+   "back": "The source and drain, which hold the sheets at both ends.",
+   "hint": "Ideas",
+   "source": "https://spectrum.ieee.org/the-nanosheet-transistor-is-the-next-and-maybe-last-step-in-moores-law"
+  },
+  {
+   "front": "In imec’s flow of 2022, how is a chip built to take its power from the back?",
+   "back": "Power rails are buried early. The finished front is bonded to a carrier wafer, and the back is thinned. Tiny vias opened from the back meet the rails, and metal is added there.",
+   "hint": "Ideas",
+   "source": "https://www.imec-int.com/en/articles/how-power-chips-backside"
+  },
+  {
+   "front": "The simplest yield model uses only the density of defects and the area of a die. Why is it too gloomy?",
+   "back": "Because real defects gather in clusters.",
+   "hint": "Ideas",
+   "source": "https://technav.ieee.org/topic/integrated-circuit-yield/"
+  },
+  {
+   "front": "What did Boston Consulting Group expect a new factory for 2 nm and below to cost?",
+   "back": "$35 to 43 billion over ten years, with building and running costs. The estimate is from 2023, for an imagined plant finished in 2026.",
+   "hint": "Ideas",
+   "source": "https://bcg.com/publications/2023/navigating-the-semiconductor-manufacturing-costs"
+  },
+  {
+   "front": "Is all the water that a chip factory takes in lost?",
+   "back": "No. By an article of August 2025, the foundry UMC reports recycling 84.3% of its process water across the company.",
+   "hint": "Ideas",
+   "source": "https://semiengineering.com/how-semiconductor-fabs-use-water/"
+  },
+  {
+   "front": "Foundry",
+   "back": "A company that makes chips that other companies designed.",
+   "hint": "Words",
+   "source": "https://www.everycrsreport.com/reports/R47508.html"
+  },
+  {
+   "front": "Process design kit",
+   "back": "A set of files that tells designers what a process can build. It includes layout rules and circuit models of the transistors.",
+   "hint": "Words",
+   "source": "https://semiengineering.com/a-guide-to-advanced-process-design-kits"
+  },
+  {
+   "front": "Epitaxy",
+   "back": "Growing a layer of silicon that continues the crystal below it.",
+   "hint": "Words",
+   "source": "https://patents.google.com/patent/US8372298"
+  },
+  {
+   "front": "Overlay",
+   "back": "How well one layer lines up with the layer beneath.",
+   "hint": "Words",
+   "source": "https://semiengineering.com/how-overlay-keeps-pace-with-euv-patterning/"
+  },
+  {
+   "front": "Numerical aperture",
+   "back": "A number that says how much light the optics of a printing machine gather. A larger one allows finer lines.",
+   "hint": "Words",
+   "source": "https://www.asml.com/en/technology/lithography-principles/rayleigh-criterion"
+  },
+  {
+   "front": "Yield",
+   "back": "The share of dies on a wafer that meet their specification.",
+   "hint": "Words",
+   "source": "https://technav.ieee.org/topic/integrated-circuit-yield/"
+  },
+  {
+   "front": "Known good die",
+   "back": "A die found to be good before it is packaged. The aim is to package no others.",
+   "hint": "Words",
+   "source": "https://semiengineering.com/quest-for-kgd-drives-singulated-die-screening"
+  },
+  {
+   "front": "Hybrid bond",
+   "back": "Copper pads joined directly, with no solder. The oxide surfaces around them grip on contact, and heat then makes the copper expand and join.",
+   "hint": "Words",
+   "source": "https://spectrum.ieee.org/hybrid-bonding"
+  },
+  {
+   "front": "Interposer",
+   "back": "A base on which several dies made to share a package, called chiplets, can sit side by side. One example is silicon with vertical connections running through it.",
+   "hint": "Words",
+   "source": "https://technav.ieee.org/topic/through-silicon-vias/"
+  }
+ ]
+}

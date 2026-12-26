@@ -1,0 +1,89 @@
+{
+ "kind": "flow",
+ "title": "How an interrupt reaches its code on a Cortex-M3 or M4",
+ "steps": [
+  {
+   "id": "a",
+   "title": "A request arrives",
+   "text": "Interrupt latency is counted from here.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "The hardware starts to save some registers",
+   "text": "It does this by itself. Arm’s Joseph Yiu gives a latency of 12 cycles, for memory without wait states. Those cycles cover the registers R0 to R3 and R12.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Does a more urgent request arrive during the saving?",
+   "next": [
+    {
+     "to": "d",
+     "label": "Yes"
+    },
+    {
+     "to": "e",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "The more urgent one goes ahead",
+   "text": "Its handler starts first, and the earlier request waits. This is one of two shortcuts for requests that collide.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "The handler starts",
+   "text": "Interrupt latency ends at the handler’s first instruction. Yiu’s figures do not count software.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Is another request waiting as the handler ends?",
+   "next": [
+    {
+     "to": "g",
+     "label": "Yes"
+    },
+    {
+     "to": "h",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "The core switches straight over",
+   "text": "This is the other shortcut. It can take as few as six cycles, and then the next handler starts.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "No request is waiting",
+   "text": "The core has nothing to switch over to. This chart leaves out what happens to the interrupted program, and a more urgent request that arrives while a handler runs."
+  }
+ ]
+}

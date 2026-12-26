@@ -1,0 +1,171 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: quantum chips, December 2026",
+ "cards": [
+  {
+   "front": "Is a qubit “both 0 and 1 at the same time”?",
+   "back": "The popular phrase hides what a reading gives. A qubit has a weight for 0 and a weight for 1. Reading it gives a single 0 or 1, never the weights.",
+   "hint": "Ideas",
+   "source": "https://www.quantamagazine.org/why-is-quantum-computing-so-hard-to-explain-20210608/"
+  },
+  {
+   "front": "Does a quantum computer test every answer and report the best one?",
+   "back": "No. With equal weights, a reading would pick an answer blindly. The gates must be arranged so that the wrong answers lose their weight.",
+   "hint": "Ideas",
+   "source": "https://www.quantamagazine.org/why-is-quantum-computing-so-hard-to-explain-20210608/"
+  },
+  {
+   "front": "What can the weights of a qubit do that ordinary chances cannot?",
+   "back": "Cancel. The weights carry signs, so two routes to one outcome can add up or cancel. Ordinary chances only add up.",
+   "hint": "Ideas",
+   "picture": "../visuals/09-lesson-cancel.svg",
+   "source": "https://www.quantamagazine.org/why-is-quantum-computing-so-hard-to-explain-20210608/"
+  },
+  {
+   "front": "What is the difference between a physical and a logical qubit?",
+   "back": "Physical qubits are the single ones on the chip. A group of them, entangled, jointly holds one logical qubit, which is protected against errors.",
+   "hint": "Ideas",
+   "picture": "../visuals/09-lesson-one-from-many.svg",
+   "source": "https://ar5iv.labs.arxiv.org/html/2408.13687"
+  },
+  {
+   "front": "Why can a quantum computer not protect a state with spare copies?",
+   "back": "Quantum physics allows no exact copy of a state that you do not know. So a group of entangled qubits holds the state together.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/0905.2794"
+  },
+  {
+   "front": "Companies have stored a logical qubit. Why is that not yet computing?",
+   "back": "Computing needs operations on logical qubits. Quantinuum reported some in a preprint of October 2026, and Chinese researchers in Science in December 2026. The Chinese logical two-qubit gate had an average fidelity of only 0.643.",
+   "hint": "Ideas",
+   "source": "https://pandaily.com/ustc-tsinghua-zuchongzhi-3-2-surface-code-logical-operations-science"
+  },
+  {
+   "front": "Others confirm that a quantum chip is accurate. Does that support a claim of speed?",
+   "back": "No. A December 2026 preprint agreed with the signals of Google’s Quantum Echoes, allowing for noise. It also needed seconds per circuit, against two hours on the chip.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/html/2612.25068"
+  },
+  {
+   "front": "For which kind of problem is a quantum gain proven?",
+   "back": "Searching N possibilities without any clue: about √N tries instead of N, in the worst case. Only tries are counted, not time.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/1511.04206"
+  },
+  {
+   "front": "Why may a proven square-root gain still be useless?",
+   "back": "A 2023 analysis set an imagined machine with 10,000 logical qubits against one ordinary chip. Its verdict: a square-root gain will not pay off.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/2307.00523"
+  },
+  {
+   "front": "Does Microsoft have a working topological qubit?",
+   "back": "Disputed. Nature published a critique and Microsoft’s reply in June 2026. In September 2026 the firm Rosetta Quantum still found the question undecided.",
+   "hint": "Ideas",
+   "source": "https://rosettaquantum.com/blog/topological-qubits-and-majorana-where-does-microsoft-really-stand-en/"
+  },
+  {
+   "front": "Infleqtion announced 30 logical qubits in September 2026. What else should you know?",
+   "back": "Infleqtion made them from 80 physical ones. Runs that failed a check were discarded, the analyst Marin Ivezic writes.",
+   "hint": "Ideas",
+   "picture": "../visuals/09-lesson-discard.svg",
+   "source": "https://postquantum.com/industry-news/infleqtion-30-logical-qubits/"
+  },
+  {
+   "front": "How much difference do 99.921% and 99.5% make over 1,000 two-qubit gates?",
+   "back": "A guess, by simple multiplication and with no other errors: a run without fault about 45% of the time at 99.921%, and less than 1% at 99.5%.",
+   "hint": "Ideas"
+  },
+  {
+   "front": "Three estimates say how many qubits could break RSA-2048 encryption. What are they?",
+   "back": "Calculations, not demonstrations. Each assumes 1-microsecond correction cycles. Alice & Bob’s also assumes qubits that never flip between 0 and 1. No reviewed version was found, as of December 2026.",
+   "hint": "Ideas",
+   "source": "https://thequantuminsider.com/2026/10/29/alice-bob-22593-qubits-break-rsa-2048/"
+  },
+  {
+   "front": "Will quantum computers replace ordinary ones?",
+   "back": "The US standards institute NIST expects ordinary computers to stay, perhaps with quantum machines as partners.",
+   "hint": "Ideas",
+   "source": "https://www.nist.gov/quantum-information-science/quantum-computing-explained"
+  },
+  {
+   "front": "Do quantum computers use microcontrollers?",
+   "back": "Intel put a programmable one on Horse Ridge II, a control chip announced in 2020. No source was found in which an off-the-shelf microcontroller drives a quantum computer’s gates.",
+   "hint": "Ideas",
+   "source": "https://www.intc.com/news-events/press-releases/detail/1429/intel-debuts-2nd-gen-horse-ridge-cryogenic-quantum-control"
+  },
+  {
+   "front": "Superposition",
+   "back": "A state in which more than one outcome has some weight.",
+   "hint": "Words",
+   "source": "https://www.nist.gov/quantum-information-science/quantum-computing-explained"
+  },
+  {
+   "front": "Entanglement",
+   "back": "Qubits share one state. Read one of them alone and the result looks like noise. The link shows only when both sets of results are compared.",
+   "hint": "Words",
+   "source": "https://www.nist.gov/quantum-information-science/quantum-computing-explained"
+  },
+  {
+   "front": "Gate and circuit, in a quantum program",
+   "back": "A gate is one small operation on qubits. A series of gates forms a circuit, and a reading ends it.",
+   "hint": "Words",
+   "source": "https://ar5iv.labs.arxiv.org/html/1801.00862"
+  },
+  {
+   "front": "Fidelity",
+   "back": "How close an operation is to the ideal one. The average error rate is one minus the average fidelity.",
+   "hint": "Words",
+   "source": "https://ar5iv.labs.arxiv.org/html/1404.6025"
+  },
+  {
+   "front": "Distance of an error-correcting code",
+   "back": "It says how many errors the code can put right: (d − 1)/2, rounded down. A larger distance costs more physical qubits.",
+   "hint": "Words",
+   "source": "https://ar5iv.labs.arxiv.org/html/0905.2794"
+  },
+  {
+   "front": "Decoder",
+   "back": "The ordinary computer that works out the errors from the results of the checks.",
+   "hint": "Words",
+   "source": "https://ar5iv.labs.arxiv.org/html/2408.13687"
+  },
+  {
+   "front": "Crosstalk",
+   "back": "Work on one part of the chip disturbs another part by accident.",
+   "hint": "Words",
+   "source": "https://ar5iv.labs.arxiv.org/html/1908.09855"
+  },
+  {
+   "front": "Josephson junction",
+   "back": "The critical part of a superconducting qubit: a thin insulator between two pieces of metal.",
+   "hint": "Words",
+   "picture": "../visuals/09-lesson-junction.svg",
+   "source": "https://www.imec-int.com/en/articles/imec-demonstrates-high-quality-superconducting-qubits-fabricated-cmos-compatible"
+  },
+  {
+   "front": "Annealing machine",
+   "back": "A machine without gates. Every possible answer to its problem has an energy, and it should finish at the lowest one or close to it.",
+   "hint": "Words",
+   "source": "https://docs.dwavequantum.com/en/latest/quantum_research/quantum_annealing_intro.html"
+  },
+  {
+   "front": "Quantum volume",
+   "back": "One score for how many qubits there are, how well they work and how they are linked. An ordinary computer has to simulate the circuits, so large machines outgrow it.",
+   "hint": "Words",
+   "source": "https://quantum-journal.org/papers/q-2022-05-09-707/"
+  },
+  {
+   "front": "What did researchers at Los Alamos find when they tested the quantum volume of 24 machines?",
+   "back": "Typically lower scores than the makers had reported. The paper, of 2022, is reviewed.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2203.03816"
+  },
+  {
+   "front": "IBM claimed three cases of quantum advantage in July 2026. What has happened since?",
+   "back": "Two of the three experiments were simulated on ordinary computers. IBM’s second version of one was sampled too, and a third version seems beyond that method. None of these papers was reviewed, as of December 2026.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/html/2611.32757"
+  }
+ ]
+}

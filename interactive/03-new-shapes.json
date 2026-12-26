@@ -1,0 +1,85 @@
+{
+ "kind": "flow",
+ "title": "From a flat transistor to nanosheets",
+ "steps": [
+  {
+   "id": "a",
+   "title": "The gate insulator leaks",
+   "text": "On leading chips it had been cut from about 100 nm to 1.2 nm. Electrons tunnel through a film like that, and every cut in thickness makes it worse.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "New materials: a high-k film",
+   "text": "A material with a higher dielectric constant, written k, can be thicker and still give the gate the control of a much thinner oxide. In the pictures of this chart, yellow is the gate, purple is silicon, the pale layer is the insulator, and pink marks where current escapes.",
+   "picture": "../visuals/03-lesson-film.svg",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "The new film slows the electrons",
+   "text": "Under gates of polysilicon, a form of silicon, it worked badly, because vibrations in the film slowed the electrons.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "A metal gate",
+   "text": "Metal cured that by shielding the channel.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Next problem: the flat channel leaks",
+   "text": "In a short, flat transistor the drain voltage can pull current through deeper silicon that the gate barely reaches.",
+   "picture": "../visuals/03-lesson-flat.svg",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "New shape: the FinFET",
+   "text": "The channel stands up as a fin, with the gate on three sides.",
+   "picture": "../visuals/03-lesson-fin.svg",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "The fin leaks underneath",
+   "text": "The gate cannot reach the underside of the fin, where some current still escapes.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "New shape: nanosheets",
+   "text": "Horizontal sheets are stacked, and no side is left without a gate. A sheet’s width can be set to favor either drive current or power saving.",
+   "picture": "../visuals/03-lesson-sheets.svg"
+  }
+ ]
+}

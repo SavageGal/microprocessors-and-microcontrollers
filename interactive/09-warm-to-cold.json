@@ -1,0 +1,49 @@
+{
+ "kind": "diagram",
+ "title": "From warm electronics to the cold chip: a simplified superconducting machine",
+ "picture": "../visuals/09-lesson-warm-to-cold.svg",
+ "parts": [
+  {
+   "x": 18.3,
+   "y": 21.4,
+   "name": "Control electronics",
+   "text": "Racks outside the refrigerator typically hold the instruments that shape the pulses for the qubits and record the replies. One open-source controller, QICK, uses a chip that joins an FPGA with radio-frequency converters, and Arm cores run Linux on it. An FPGA is a chip whose circuits can be rearranged after it is made."
+  },
+  {
+   "x": 40.6,
+   "y": 22.9,
+   "name": "Cables",
+   "text": "Each physical qubit typically has more than one cable. Shiro Kawabata of Hosei University argues that adding more of the same will not work for 100,000 to a million physical qubits. His reasons include heat, wiring, space and cost."
+  },
+  {
+   "x": 77.8,
+   "y": 16.4,
+   "name": "Refrigerator",
+   "text": "Superconducting qubits typically run at about 20 mK, which is 0.02 K. The lower the number, the colder. The map shows only this kind of machine. Trapped ions, for example, are often held above a chip’s electrodes instead."
+  },
+  {
+   "x": 60,
+   "y": 32.1,
+   "name": "Control chips in the cold",
+   "text": "Such chips could reduce the cabling. In an early test by IBM on its Heron processor, they handled about half of the two-qubit gates, while warm electronics kept the one-qubit gates. A gate is one small operation on qubits. One published controller at 4 K used 23 thousandths of a watt for each active qubit."
+  },
+  {
+   "x": 62.2,
+   "y": 62.1,
+   "name": "Qubits that hold the state",
+   "text": "These are physical qubits. In the common transmon type, each one is a circuit. Entangled with one another, which means that they share one state, a group of them jointly holds one logical qubit. No single one holds the state alone."
+  },
+  {
+   "x": 73.9,
+   "y": 62.1,
+   "name": "Extra qubits for the checks",
+   "text": "They check the others again and again. A check shows that an error happened without giving away the stored state. The extra qubits are physical qubits too, and they are part of the price of one logical qubit."
+  },
+  {
+   "x": 18.3,
+   "y": 64.3,
+   "name": "Decoder",
+   "text": "An ordinary computer that works out the errors from the checks. It has to be fast. In a Google experiment one correction cycle lasted 1.1 microseconds, or millionths of a second. The decoder ran on a workstation, with an average delay of 63 microseconds for a code of distance 5. Distance tells how many errors a code can put right."
+  }
+ ]
+}

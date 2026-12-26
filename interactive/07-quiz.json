@@ -1,0 +1,94 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself: companies, as of December 2026",
+ "questions": [
+  {
+   "question": "Which of these companies designs processors and also makes chips?",
+   "choices": [
+    "AMD",
+    "Intel",
+    "TSMC"
+   ],
+   "answer": "Intel",
+   "why": "AMD has its EPYC 9006 server chips made by TSMC, which makes chips only for other companies.",
+   "source": "https://gcn.com/intel-18a-chip-high-volume-manufacturing/24170/"
+  },
+  {
+   "question": "What does MediaTek take from Arm for its Dimensity 9600 Pro?",
+   "choices": [
+    "Finished chips",
+    "Only the right to use the instruction set",
+    "Cores that Arm has designed"
+   ],
+   "answer": "Cores that Arm has designed",
+   "why": "MediaTek builds its chip around them. Qualcomm goes the other way and designs its own cores for the Arm instruction set.",
+   "source": "https://9to5google.com/2026/09/15/mediatek-dimensity-9600-pro-chip/"
+  },
+  {
+   "question": "A company says that a part is “sampling”. What does that mean in this lesson?",
+   "choices": [
+    "Trial parts are with customers",
+    "Anyone can buy it",
+    "It has only been promised"
+   ],
+   "answer": "Trial parts are with customers",
+   "why": "Micron’s HBM4E memory was at this stage by a report of December 18, 2026.",
+   "source": "https://www.storagenewsletter.com/2026/12/18/micron-technology-fiscal-1q27-financial-results/"
+  },
+  {
+   "question": "Microsoft says that Cobalt 200 machines are “generally available”. What can a customer do?",
+   "choices": [
+    "Buy the chip",
+    "Rent a machine with the chip inside",
+    "License the chip’s design"
+   ],
+   "answer": "Rent a machine with the chip inside",
+   "why": "Amazon, Google and Microsoft offer their processors inside rented computers.",
+   "source": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/"
+  },
+  {
+   "question": "By ASML’s account of July 2026, what does its High NA machine print at Intel?",
+   "choices": [
+    "Every layer of 18A",
+    "Nothing yet",
+    "Only certain layers of 18A"
+   ],
+   "answer": "Only certain layers of 18A",
+   "why": "The older EUV machines are approved for the same layers, ASML says.",
+   "source": "https://thenextweb.com/news/intel-asml-high-na-euv-panther-lake-laptop-chips"
+  },
+  {
+   "question": "Which of these is a stage before volume production?",
+   "choices": [
+    "Risk production",
+    "General availability",
+    "Advanced packaging"
+   ],
+   "answer": "Risk production",
+   "why": "Intel’s 18A-P process entered this stage in June 2026, says Intel.",
+   "source": "https://gcn.com/18a-chip-process-intel-signs-first/23486/"
+  },
+  {
+   "question": "What does Zeiss supply to ASML?",
+   "choices": [
+    "The lasers for its machines",
+    "The mirrors in its EUV machines",
+    "Photoresist"
+   ],
+   "answer": "The mirrors in its EUV machines",
+   "why": "Fortune reported on December 18, 2026, that Zeiss is the only source of them, and ASML’s 2023 annual report also calls it the sole supplier. The lasers come from Trumpf.",
+   "source": "https://fortune.com/2026/12/18/inside-europes-fight-to-protect-technology-behind-chipmaking-edge-zeiss/"
+  },
+  {
+   "question": "Why can TrendForce’s foundry ranking not show how much Intel makes for itself?",
+   "choices": [
+    "It counts units, not revenue",
+    "Its text does not mention Intel",
+    "It covers only phone chips"
+   ],
+   "answer": "Its text does not mention Intel",
+   "why": "The ranking counts foundry work by revenue, and gives TSMC 74% for the third quarter of 2026. Counterpoint Research gives 75%, without stating the basis.",
+   "source": "https://www.trendforce.com/presscenter/news/20261210-13349.html"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "kind": "timeline",
+ "title": "Eighty years in twenty-two steps",
+ "events": [
+  {
+   "date": "1946",
+   "title": "ENIAC",
+   "text": "An early computer built from some 18,000 glass valves. The bill: A valve failed every day or two and had to be replaced.",
+   "picture": "../visuals/01-history-tube.svg",
+   "source": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/78"
+  },
+  {
+   "date": "1960",
+   "title": "Integrated circuits",
+   "text": "Fairchild has working circuits with several parts made and wired on one piece of silicon. The bill: The processor of a small computer, the later Datapoint 2200, still filled a board.",
+   "picture": "../visuals/01-history-ic.svg",
+   "source": "https://www.computerhistory.org/siliconengine/practical-monolithic-integrated-circuit-concept-patented/"
+  },
+  {
+   "date": "1971",
+   "title": "Intel 4004",
+   "text": "The first microprocessor on sale: 2,300 transistors in a 16-pin package. By Intel’s account, it grew out of a calculator order. The bill (our reading): Part of each new product’s work moved from circuits to software.",
+   "picture": "../visuals/01-history-d4.svg",
+   "source": "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/"
+  },
+  {
+   "date": "1974",
+   "title": "Intel 8080",
+   "text": "Intel says its forty pins made it easier to wire up. By Intel’s figures, it could address 64 KB of memory, where the 8008 reached 16 KB. The bill: 64 KB became the next ceiling.",
+   "picture": "../visuals/01-history-d8.svg",
+   "source": "https://www.intel.com/pressroom/kits/quickreffam.htm"
+  },
+  {
+   "date": "1975",
+   "title": "MOS 6502",
+   "text": "It cost $25 when an 8080 or 6800 cost almost $200. The Apple II and Commodore PET used it. The bill: By its maker’s manual, it kept the same 64 KB ceiling.",
+   "picture": "../visuals/01-history-tag.svg",
+   "source": "https://spectrum.ieee.org/chip-hall-of-fame-mos-technology-6502-microprocessor"
+  },
+  {
+   "date": "1978",
+   "title": "Intel 8086",
+   "text": "A stand-in for Intel’s flagship, which was still in development. By Intel’s figures it reached 1 MB, but only through 64 KB windows called segments. The bill (a guess): Programs with more data had to manage the windows themselves.",
+   "picture": "../visuals/01-history-win.svg",
+   "source": "https://www.righto.com/2020/06/a-look-at-die-of-8086-processor.html"
+  },
+  {
+   "date": "1980",
+   "title": "RISC",
+   "text": "By IBM’s account, one of its research teams found instructions that went unused, and dropped them. Reduced instruction set computing, or RISC, proposed a few simple instructions. IBM dates its 801 prototype to 1980. The bill: Work moved from the hardware to the compiler, the program that turns source code into instructions.",
+   "picture": "../visuals/01-history-risc.svg",
+   "source": "https://www.ibm.com/history/risc"
+  },
+  {
+   "date": "1981",
+   "title": "IBM PC",
+   "text": "IBM chose the 8088, an 8086 with a narrower data bus. IBM engineer David Bradley wrote that this bus saved money on memory and logic. The bill: IBM held no exclusive rights, so rivals sold compatible machines.",
+   "picture": "../visuals/01-history-pc.svg",
+   "source": "https://spectrum.ieee.org/how-the-ibm-pc-won-then-lost-the-personal-computer-market"
+  },
+  {
+   "date": "1985",
+   "title": "Intel 386",
+   "text": "x86 moved to 32 bits, with 275,000 transistors by Intel’s count. Programs could do without the windows. The bill: The 386 still had no cache for code or data.",
+   "picture": "../visuals/01-history-c386.svg",
+   "source": "https://www.righto.com/2023/10/intel-386-die-versions.html"
+  },
+  {
+   "date": "1985",
+   "title": "Acorn ARM1",
+   "text": "A RISC chip from Acorn, with about 25,000 transistors where the 386 had 275,000. It drew about 0.1 W, and the 386 nearly 2 W. Later: Phones would need parts that use little energy.",
+   "picture": "../visuals/01-history-arm.svg",
+   "source": "https://www.righto.com/2015/12/reverse-engineering-arm1-ancestor-of.html"
+  },
+  {
+   "date": "1987",
+   "title": "RISC families",
+   "text": "Sun began to ship machines with SPARC, which came out of Berkeley’s RISC project. Stanford’s project became the company MIPS, and IBM returned with its RISC System/6000 in 1990. The other side: Complex instructions make programs shorter, so they need less memory.",
+   "source": "https://homes.cs.washington.edu/~lazowska/cra/risc.html"
+  },
+  {
+   "date": "1989",
+   "title": "Intel 486",
+   "text": "An 8 KB cache and the floating-point unit moved onto the chip. The bill: 1.2 million transistors by Intel’s count, over four times the 386.",
+   "picture": "../visuals/01-history-c486.svg",
+   "source": "https://www.custompc.com/retro-tech-the-intel-486"
+  },
+  {
+   "date": "1995",
+   "title": "Pentium Pro",
+   "text": "It let later instructions pass one that was stuck, and split x86 instructions into simpler steps inside. The bill: Older 16-bit code ran poorly, and working ahead left a hidden risk.",
+   "picture": "../visuals/01-history-ooo.svg",
+   "source": "https://www.raspberrypi.com/news/90s-retro-tech-intel-pentium-pro-custom-pc-230/"
+  },
+  {
+   "date": "2003",
+   "title": "AMD64",
+   "text": "AMD stretched x86 to 64 bits, past the 4 GB limit, and old 32-bit programs still ran. Meanwhile: Itanium, a rival 64-bit design, sold slowly. In 2004 Computerworld blamed its poor support for 32-bit programs.",
+   "picture": "../visuals/01-history-w64.svg",
+   "source": "https://www.computerworld.com/article/1704794/64-bit-cpus.html"
+  },
+  {
+   "date": "2004",
+   "title": "The heat wall",
+   "text": "Intel once expected the Pentium 4 design to reach 10 GHz. It stopped at 3.8 GHz. The bill: Clock speed was no longer an easy way to get faster.",
+   "picture": "../visuals/01-history-heat.svg",
+   "source": "https://www.computerworld.com/article/1711338/intel-reaches-pentium-4-speed-limit-at-3-8-ghz.html"
+  },
+  {
+   "date": "2005",
+   "title": "Two cores",
+   "text": "By Intel’s account, its Pentium D put two cores to work. By IBM’s account, its Power4 had already done so in 2001. The bill: Only programs rewritten to run in parallel gained fully.",
+   "picture": "../visuals/01-history-two.svg",
+   "source": "https://www.intel.com/pressroom/archive/releases/2005/20050526comp.htm"
+  },
+  {
+   "date": "2010",
+   "title": "RISC-V",
+   "text": "An instruction set begun at Berkeley in May 2010. Its own organization calls the specification open and free of royalties, so anyone may build a core without paying a fee for it. The bill (a guess): Chips may differ too much to share software. The answer is a fixed list of features that software can count on, the RVA23 profile, ratified in October 2024.",
+   "source": "https://riscv.org/about/"
+  },
+  {
+   "date": "2011",
+   "title": "Phones mix their cores",
+   "text": "Phones need parts that use little energy. That favors the system on a chip, which joins the processor with most of a computer’s other main parts. In October 2011 Arm announced big.LITTLE. By its account, a large and a small core share an instruction set, so light work can move to the small one, which uses less energy. The bill: The operating system has to allow for cores of different strength.",
+   "picture": "../visuals/01-history-phone.svg",
+   "source": "https://www.electronicdesign.com/microcontrollers/little-core-shares-big-core-architecture"
+  },
+  {
+   "date": "2017",
+   "title": "Chiplets",
+   "text": "AMD’s first Epyc server processor joined four smaller dies in one package. The bill: More silicon in total, by AMD’s estimate, for links and repeated logic.",
+   "picture": "../visuals/01-history-four.svg",
+   "source": "https://hexus.net/tech/news/cpu/107080-amd-epyc-7000-series-cpus-released-take-fight-intel-xeons/?page=2"
+  },
+  {
+   "date": "2018",
+   "title": "Meltdown and Spectre",
+   "text": "Researchers showed that work a processor does ahead of time and then discards can still leak secrets. The bill: The repairs cost speed.",
+   "picture": "../visuals/01-history-leak.svg",
+   "source": "https://projectzero.google/2018/01/reading-privileged-memory-with-side.html"
+  },
+  {
+   "date": "2020",
+   "title": "Servers and PCs follow phones",
+   "text": "Amazon had announced its Arm-based Graviton server processor in November 2018. In November 2020 Apple announced the M1, a system on a chip for Macs with, by its own description, four fast and four efficient cores. The bill: When Intel’s Alder Lake brought mixed cores to x86 desktops in 2021, its 512-bit vectors were switched off, because the small cores lacked them.",
+   "source": "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/"
+  },
+  {
+   "date": "2026",
+   "title": "AMD EPYC 9006",
+   "text": "Up to 256 cores and, by a press figure, 203 billion transistors. The example AMD has shown uses eight core dies and two for input and output. AMD says the first models have been shipping since 10 November. The bill: A program gains fully from many cores only if it is rewritten to run in parallel.",
+   "picture": "../visuals/01-history-many.svg",
+   "source": "https://www.servethehome.com/amd-takes-the-lid-off-of-next-gen-epyc-9006-venice-as-zen-6-comes-to-servers/"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "kind": "diagram",
+ "title": "What goes with a microcontroller: a simplified map, as of December 2026",
+ "picture": "../visuals/08-lesson-more-than-a-chip.svg",
+ "parts": [
+  {
+   "x": 50,
+   "y": 21.5,
+   "name": "Processor core",
+   "text": "The processor inside the chip. All six large suppliers in this lesson use at least one core from Arm. Some also design cores of their own, such as TriCore at Infineon. A guess: a core of its own saves a maker license fees and ties customers in, but the maker must then pay for the tools as well."
+  },
+  {
+   "x": 50,
+   "y": 46.2,
+   "name": "Memory and peripherals",
+   "text": "Peripherals are helper blocks, such as timers and converters. Texas Instruments (TI) calls microcontrollers “self-contained systems with a processor core, memory and peripherals”. In October 2026, by the company’s account, the RX line of Renesas took in magnetic memory (MRAM)."
+  },
+  {
+   "x": 50,
+   "y": 70.8,
+   "name": "Extra blocks",
+   "text": "Two examples. Espressif’s ESP32-S31, on sale since July 2026, has three kinds of radio link. Nordic’s nRF54LM20B has a block for machine learning."
+  },
+  {
+   "x": 15.6,
+   "y": 21.5,
+   "name": "Programming tools",
+   "text": "Some come from outside the microcontroller makers in this lesson. IAR, whose tools serve embedded developers, the people who program chips like these, belongs to Qt Group. Arduino has belonged to Qualcomm since October 2025."
+  },
+  {
+   "x": 15.6,
+   "y": 46.2,
+   "name": "Ready-written software",
+   "text": "Arm gives away CMSIS, its common software layer, under an open license. Other software can tie a product to one maker. A public copy of a license from ST, in its 2018 version, let the software run only on or with an ST device. Newer versions could not be read, so check the current text."
+  },
+  {
+   "x": 15.6,
+   "y": 70.8,
+   "name": "Operating system",
+   "text": "Zephyr is open source and hosted by the Linux Foundation. TI and Infineon moved up to a higher level of membership, called Platinum, in October 2026. FreeRTOS, also open source, had a long-term release from Amazon Web Services in May 2026, with two years of critical fixes."
+  },
+  {
+   "x": 84.4,
+   "y": 21.5,
+   "name": "Factory",
+   "text": "The maker’s own, or a foundry, an outside supplier that makes chips for others. ST bought about 25% of its silicon by value from foundries in 2025. A guess: owning a factory helps to protect the supply of old parts, but only while the owner keeps it."
+  },
+  {
+   "x": 84.4,
+   "y": 46.2,
+   "name": "Sellers and delivery time",
+   "text": "The distributor Avnet Silica put every class of microcontroller at 26 weeks or more, in a report of August 2026. Such a figure describes whole groups of parts at one seller, so a given chip can differ."
+  },
+  {
+   "x": 84.4,
+   "y": 70.8,
+   "name": "Supply promise",
+   "text": "How long a maker says that a part will stay available. As read in December 2026, NXP promises at least 10 or 15 years from launch for products in its program, and Espressif at least 12 years for most of its chips."
+  }
+ ]
+}

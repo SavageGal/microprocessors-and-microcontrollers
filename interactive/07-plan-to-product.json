@@ -1,0 +1,129 @@
+{
+ "kind": "flow",
+ "title": "From plan to product: routes of an Arm-based processor, as of December 2026",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Does the company design its own cores?",
+   "text": "A core is a part that fetches the instructions of a program by itself. The chart is simplified: it does not show every route.",
+   "next": [
+    {
+     "to": "b",
+     "label": "Yes"
+    },
+    {
+     "to": "c",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "It designs cores for the Arm instruction set",
+   "text": "Qualcomm does this with its Oryon cores. An instruction set fixes which instructions a processor supports.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "It takes cores that Arm has designed",
+   "text": "MediaTek does this in its Dimensity 9600 Pro, and builds a chip around them.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Engineers work out the chip with design software",
+   "text": "The software helps to bring the design into a form that a factory can make. Synopsys, Cadence and Siemens EDA are the three largest suppliers, by an estimate of the research firm SemiAnalysis in May 2026.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Does the company make the chip itself?",
+   "next": [
+    {
+     "to": "f",
+     "label": "Yes"
+    },
+    {
+     "to": "g",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Its own factory makes the chip",
+   "text": "Samsung is an example. Its Exynos 2700 is listed as in mass production on Samsung’s second 2 nm process, by a trade report of December 22, 2026, that cites Samsung.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "A foundry makes the chip",
+   "text": "A foundry makes chips for other companies. TSMC is one. TechInsights, in an analysis it calls preliminary, identifies TSMC’s N2 process in Apple’s A20 Pro.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "The chip is packaged and tested",
+   "text": "Joining several pieces of silicon in one package is called advanced packaging here. Some chip makers do it themselves. The research firm IDC wrote in March 2026 that TSMC is short of capacity for it and that more of the work goes to outside firms. ASE is one of those firms.",
+   "next": [
+    {
+     "to": "i"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "How does it reach its users?",
+   "text": "Here are three of the ways.",
+   "next": [
+    {
+     "to": "j",
+     "label": "In the company’s own products"
+    },
+    {
+     "to": "k",
+     "label": "In rented computers"
+    },
+    {
+     "to": "l",
+     "label": "In other brands’ machines"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "title": "It is sold inside the company’s own products",
+   "text": "Apple is an example. It gave November 6, 2026, as the day that two of its computers with the M6 would go on sale."
+  },
+  {
+   "id": "k",
+   "title": "Customers rent a machine that contains it",
+   "text": "Amazon, Google and Microsoft offer their processors this way."
+  },
+  {
+   "id": "l",
+   "title": "Other brands build it into their machines",
+   "text": "Nvidia is an example. It announced on October 16, 2026, that RTX Spark laptops from six brands were on sale worldwide."
+  }
+ ]
+}

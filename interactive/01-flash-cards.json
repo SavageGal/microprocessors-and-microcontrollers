@@ -1,0 +1,138 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: how the microprocessor evolved",
+ "cards": [
+  {
+   "front": "Which microprocessor was first on sale, and when?",
+   "back": "The Intel 4004, in November 1971.",
+   "hint": "History",
+   "source": "https://www.guinnessworldrecords.com/world-records/first-microprocessor"
+  },
+  {
+   "front": "What did Busicom, the first customer, make?",
+   "back": "Calculators. By Intel’s account, it asked for twelve custom chips and was offered four, one of them programmable.",
+   "hint": "History",
+   "source": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-intel-4004.html"
+  },
+  {
+   "front": "Why was the 6502 important in 1975?",
+   "back": "Price: $25, when an 8080 or 6800 cost almost $200.",
+   "hint": "History",
+   "source": "https://spectrum.ieee.org/chip-hall-of-fame-mos-technology-6502-microprocessor"
+  },
+  {
+   "front": "What was the 8086 a stand-in for?",
+   "back": "The iAPX 432, Intel’s intended flagship, which was still in development.",
+   "hint": "History",
+   "source": "https://www.righto.com/2020/06/a-look-at-die-of-8086-processor.html"
+  },
+  {
+   "front": "Why could rivals build IBM-compatible PCs?",
+   "back": "IBM held no exclusive rights to the processor or to DOS.",
+   "hint": "History",
+   "source": "https://spectrum.ieee.org/how-the-ibm-pc-won-then-lost-the-personal-computer-market"
+  },
+  {
+   "front": "What did the 486 bring onto the chip?",
+   "back": "An 8 KB cache and the floating-point unit.",
+   "hint": "History",
+   "source": "https://www.custompc.com/retro-tech-the-intel-486"
+  },
+  {
+   "front": "Where did the Pentium 4’s clock stop?",
+   "back": "At 3.8 GHz in November 2004. Intel had once expected the design to reach 10 GHz.",
+   "hint": "History",
+   "source": "https://www.computerworld.com/article/1711338/intel-reaches-pentium-4-speed-limit-at-3-8-ghz.html"
+  },
+  {
+   "front": "Who extended x86 to 64 bits, and when?",
+   "back": "AMD, with Opteron in April 2003. Intel followed in 2004.",
+   "hint": "History",
+   "source": "https://www.computerworld.com/article/1704794/64-bit-cpus.html"
+  },
+  {
+   "front": "Why did the industry turn to several cores?",
+   "back": "Supply voltage stopped falling as before, so faster clocks made more heat than a package could shed.",
+   "hint": "Ideas",
+   "source": "https://spectrum.ieee.org/the-trouble-with-multicore"
+  },
+  {
+   "front": "What is the catch with more cores?",
+   "back": "Only software rewritten to run in parallel gets the full gain.",
+   "hint": "Ideas",
+   "source": "https://spectrum.ieee.org/the-trouble-with-multicore"
+  },
+  {
+   "front": "Why split a large die into chiplets?",
+   "back": "Large dies fail more often than small ones, because more area means more places for a flaw.",
+   "hint": "Ideas",
+   "source": "https://technav.ieee.org/topic/chiplets/"
+  },
+  {
+   "front": "What did Meltdown and Spectre exploit?",
+   "back": "Traces left in the cache by work the processor had done ahead of time and thrown away.",
+   "hint": "Ideas",
+   "source": "https://projectzero.google/2018/01/reading-privileged-memory-with-side.html"
+  },
+  {
+   "front": "How did the Pentium Pro answer RISC?",
+   "back": "It translated x86 instructions into simpler internal steps, called micro-operations.",
+   "hint": "Ideas",
+   "source": "https://www.raspberrypi.com/news/90s-retro-tech-intel-pentium-pro-custom-pc-230/"
+  },
+  {
+   "front": "Why do experts disagree about the first microprocessor?",
+   "back": "They define the word differently. Four-Phase’s AL1, for example, had registers and arithmetic on one chip but its control logic elsewhere. Writer Steven Leibson leaves it out for spreading the basic functions over several chips.",
+   "hint": "Ideas",
+   "source": "https://www.computerhistory.org/blog/who-invented-the-microprocessor/"
+  },
+  {
+   "front": "Cache",
+   "back": "Small, fast memory on or near the processor chip. It keeps recently used data, which is likely to be needed again.",
+   "hint": "Words",
+   "source": "https://www.lighterra.com/papers/modernmicroprocessors/"
+  },
+  {
+   "front": "Pipeline",
+   "back": "Starting one instruction before the last has finished.",
+   "hint": "Words",
+   "source": "https://www.lighterra.com/papers/modernmicroprocessors/"
+  },
+  {
+   "front": "Superscalar",
+   "back": "Able to start several instructions at the same time.",
+   "hint": "Words",
+   "source": "https://www.lighterra.com/papers/modernmicroprocessors/"
+  },
+  {
+   "front": "Out-of-order execution",
+   "back": "Letting later instructions run while an earlier one waits.",
+   "hint": "Words",
+   "source": "https://www.lighterra.com/papers/modernmicroprocessors/"
+  },
+  {
+   "front": "Segment",
+   "back": "One of the 64 KB windows through which the 8086 saw its 1 MB of memory.",
+   "hint": "Words",
+   "source": "https://hackaday.com/2026/07/06/he-comes-to-bury-segmented-memory-not-to-praise-it/"
+  },
+  {
+   "front": "RISC",
+   "back": "Reduced instruction set computing: a few simple instructions that allow a short clock cycle.",
+   "hint": "Words",
+   "source": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1982/5449.html"
+  },
+  {
+   "front": "SIMD",
+   "back": "Single instruction, multiple data: one instruction works on several values at once.",
+   "hint": "Words",
+   "source": "https://archive.org/download/bitsavers_intelMMX24ctureMMXTechnologyDevelopersManualMar199_3007833/243006-001_Intel_Architecture_MMX_Technology_Developers_Manual_Mar1996_djvu.txt"
+  },
+  {
+   "front": "Chiplet",
+   "back": "A die designed to work with others in one package.",
+   "hint": "Words",
+   "source": "https://technav.ieee.org/topic/chiplets/"
+  }
+ ]
+}

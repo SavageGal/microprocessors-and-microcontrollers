@@ -1,0 +1,79 @@
+{
+ "kind": "flow",
+ "title": "When a microcontroller is the wrong choice",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Does the product need Linux, or external memory?",
+   "text": "Jacko Wilbrink, then of Microchip, gave these two triggers in 2019. He marketed microprocessors when he wrote. The order of the questions in this chart is only for reading.",
+   "next": [
+    {
+     "to": "b",
+     "label": "Yes"
+    },
+    {
+     "to": "d",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Consider a microprocessor",
+   "text": "Without a memory management unit, Linux runs only with limits. Wilbrink also warned about price: once extra chips are needed for memory, the microprocessor may turn out the cheaper system.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Or use both",
+   "text": "Linux suits quick control of single pins badly, Raspberry Pi said in 2021. In many projects, it added, a microcontroller sits beside one of its computers and looks after the pins."
+  },
+  {
+   "id": "d",
+   "title": "Does it need very fast control loops, or highly parallel processing?",
+   "next": [
+    {
+     "to": "e",
+     "label": "Yes"
+    },
+    {
+     "to": "f",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Consider an FPGA",
+   "text": "This is a chip whose circuits can be rearranged after it is made. It can do many operations at once, but generally draws more power."
+  },
+  {
+   "id": "f",
+   "title": "Is the volume very large, or must the design be protected from copying?",
+   "next": [
+    {
+     "to": "g",
+     "label": "Yes"
+    },
+    {
+     "to": "h",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Consider a custom chip",
+   "text": "It is hard to reverse engineer, writes John Blyler. A speaker whom his article quotes but does not name warns of a one-off design cost that is heavy in proportion. A guess: volume is what repays it."
+  },
+  {
+   "id": "h",
+   "title": "None of these reasons applies",
+   "text": "This chart gives no reason against a microcontroller."
+  }
+ ]
+}

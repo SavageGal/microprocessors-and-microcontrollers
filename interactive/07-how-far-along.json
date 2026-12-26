@@ -1,0 +1,107 @@
+{
+ "kind": "flow",
+ "title": "How far along is it? Reading company news, with examples as of December 2026",
+ "steps": [
+  {
+   "id": "a",
+   "title": "What does the news say?",
+   "text": "The five answers use words as this lesson does.",
+   "next": [
+    {
+     "to": "b",
+     "label": "It is shown or promised"
+    },
+    {
+     "to": "c",
+     "label": "Trial parts are with customers"
+    },
+    {
+     "to": "d",
+     "label": "Deliveries have begun"
+    },
+    {
+     "to": "e",
+     "label": "The seller says “generally available”"
+    },
+    {
+     "to": "f",
+     "label": "It speaks of volume production"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Announced",
+   "text": "Example: in June 2026 Qualcomm announced a server processor with its own cores. It expects to sell it from 2028.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Sampling",
+   "text": "Example: Micron’s HBM4E, a type of stacked memory, was sampling by a report of December 18, 2026.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Shipping",
+   "text": "Example: Intel’s Xeon 6+ was shipping on June 1, 2026, by the review site ServeTheHome.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Generally available",
+   "text": "This is the seller’s own phrase. AMD used it for its EPYC 9006 on November 10, 2026, but only for the models that fit the SP7 socket. From Amazon, Google or Microsoft it means that a customer can rent a machine, not buy a chip.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Volume production",
+   "text": "This describes a factory. TSMC, for example, says that its N2 process has been in volume production since the last quarter of 2025.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Whose word is it?",
+   "next": [
+    {
+     "to": "h",
+     "label": "The company’s own"
+    },
+    {
+     "to": "i",
+     "label": "Someone else’s"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Keep the company’s name beside the fact",
+   "text": "Its word is not wrong for being its own, but it may not have been confirmed by anyone else."
+  },
+  {
+   "id": "i",
+   "title": "Name that source",
+   "text": "It may be a news report, a trade site or a research firm. Some of them pass on what the company told them."
+  }
+ ]
+}

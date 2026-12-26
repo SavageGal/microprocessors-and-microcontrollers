@@ -1,0 +1,133 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: the science inside a chip",
+ "cards": [
+  {
+   "front": "What does doping do?",
+   "back": "It sets the number of charge carriers. Phosphorus releases mobile electrons and makes silicon n-type. Boron releases holes and makes it p-type.",
+   "hint": "Ideas",
+   "source": "https://truenano.com/PSD20/chapter2/ch2_6.htm"
+  },
+  {
+   "front": "How does the gate switch a current it never touches?",
+   "back": "Across a layer of oxide. In an n-channel transistor, a positive gate voltage draws in electrons until the p-type surface behaves as n-type and joins source to drain.",
+   "hint": "Ideas",
+   "source": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c3/c3s1/"
+  },
+  {
+   "front": "What happens in a settled CMOS gate?",
+   "back": "Only one of its two networks is on. In this simple picture, once the output reaches its final voltage, the current dies away.",
+   "hint": "Ideas",
+   "source": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c3/c3s1/"
+  },
+  {
+   "front": "Is the floor of 60 mV for a tenfold change in current absolute?",
+   "back": "Most people take it to be, Kin Cheung of the US standards institute NIST wrote in 2010. He proposed a way under it: a source with a specially shaped set of electron states.",
+   "hint": "Ideas",
+   "source": "https://www.nist.gov/publications/60-mvdec-300-k-limit-mosfet-subthreshold-swing"
+  },
+  {
+   "front": "Why is voltage the strongest lever on switching power?",
+   "back": "The power rises with its square. At 1 V a circuit uses less than a tenth of the power it would at 3.3 V, if its frequency and capacitance stay the same.",
+   "hint": "Ideas",
+   "source": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c8/c8s1/"
+  },
+  {
+   "front": "How do heat and leakage feed each other?",
+   "back": "Leakage warms the chip, and a warmer chip leaks more.",
+   "hint": "Ideas",
+   "source": "https://spectrum.ieee.org/hot-chips"
+  },
+  {
+   "front": "How do Moore’s Law and Dennard’s rule differ?",
+   "back": "Moore’s was about economics: how many components make each one cheapest. Dennard’s was about physics: what shrinking does to a transistor’s speed and power.",
+   "hint": "Ideas",
+   "source": "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/"
+  },
+  {
+   "front": "What does “3 nm” measure?",
+   "back": "Nothing on the chip. In a “5 nm” chip, by the IEEE’s device roadmap, gates repeat every 48 nm and metal lines every 36 nm.",
+   "hint": "Ideas",
+   "source": "https://spectrum.ieee.org/a-better-way-to-measure-progress-in-semiconductors"
+  },
+  {
+   "front": "How much copper is left in a 10 nm line?",
+   "back": "Just 2 to 4 nm. The rest is a barrier film around the metal, which does not work if it is thinner than 3 to 4 nm.",
+   "hint": "Limits",
+   "picture": "../visuals/03-lesson-wire.svg",
+   "source": "https://semiengineering.com/the-end-of-copper-interconnects/"
+  },
+  {
+   "front": "How far did TSMC’s smallest SRAM cell shrink from N5 to N2?",
+   "back": "Not at all, by published reports: 0.021 µm² on both. N3B reached 0.0199 µm², but N3E went back to 0.021 µm². N2 still fits more SRAM into the same area.",
+   "hint": "Limits",
+   "source": "https://newsletter.semianalysis.com/p/tsmcs-3nm-conundrum-does-it-even"
+  },
+  {
+   "front": "Why does DRAM need refreshing?",
+   "back": "Its bit is charge on a capacitor, and the charge leaks away. In DDR3 memory, 64 ms is the usual gap between two refreshes of a row.",
+   "hint": "Memory",
+   "source": "https://ar5iv.labs.arxiv.org/html/1807.05102"
+  },
+  {
+   "front": "Which goods gave CMOS its first big sales?",
+   "back": "Digital watches and other goods that ran on batteries.",
+   "hint": "History",
+   "source": "https://www.computerhistory.org/siliconengine/complementary-mos-circuit-configuration-is-invented/"
+  },
+  {
+   "front": "Band gap",
+   "back": "The energy that an electron held by its atom must receive, at the least, before it can carry current.",
+   "hint": "Words",
+   "source": "https://www.pveducation.org/pvcdrom/pn-junctions/band-gap"
+  },
+  {
+   "front": "Hole",
+   "back": "A gap that acts like a positive charge.",
+   "hint": "Words",
+   "source": "https://truenano.com/PSD20/chapter2/ch2_3.htm"
+  },
+  {
+   "front": "Threshold voltage",
+   "back": "The gate voltage at which the channel forms. Three terms add up to it: one set by the silicon, one dropped across the oxide, and the flatband voltage.",
+   "hint": "Words",
+   "source": "https://truenano.com/PSD20/chapter7/ch7_4.htm"
+  },
+  {
+   "front": "Subthreshold swing",
+   "back": "The gate voltage needed to change the current tenfold, below the threshold. The floor is about 60 mV at room temperature.",
+   "hint": "Words",
+   "source": "https://iue.tuwien.ac.at/phd/stockinger/node13.html"
+  },
+  {
+   "front": "Drain-induced barrier lowering",
+   "back": "In a short transistor, the drain’s voltage helps carriers over an energy barrier that only the gate should control.",
+   "hint": "Words",
+   "source": "https://iue.tuwien.ac.at/phd/gehring/node14.html"
+  },
+  {
+   "front": "Leakage power",
+   "back": "The cost of simply being switched on. One part flows below the threshold. Another tunnels through the gate insulator.",
+   "hint": "Words",
+   "source": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c8/c8s1/"
+  },
+  {
+   "front": "Setup time and hold time",
+   "back": "Data must be steady for the setup time before the clock edge, and for the hold time after it.",
+   "hint": "Words",
+   "source": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c5/c5s1/"
+  },
+  {
+   "front": "Metastability",
+   "back": "When an outside signal ignores the clock’s rules, a storage loop can balance between its two states. It may then take any length of time to fall one way.",
+   "hint": "Words",
+   "source": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c6/c6s1/"
+  },
+  {
+   "front": "CFET",
+   "back": "Complementary FET: one type of transistor on top of the other. Research only as of December 2026. A June 2026 report expects it on sale in about 2032.",
+   "hint": "Words",
+   "source": "https://spectrum.ieee.org/cfet-intel-samsung-tsmc"
+  }
+ ]
+}

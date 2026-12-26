@@ -1,0 +1,139 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: companies working on microprocessors, December 2026",
+ "cards": [
+  {
+   "front": "What are two ways to build a chip on Arm?",
+   "back": "Design your own cores for the Arm instruction set, as Qualcomm does, or take cores that Arm has designed and build a chip around them, as MediaTek does.",
+   "hint": "Ideas",
+   "source": "https://www.servethehome.com/qualcomm-unveils-snapdragon-8-elite-gen-6-and-elite-extreme-gen-6-next-gen-flagship-mobile-chips/"
+  },
+  {
+   "front": "Amazon says that machines with Graviton5 are “generally available”. What can a customer do?",
+   "back": "Rent a machine that has the processor inside. The phrase does not mean that the chip itself is for sale.",
+   "hint": "Ideas",
+   "source": "https://aws.amazon.com/about-aws/whats-new/2026/06/ec2-m9g-m9gd-instances-graviton5-processors-available"
+  },
+  {
+   "front": "From which two streams does Arm report its revenue?",
+   "back": "Licenses and other sources, $773 million, and royalties, $670 million. Both are Arm’s figures for the quarter reported on November 4, 2026.",
+   "hint": "Ideas",
+   "source": "https://newsroom.arm.com/news/arm-q2-fye27-results"
+  },
+  {
+   "front": "Name three processor lines besides x86, Arm and RISC-V.",
+   "back": "IBM’s Power, for vital business computing; IBM’s z, its mainframe line; and LoongArch, used by Loongson in China.",
+   "hint": "Ideas",
+   "source": "https://loongson.cn/EN/product/show?id=44"
+  },
+  {
+   "front": "Which three companies lead in chip design software?",
+   "back": "Synopsys, Cadence and Siemens EDA. In May 2026 the research firm SemiAnalysis put them at over 85% of the market together, without saying exactly what it counts. Added up, TrendForce’s 2024 figures give 74%.",
+   "hint": "Ideas",
+   "source": "https://newsletter.semianalysis.com/p/eda-market-primer?open=false"
+  },
+  {
+   "front": "Who sells the machines that print with extreme ultraviolet light?",
+   "back": "Only ASML, according to Reuters in September 2026. A Financial Times article of October 2026 also calls its position a monopoly.",
+   "hint": "Ideas",
+   "source": "https://www.thestar.com.my/tech/tech-news/2026/09/14/analysis-asml-extends-chipmaking-dominance-as-customers-embrace-high-na"
+  },
+  {
+   "front": "Why might a few narrow points limit the whole chip industry?",
+   "back": "A guess: a factory with money and orders still has nowhere else to buy an EUV machine, and one firm supplies the mirrors inside it.",
+   "hint": "Ideas",
+   "picture": "../visuals/07-lesson-narrow.svg",
+   "source": "https://fortune.com/2026/12/18/inside-europes-fight-to-protect-technology-behind-chipmaking-edge-zeiss/"
+  },
+  {
+   "front": "Which chip material comes from a company that also makes the seasoning MSG?",
+   "back": "Build-up film, from Ajinomoto. The Korean news site Edaily gave it a near-monopoly in the film for high-performance chips in August 2026. The research firm QYResearch put it at about 96% of the whole film market in January 2026.",
+   "hint": "Ideas",
+   "source": "https://en.edaily.co.kr/news/eda202608265585/"
+  },
+  {
+   "front": "Which country’s companies supply most photoresist for EUV printing?",
+   "back": "Japan’s. The research firm QYResearch gives Tokyo Ohka Kogyo, JSR and Shin-Etsu Chemical about 90% between them in 2025. Unnamed industry estimates, cited by Tom’s Hardware in May 2026, give nearly 85% by production volume.",
+   "hint": "Ideas",
+   "source": "https://www.digitaltoday.co.kr/en/view/34628/japans-materials-grip-strengthens-in-2-nanometre-era"
+  },
+  {
+   "front": "TSMC says that its 2 nm process is in volume production. What sales figure goes with that?",
+   "back": "In its results for the third quarter of 2026, 8% of wafer revenue came from 2 nm. This figure is also TSMC’s own.",
+   "hint": "Ideas",
+   "source": "https://pr.tsmc.com/english/news/3346"
+  },
+  {
+   "front": "On October 29, 2026, Samsung said that its foundry kept winning 2 nm orders. What does that not show?",
+   "back": "How many chips it ships. Winning orders is not the same as shipping, and the release gives no 2 nm volume.",
+   "hint": "Ideas",
+   "source": "https://news.samsungsemiconductor.com/global/samsung-electronics-announces-third-quarter-2026-results/"
+  },
+  {
+   "front": "TrendForce gives TSMC 74% of foundry revenue for the third quarter of 2026. What can its ranking not show?",
+   "back": "How much Intel makes for itself. The text of the ranking does not mention Intel. Counterpoint Research gives TSMC 75%, without stating the basis.",
+   "hint": "Ideas",
+   "source": "https://www.trendforce.com/presscenter/news/20261210-13349.html"
+  },
+  {
+   "front": "How were phone chips shared out in the third quarter of 2026?",
+   "back": "Counterpoint Research counts units: MediaTek 28%, Qualcomm 23%, Apple 21%. No second independent estimate was found. A share of units is not a share of money.",
+   "hint": "Ideas",
+   "source": "https://counterpointresearch.com/insights/global-smartphone-apsoc-market-share-quarterly"
+  },
+  {
+   "front": "What share of PC processors was Arm-based in the second quarter of 2026?",
+   "back": "15.3%, by Mercury Research’s estimate for x86 and Arm together; units or revenue not stated. Mercury calls it less certain, because nobody collects Arm-based chips’ revenue centrally. The press repeated it for the third quarter, which is not established.",
+   "hint": "Ideas",
+   "source": "https://techradar.com/pro/cpu-shipments-fall-as-consumers-pay-the-cost-for-price-rises-but-amd-grows-its-share"
+  },
+  {
+   "front": "How much public money had the United States awarded to chip companies by July 15, 2026?",
+   "back": "About $31.7 billion to 24 companies, by the Government Accountability Office’s count. By April 2026, $13.1 billion had been paid out.",
+   "hint": "Ideas",
+   "source": "https://files.gao.gov/reports/GAO-26-109121/index.html"
+  },
+  {
+   "front": "Electronic design automation (EDA)",
+   "back": "The software that engineers use to work out a chip’s design in a form that a foundry can make.",
+   "hint": "Words",
+   "source": "https://newsletter.semianalysis.com/p/eda-market-primer?open=false"
+  },
+  {
+   "front": "IP block",
+   "back": "Part of a chip that one firm designs and others build into their own chips. IP is short for intellectual property.",
+   "hint": "Words",
+   "source": "https://newsletter.semianalysis.com/p/eda-market-primer?open=false"
+  },
+  {
+   "front": "Fab",
+   "back": "A chip factory. The word is short for fabrication.",
+   "hint": "Words",
+   "source": "https://www.techtarget.com/searchstorage/definition/semiconductor-fab"
+  },
+  {
+   "front": "Risk production",
+   "back": "A stage before volume production. Intel’s 18A-P process entered it in June 2026, says Intel.",
+   "hint": "Words",
+   "source": "https://gcn.com/18a-chip-process-intel-signs-first/23486/"
+  },
+  {
+   "front": "High NA",
+   "back": "A newer type of ASML’s machines for printing with extreme ultraviolet light.",
+   "hint": "Words",
+   "source": "https://www.asml.com/en/products/euv-lithography-systems"
+  },
+  {
+   "front": "Advanced packaging",
+   "back": "As used here: joining several dies in one package, with very dense wiring from die to die. A die is one of the separate chips cut from a wafer.",
+   "hint": "Words",
+   "source": "https://technav.ieee.org/topic/chiplets/"
+  },
+  {
+   "front": "High-bandwidth memory (HBM)",
+   "back": "Memory dies piled up to move data faster. SK hynix, Samsung and Micron make it.",
+   "hint": "Words",
+   "source": "https://semiengineering.com/knowledge_centers/memory/volatile-memory/dynamic-random-access-memory/high-bandwidth-memory/"
+  }
+ ]
+}

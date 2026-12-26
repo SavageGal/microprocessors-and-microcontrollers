@@ -1,0 +1,75 @@
+{
+ "kind": "flow",
+ "title": "Which microcontroller was first?",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Does a chip sold for one purpose count?",
+   "text": "The answer depends on this choice. Try both paths.",
+   "next": [
+    {
+     "to": "b",
+     "label": "Yes"
+    },
+    {
+     "to": "e",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Then look at calculator chips",
+   "text": "The test is a processor, memory, and input and output on a single chip.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Mostek MK6010, late 1970",
+   "text": "The earliest one-chip calculator that the sources used here describe. The date is writer Steven Leibson’s. The Old Calculator Museum holds a newspaper report on Mostek’s chip from February 1971. No source used here says whether the chip ran a stored program, so it may not have been a microcontroller.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "TI TMS1802NC, September 1971",
+   "text": "This one did hold a program. Leibson gives the title to the calculator chips that Gary Boone and Michael Cochran designed at TI.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Then it must be sold for general use",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "TI TMS1000, announced in 1974",
+   "text": "Two sources put it first, each with a condition. For chip historian Ken Shirriff it is commercial sale, and for Hackaday it is large volumes. Steven Leibson puts the same family second, after the calculator chips.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "The definition decides",
+   "text": "There is no single answer. Whoever names a first chip should also name the test."
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "kind": "timeline",
+ "title": "Twelve months in processors, to late December 2026",
+ "events": [
+  {
+   "date": "December 29, 2025",
+   "title": "Nvidia’s $5 billion in Intel",
+   "text": "It became known that Nvidia had completed an investment of $5 billion in Intel. Nvidia also has a server processor of its own, as the event of September 2 shows.",
+   "source": "https://finance.yahoo.com/news/nvidia-makes-good-key-2025-222517139.html"
+  },
+  {
+   "date": "March 2026",
+   "title": "Arm adds chips of its own",
+   "text": "Arm had supplied designs for others to build on. Now it added finished chips to its range, with a data-center processor of its own, the AGI CPU, and Meta as main partner. By Arm’s account, it had taken orders as of November 4, 2026, but commercial deliveries were still ahead. A guess: This puts Arm in competition with companies that build on its instruction set, because Nvidia sells Arm-based server processors too.",
+   "source": "https://newsroom.arm.com/news/arm-agi-cpu-launch"
+  },
+  {
+   "date": "April 9, 2026",
+   "title": "SiFive says it has raised $400 million",
+   "text": "SiFive supplies core designs for RISC-V, an instruction set that its organization calls open and free of royalties. The investors in this round include Nvidia, which sells Arm-based processors.",
+   "source": "https://www.sifive.com/press/sifive-raises-400-million-to-accelerate-high-performance-risc-v-data-center-solutions"
+  },
+  {
+   "date": "June 1, 2026",
+   "title": "Intel’s Xeon 6+ is shipping",
+   "text": "Shipping means here that deliveries of this server processor had begun. That is the word of the review site ServeTheHome; Intel itself reports the launch. In October Intel said that demand for its Xeon processors was so strong that finding more supply came first.",
+   "source": "https://www.servethehome.com/intel-xeon-6-clearwater-forest-is-out/"
+  },
+  {
+   "date": "June 1, 2026",
+   "title": "A chip manufacturer buys processor cores",
+   "text": "GlobalFoundries bought the ARC processor business of Synopsys, which sells chip design software. Together with MIPS, bought in August 2025, this made a chip manufacturer an owner of processor cores. GlobalFoundries puts the total price of ARC at $455 million.",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001709048/000170904826000261/gfs-20260930_d2.htm"
+  },
+  {
+   "date": "June 10, 2026",
+   "title": "Amazon rents out Graviton5",
+   "text": "Amazon says that rented machines with its Graviton5 processor became generally available. That means a customer can rent a machine, not buy a chip. Google had said the same of its N4A machines, which use its Axion processor, on January 27.",
+   "picture": "../visuals/07-lesson-rent.svg",
+   "source": "https://aws.amazon.com/about-aws/whats-new/2026/06/ec2-m9g-m9gd-instances-graviton5-processors-available"
+  },
+  {
+   "date": "July 15, 2026",
+   "title": "ASML on its newer machine at Intel",
+   "text": "ASML makes chip-printing machines. It said that some of Intel’s Core Ultra Series 3 chips were in high-volume manufacturing with High NA, a newer type of machine. The limits, by ASML’s account: High NA prints only certain layers of Intel’s 18A process, and the older machines are approved for the same layers. Intel confirmed in September that only certain layers are printed this way. A guess: This supports Intel’s statement on volume production, but it is no independent proof, because ASML supplies the machine and Intel the chips.",
+   "picture": "../visuals/07-lesson-high-na.svg",
+   "source": "https://thenextweb.com/news/intel-asml-high-na-euv-panther-lake-laptop-chips"
+  },
+  {
+   "date": "August 13, 2026",
+   "title": "Condor Computing is reported closed",
+   "text": "Andes Technology closed it. Condor had been set up to design, in the United States, RISC-V cores for data centers. Andes says that it will carry on work on the designs itself. The date is that of the report, by Jon Peddie Research.",
+   "source": "https://www.jonpeddie.com/news/condor-flies-no-more/"
+  },
+  {
+   "date": "September 2, 2026",
+   "title": "Nvidia’s Vera is reported on its way to customers",
+   "text": "By Nvidia’s account, deliveries of Vera, its Arm-based server processor, had begun. The company names early recipients, OpenAI and Amazon among them, but gave no volumes. In May it had said that Dell, HPE, Lenovo and Supermicro would sell servers built around Vera alone. The date is that of the report.",
+   "source": "https://itbrief.com.au/story/nvidia-begins-shipping-vera-cpu-for-ai-data-centres"
+  },
+  {
+   "date": "September 2026",
+   "title": "Two announcements, two ways to use Arm",
+   "text": "MediaTek announced its phone chip Dimensity 9600 Pro on September 15. Its cores were designed by Arm. On September 22 Qualcomm announced two top-end Snapdragon phone chips. Qualcomm designs its own cores for the Arm instruction set.",
+   "picture": "../visuals/07-lesson-two-ways.svg",
+   "source": "https://9to5google.com/2026/09/15/mediatek-dimensity-9600-pro-chip/"
+  },
+  {
+   "date": "October 16, 2026",
+   "title": "Nvidia announces RTX Spark laptops on sale worldwide",
+   "text": "Six brands sell them, and the processor is Arm-based. Accounts differ on who designed it. The Anadolu news agency calls it MediaTek’s design. Nvidia says that MediaTek worked on it jointly.",
+   "source": "https://www.neoteo.com/en/nvidia-announced-global-availability-of-rtx-spark-laptops"
+  },
+  {
+   "date": "October 2026",
+   "title": "Tachyum’s Slovak arm files for bankruptcy",
+   "text": "Press reports citing court documents say so. When they appeared, the court had not yet formally declared it bankrupt. Tachyum’s Prodigy processor was never shown working in public. A guess: Together with Condor, this suggests that a new high-end processor is hard to bring to market, even while others raise money for the attempt. Two cases are weak evidence.",
+   "source": "https://hwbusters.com/news/tachyum-bankruptcy-filing-leaves-the-never-shipped-prodigy-cpu-in-limbo/"
+  },
+  {
+   "date": "November 6, 2026",
+   "title": "Apple’s date for two M6 computers",
+   "text": "This is the day that Apple gave for the start of sales of the 14-inch MacBook Pro and the iMac with its M6 chip. Apple licenses the Arm instruction set for its own chips.",
+   "source": "https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/"
+  },
+  {
+   "date": "November 10, 2026",
+   "title": "AMD’s EPYC 9006 for the SP7 socket",
+   "text": "AMD said that this server processor had become generally available, and that servers using it were being delivered. TSMC makes these chips for AMD. Still only plans of AMD as of December 2026: models for the smaller SP8 socket, due by mid-2027, and two further versions, in the second half of 2027.",
+   "source": "https://ir.amd.com/news-events/press-releases/detail/1305/amd-showcases-6th-gen-amd-epyc-processors-to-lead-next-era-of-ai-and-enterprise-computing"
+  },
+  {
+   "date": "November 17, 2026",
+   "title": "Microsoft rents out Cobalt 200",
+   "text": "Microsoft said that rented machines with this processor were generally available. By its account, Cobalt 200 joins Arm’s Neoverse V3 design with custom parts of Microsoft’s own.",
+   "source": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/"
+  },
+  {
+   "date": "November 18, 2026",
+   "title": "Intel says it has an outside customer for 18A",
+   "text": "18A is one of Intel’s processes, its ways of making chips. Its chief executive said that a first outside customer had signed. The limits: “First” rests on Intel’s word, because two plans by other companies were known before. Hitachi’s, for quantum chips on 18A, was reported in July. In August the designer Socionext announced plans to use the variant 18A-P. The new customer chose that variant too, says Intel. In June 18A-P entered risk production, a stage before volume production. As of December 2026, the customer’s name and the order’s size and value are not public.",
+   "source": "https://thenextweb.com/news/intel-ceo-lip-bu-tan-says-intel-has-signed-its-first-outside-18a-customer"
+  },
+  {
+   "date": "December 3, 2026",
+   "title": "Rapidus is reported to put back its high-end AI chips",
+   "text": "The Japanese state is funding Rapidus. Nikkei Asia reported that large-scale output of its high-end AI chips would wait until financial year 2028, the one after the year to March 2028, and that simpler chips would come first. Rapidus told Reuters, in a report of the same day, that it plans 2 nm production in the year to March 2028 for some chips and later for others.",
+   "source": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-to-postpone-mass-production-of-high-end-ai-chips"
+  },
+  {
+   "date": "December 22, 2026",
+   "title": "Samsung’s Exynos 2700 is reported",
+   "text": "A trade report that cites Samsung says that this phone chip has been announced and is listed as in mass production, on Samsung’s second 2 nm process. Its cores were designed by Arm. The date is that of the report.",
+   "source": "https://wccftech.com/samsung-announces-2nm-exynos-2700-and-4nm-exynos-modem-2700/"
+  }
+ ]
+}

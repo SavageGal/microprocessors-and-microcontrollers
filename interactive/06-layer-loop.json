@@ -1,0 +1,101 @@
+{
+ "kind": "flow",
+ "title": "The loop that builds a chip: one simplified round",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Add a film",
+   "text": "In one method the film forms by a reaction on the wafer’s surface. The chart is simplified: a real round need not use every operation or keep this order.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Print a pattern",
+   "text": "The wafer is coated with a light-sensitive resist. The mask’s pattern is projected onto it, and a developer brings the pattern out.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Does it line up with the layer beneath?",
+   "text": "How well it does is called overlay. Factories check it as soon as the resist pattern exists, when a bad wafer can still be printed again.",
+   "next": [
+    {
+     "to": "d",
+     "label": "Yes, closely enough"
+    },
+    {
+     "to": "b",
+     "label": "No, print again"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Etch",
+   "text": "Etching eats material away. Wet chemicals work sideways as well as down. Dry methods can gain direction from ions that an electric field drives at the wafer.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Implant and heat",
+   "text": "Ions are fired into the silicon. This is the main way to dope it, which means adding atoms that change how it conducts. Heat then makes the added atoms active and heals the crystal. This is an operation for silicon. The steps for copper wiring in this lesson do not include it.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Polish",
+   "text": "Printing tools stay sharp over only a limited range of heights, so a wafer left uneven by earlier steps must be leveled.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Clean",
+   "text": "Dirt left on a wafer can upset the finished circuits.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Are there more layers to make?",
+   "text": "A chip has dozens of layers and goes through steps like these hundreds of times.",
+   "next": [
+    {
+     "to": "a",
+     "label": "Yes"
+    },
+    {
+     "to": "i",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "On to testing and cutting",
+   "text": "The wafer is tested, cut into dies and sorted."
+  }
+ ]
+}

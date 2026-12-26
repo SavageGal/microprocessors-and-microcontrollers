@@ -1,0 +1,111 @@
+{
+ "kind": "timeline",
+ "title": "Microcontroller news of 2026, up to December 24",
+ "events": [
+  {
+   "date": "January 2026",
+   "title": "GigaDevice’s shares start trading in Hong Kong",
+   "text": "Memory is the main business of this Chinese company. Microcontrollers brought in 23% of its revenue in 2024, TrendForce reports, citing 36Kr. A summary of its prospectus, its own document for investors, gives it 1.2% of the world’s microcontroller sales in that year.",
+   "source": "https://www.trendforce.com/news/2026/01/14/news-gigadevice-goes-public-in-hong-kong-founder-bets-on-chinas-memory-future/"
+  },
+  {
+   "date": "March 2026",
+   "title": "TI plans a machine-learning block for every line",
+   "text": "Texas Instruments (TI) said that TinyEngine, its block that speeds up machine learning, would go into every microcontroller line it has. That is a plan. One low-cost part, the MSPM0G5187, was already in production at that date.",
+   "source": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-03-10-ti-expands-microcontroller-portfolio-and-software-ecosystem-to-enable-edge-ai-in-every-device"
+  },
+  {
+   "date": "March 2026",
+   "title": "Two newcomers show chips",
+   "text": "SCI Semiconductor showed first chips of ICENI, a microcontroller. SiliconAuto launched what it calls its first product, the XMotiv M3 for cars, which it had previewed in November 2025. As of December 24, 2026, neither was confirmed on general sale. These two were found in a search, and there may be others.",
+   "source": "https://www.eenewseurope.com/en/the-shifting-sands-of-mcus/"
+  },
+  {
+   "date": "March 2026",
+   "title": "ST supplies chips on Chinese wafers",
+   "text": "Since this month STMicroelectronics (ST) has supplied customers in China with some STM32 chips whose wafers come from Huahong, a foundry in China. A wafer is the slice of silicon that chips are made on. At that date only the first models of the STM32H7 series were being mass-produced there. Two more series, the STM32H5 and C5, were planned to follow by the end of 2026, and no confirmation was found. ST says that buyers in China now have two sources of supply.",
+   "picture": "../visuals/08-lesson-two-sources.svg",
+   "source": "https://finviz.com/news/339089/stmicroelectronics-china-manufactured-stm32-microcontrollers-begin-volume-production"
+  },
+  {
+   "date": "June 28, 2026",
+   "title": "ST’s microcontroller prices are reported to rise",
+   "text": "By November TrendForce, citing Asian trade press, counted three price rises at ST in 2026, the latest from August 23. TrendForce reported the one of June 28 as a rise for microcontrollers. SemiMedia reported rises planned by NXP for June and by Infineon, for selected products, for July.",
+   "source": "https://www.trendforce.com/news/2026/06/23/news-stmicroelectronics-reportedly-set-for-second-mcu-price-hike-this-year-effective-june-28/"
+  },
+  {
+   "date": "July 2026",
+   "title": "Espressif’s ESP32-S31 goes on sale",
+   "text": "The chip is in mass production, and customers have been able to buy it since this month. It has two RISC-V cores and three kinds of radio link: Wi-Fi 6, Bluetooth, and the 802.15.4 standard, which is behind Zigbee and Thread. Smart speakers and home hubs are among the products that Espressif suggests.",
+   "source": "https://www.espressif.com/en/news/ESP32_S31_Mass_Production"
+  },
+  {
+   "date": "August 2026",
+   "title": "NXP gives notice of old parts",
+   "text": "Nokia agreed to buy NXP’s whole site in Chandler, Arizona. The sale is not expected to be complete until early 2029. Some older products made there are to be dropped rather than moved, MC908 and MC9S08 part numbers among them. Customers can place last orders until August 6, 2027.",
+   "picture": "../visuals/08-lesson-last-orders.svg",
+   "source": "https://www.nxp.com/pcn/202608007DN"
+  },
+  {
+   "date": "August 2026",
+   "title": "LX Semicon’s first microcontroller for cars is reported",
+   "text": "It was reported to be in mass production by this month. The company already made microcontrollers for home appliances.",
+   "source": "https://www.just-auto.com/news/lx-semicon-supply-microcontroller-hyundai-kia/"
+  },
+  {
+   "date": "August 2026",
+   "title": "A distributor reports long waits",
+   "text": "Avnet Silica put every class of microcontroller at 26 weeks or more, in a report of this month. The figure covers whole groups of parts at one seller, so a given chip can differ. In November another distributor, Sourceability, wrote that some ST families had reached 52 weeks in the third quarter, although microcontrollers as a whole were not short everywhere.",
+   "source": "https://circuitdigest.com/news/mcu-and-sensor-lead-times-hit-26-weeks-as-chip-suppliers-weigh-more-price-hikes"
+  },
+  {
+   "date": "October 2026",
+   "title": "Renesas puts new parts on sale",
+   "text": "By the company’s account, the RX74M and RX74N are the first of its RX line made on a 22 nm process, a factory’s way of making chips. They also bring magnetic memory (MRAM) to the line. New parts of the small RL78 line went on sale too. One of them, the G21, is meant for household machines such as refrigerators.",
+   "source": "https://www.renesas.com/en/about/newsroom/renesas-launches-rx74m-and-rx74n-flagship-32-bit-mcus-first-rx-family-built-22nm-process-and"
+  },
+  {
+   "date": "October 2026",
+   "title": "Volkswagen picks NXP as a partner",
+   "text": "It is for Volkswagen’s next vehicle design, which is to share NXP’s S32K5. The first car is due in 2027.",
+   "source": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-strengthens-its-strategic-semiconductor-ecosystem-through-partnership-with-nxp-20761"
+  },
+  {
+   "date": "November 2026",
+   "title": "Infineon announces a RISC-V chip for cars",
+   "text": "By Infineon’s account, the Aurix RC1 is its first microcontroller platform on RISC-V. Its Aurix chips have so far used TriCore, its own core. Infineon aims to have samples of the RC1 in the first half of 2027. TriCore programs will not run on it unchanged, Automotive World reports. As of November 6, says the analyst firm Jon Peddie Research, Infineon had not said that TriCore would be replaced.",
+   "source": "https://www.automotiveworld.com/news/infineon-unveils-its-first-risc-v-microcontroller-family/"
+  },
+  {
+   "date": "November 2026",
+   "title": "ST: the STM32G5 in production, three new parts as samples",
+   "text": "ST said that its STM32G5 was in production. It also announced new STM32 parts for vehicles, and for jobs where safety depends on them. Of these, only samples of three parts, the STM32A4, A5 and A9, had gone out. General supply is not due until 2027.",
+   "source": "https://finviz.com/news/415084/stm32-summit-2026-stmicroelectronics-announces-its-unified-mcu-platform-addressing-technology-convergence-across-industrial-automotive-and-physical-ai-applications"
+  },
+  {
+   "date": "November 10, 2026",
+   "title": "Made, but not yet with distributors",
+   "text": "By this day two of Nordic’s radio chips, the nRF54LS05A and nRF54LS05B, were in mass production. Distributors would have them only “soon”. Nordic aims them at mass-market devices that must be cheap to build, computer mice for example.",
+   "source": "https://www.nordicsemi.com/Nordic-news/2026/11/nRF54LS05A-and-nRF54LS05B-now-in-mass-production?lang=en"
+  },
+  {
+   "date": "November 2026",
+   "title": "GigaDevice announces its latest GD32H7",
+   "text": "The company calls it a high-performance range. All dates are plans: full availability of samples in January 2027, and mass production in April.",
+   "source": "https://www.sttinfo.fi/tiedote/72491632/gigadevice-launches-new-generation-gd32h7-high-performance-mcu-portfolio-for-full-scenario-industrial-applications?publisherId=58763726"
+  },
+  {
+   "date": "November 29, 2026",
+   "title": "Microchip plans to split off its data center unit",
+   "text": "It is to become a separate business from April 2027. Microchip named microcontrollers among the areas that it will focus on.",
+   "source": "https://finviz.com/news/427669/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter"
+  },
+  {
+   "date": "December 24, 2026",
+   "title": "What three product pages said",
+   "text": "This is the day the pages were read. NXP’s page still marked its MCX A5 as preproduction. TI’s page listed its AM13E23019 as active. Nordic’s page listed two of the three packages of its nRF54LM20B as in mass production, and the third as in early sampling.",
+   "picture": "../visuals/08-lesson-packages.svg",
+   "source": "https://www.nordicsemi.com/Products/nRF54LM20B"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "kind": "diagram",
+ "title": "A packaged chip cut open, simplified and not to scale",
+ "picture": "../visuals/06-lesson-flip-chip.svg",
+ "parts": [
+  {
+   "x": 34,
+   "y": 21,
+   "name": "Silicon",
+   "text": "A piece of the wafer. It is on top here because this is a flip chip, which is turned face down. Not every chip is connected this way: a 2020 article, citing TechSearch, found wire bonds in 75 to 80% of packages."
+  },
+  {
+   "x": 22.2,
+   "y": 36.2,
+   "name": "Transistors",
+   "text": "Built before the contacts and the wiring. Each is drawn as a plain block. One TSMC patent builds them on fins of silicon."
+  },
+  {
+   "x": 36.7,
+   "y": 42.5,
+   "name": "Contacts",
+   "text": "They land on the source, drain and gate and link the transistors to the wiring. In a common form, each is a small hole filled with tungsten. Intel turned to cobalt here for its 10 nm process."
+  },
+  {
+   "x": 29.1,
+   "y": 61.4,
+   "name": "Wiring",
+   "text": "Metal layers with insulator between them. Imec counted up to 15 in 2020, of which 3 to 6 are typically the fine local ones. Only three layers are drawn here."
+  },
+  {
+   "x": 55.8,
+   "y": 57.5,
+   "name": "Vias",
+   "text": "The vertical links between the wiring layers. In the dual-damascene method, copper fills wires and vias together."
+  },
+  {
+   "x": 13.9,
+   "y": 70.8,
+   "name": "Bumps",
+   "text": "The joints between chip and substrate. They form when the solder is melted. In an article of early 2022 the pitch, one joint and the gap beside it, was 50 to 300 µm for flip chips."
+  },
+  {
+   "x": 44.7,
+   "y": 70.8,
+   "name": "Underfill",
+   "text": "A polymer drawn in below the die. It shares out the stress on the joints and extends their fatigue life, how long they last under repeated strain, about tenfold."
+  },
+  {
+   "x": 22.2,
+   "y": 83,
+   "name": "Substrate",
+   "text": "The base that the bumps join the chip to. It does not expand by the same amount as the silicon, so each change of temperature strains the outer joints."
+  }
+ ]
+}

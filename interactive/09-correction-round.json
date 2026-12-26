@@ -1,0 +1,97 @@
+{
+ "kind": "flow",
+ "title": "One round of error correction for a stored qubit, simplified",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Many physical qubits hold one logical qubit",
+   "text": "Spare copies cannot help, because quantum physics allows no exact copy of a state that you do not know. Instead, a group of entangled physical qubits jointly holds the state.",
+   "picture": "../visuals/09-lesson-one-from-many.svg",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Extra qubits run the checks",
+   "text": "The checks are called parity checks. They show that an error happened without giving away the stored state.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "The decoder works out the errors",
+   "text": "The decoder is an ordinary computer. It gets only the results of the checks, not the state.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Are there more errors than the code can put right?",
+   "text": "The limit depends on the distance of the code, d. It is (d − 1)/2, rounded down. A code of distance 7 can put 3 errors right.",
+   "next": [
+    {
+     "to": "e",
+     "label": "No"
+    },
+    {
+     "to": "f",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "The errors can be put right",
+   "text": "The state is still there, and the next round of checks begins.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "The logical qubit can fail",
+   "text": "Example: Google reported in Nature in 2025 that one logical qubit, stored in 101 physical ones, failed at 0.143% per correction cycle. That is for storing a state, not for calculating with it.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Would a larger group of qubits help? Are physical errors rare enough?",
+   "text": "“Rare enough” means below a threshold. Below it, each increase of two in distance divides the logical error rate by a similar factor.",
+   "next": [
+    {
+     "to": "h",
+     "label": "Yes, below the threshold"
+    },
+    {
+     "to": "i",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "A larger group helps, at a price",
+   "text": "In Google’s stored qubit the factor was 2.14. The price is more physical qubits: 2d² − 1 in Google’s code. At distance 7 that makes 97. Google used 101, because 4 more clear up qubits that have slipped into a state above 0 and 1. By extending its own trend, Google estimated 1,457 physical qubits for a single logical one that makes one error in a million cycles. That is an estimate, not a result."
+  },
+  {
+   "id": "i",
+   "title": "A larger group does not pay",
+   "text": "Physical errors have to become rarer first."
+  }
+ ]
+}

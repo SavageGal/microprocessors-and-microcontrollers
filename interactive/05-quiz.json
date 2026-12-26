@@ -1,0 +1,94 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself",
+ "questions": [
+  {
+   "question": "The Cortex-M0+ has no stage set aside for decoding. Where is that work done?",
+   "choices": [
+    "In fetch and in execute",
+    "In a second core",
+    "In the flash memory"
+   ],
+   "answer": "In fetch and in execute",
+   "why": "Fetch does part of the decoding and execute does the rest. The core has just these two stages.",
+   "source": "https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/five-things-you-may-not-know-about-arm-cortex-m0"
+  },
+  {
+   "question": "TI’s MSPM0G3507-Q1 runs at 80 MHz. How many wait states does a read from flash need?",
+   "choices": [
+    "None",
+    "One",
+    "Two"
+   ],
+   "answer": "Two",
+   "why": "By TI’s data sheet, no wait state is enough up to 24 MHz, one up to 48 MHz and two up to 80 MHz.",
+   "source": "https://ti.com/document-viewer/MSPM0G3505-Q1/datasheet/GUID-XXXXXXXX-SF0T-XXXX-XXXX-000000372734"
+  },
+  {
+   "question": "On a Cortex-M3 or M4, a second interrupt is waiting as the first handler ends. What happens?",
+   "choices": [
+    "The second request is lost",
+    "The core switches over in as few as six cycles",
+    "The chip resets"
+   ],
+   "answer": "The core switches over in as few as six cycles",
+   "why": "This is one of the two shortcuts that Arm’s Joseph Yiu describes for requests that collide.",
+   "source": "https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/beginner-guide-on-interrupt-latency-and-interrupt-latency-of-the-arm-cortex-m-processors"
+  },
+  {
+   "question": "On Nordic’s nRF52840, an event in one block starts a task in another. What does the processor do for this?",
+   "choices": [
+    "Nothing",
+    "It runs an interrupt handler",
+    "It copies the data to flash"
+   ],
+   "answer": "Nothing",
+   "why": "The chip links the two blocks directly, with no processor involved.",
+   "source": "https://docs.nordicsemi.com/r/bundle/ps_nrf52840/page/ppi.html"
+  },
+  {
+   "question": "In which of these modes does TI’s MSPM0 lose its memory?",
+   "choices": [
+    "Sleep",
+    "Stop",
+    "Shutdown"
+   ],
+   "answer": "Shutdown",
+   "why": "In shutdown the core regulator is off. The chip then wakes by reset, the debug link or certain pins.",
+   "source": "https://ti.com/document-viewer/lit/html/SLAAEO9/GUID-8CC1F699-5749-442D-9F12-DEA01D09CD52"
+  },
+  {
+   "question": "Why was an FPGA copy of RP2040 useful, although it ran more slowly than the chip?",
+   "choices": [
+    "It showed how the analog parts behave",
+    "The team could write and try out its software on it",
+    "It was sold in place of the chip"
+   ],
+   "answer": "The team could write and try out its software on it",
+   "why": "It ran at 48 MHz and the chip at 133 MHz, by Raspberry Pi’s account. What an FPGA can imitate is the digital part of a chip.",
+   "source": "https://www.raspberrypi.com/news/the-journey-to-raspberry-silicon/"
+  },
+  {
+   "question": "What does the highest protection level of the STM32F205 do to its JTAG debug port?",
+   "choices": [
+    "It asks for a password",
+    "It slows the port down",
+    "It shuts the port for good"
+   ],
+   "answer": "It shuts the port for good",
+   "why": "The step cannot be undone. A guess: it also makes a failed unit hard to examine.",
+   "source": "https://www.manualslib.com/manual/1586275/St-Stm32f205.html?page=17"
+  },
+  {
+   "question": "Which need made Jacko Wilbrink, then of Microchip, point to a microprocessor in 2019?",
+   "choices": [
+    "Linux",
+    "A sleep mode",
+    "An ADC"
+   ],
+   "answer": "Linux",
+   "why": "He gave two triggers: Linux and external memory.",
+   "source": "https://circuitcellar.com/research-design-hub/the-mpu-vs-mcu-decision/"
+  }
+ ]
+}

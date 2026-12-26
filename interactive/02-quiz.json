@@ -1,0 +1,94 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself",
+ "questions": [
+  {
+   "question": "Under which test do the sources used here point to the TMS1000 as the first?",
+   "choices": [
+    "It must be a calculator chip",
+    "It must be sold for general use",
+    "It must have flash memory"
+   ],
+   "answer": "It must be sold for general use",
+   "why": "If a chip sold for one purpose counts, the answer is a calculator chip instead.",
+   "source": "https://www.righto.com/2020/11/reverse-engineering-ram-storage-in.html"
+  },
+  {
+   "question": "Why could a toy and a burglar alarm not share the same TMS1000?",
+   "choices": [
+    "The program was fixed in the silicon",
+    "The alarm needed a 32-bit chip",
+    "The toy needed a radio"
+   ],
+   "answer": "The program was fixed in the silicon",
+   "why": "Each new use needed its own version from the factory.",
+   "source": "https://archive.org/stream/bitsavers_tiTMS1000TneChipMicrocomputers1975_1257483/TMS_1000_Series_MOS_LSI_One-Chip_Microcomputers_1975_djvu.txt"
+  },
+  {
+   "question": "What did Intel’s 8748 have that the 8048 did not?",
+   "choices": [
+    "A 32-bit processor",
+    "A neural processing unit",
+    "Program memory that could be erased"
+   ],
+   "answer": "Program memory that could be erased",
+   "why": "The 8748 had EPROM. The 8048 had mask ROM, written in the factory.",
+   "source": "https://www.computerhistory.org/siliconengine/general-purpose-microcontroller-family-is-announced/"
+  },
+  {
+   "question": "What share of the market did the largest maker have in 2007, by a 2009 article from the firm Embedded Labs?",
+   "choices": [
+    "No more than 5%",
+    "About a quarter",
+    "More than half"
+   ],
+   "answer": "No more than 5%",
+   "why": "The same article counted over 50 architectures from more than 40 vendors.",
+   "source": "https://us.design-reuse.com/news/22351/arm-cortex-m3-mcu-market-convergence.html"
+  },
+  {
+   "question": "With a shared core, what are makers left to compete on, in Trevor Martin’s view?",
+   "choices": [
+    "The instruction set",
+    "Peripherals",
+    "The name of the core"
+   ],
+   "answer": "Peripherals",
+   "why": "The processor is the part that they have in common.",
+   "source": "https://design-reuse.com/articles/36581/basics-of-the-cortex-mcu-software-interface-standard.html"
+  },
+  {
+   "question": "What was the target price of Arduino?",
+   "choices": [
+    "$4.30",
+    "$100",
+    "$30"
+   ],
+   "answer": "$30",
+   "why": "A working BASIC Stamp set cost around $100. TI’s LaunchPad kit was priced at $4.30 in 2010.",
+   "source": "https://spectrum.ieee.org/the-making-of-arduino"
+  },
+  {
+   "question": "What is missing from the chip of ST’s STM32N6?",
+   "choices": [
+    "RAM",
+    "Flash",
+    "A processor core"
+   ],
+   "answer": "Flash",
+   "why": "It has 4.2 MB of RAM and an Arm Cortex-M55 core, but no flash on the chip.",
+   "source": "https://www.digikey.com/en-US/product-highlight/s/stmicroelectronics/stm32n6-series-cpus"
+  },
+  {
+   "question": "From which date does the whole Cyber Resilience Act apply?",
+   "choices": [
+    "September 11, 2026",
+    "October 19, 2004",
+    "December 11, 2027"
+   ],
+   "answer": "December 11, 2027",
+   "why": "Only the reporting duties began on September 11, 2026.",
+   "source": "https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation"
+  }
+ ]
+}

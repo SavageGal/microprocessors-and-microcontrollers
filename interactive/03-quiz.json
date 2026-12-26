@@ -1,0 +1,94 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself",
+ "questions": [
+  {
+   "question": "What does a positive gate voltage do in an n-channel transistor?",
+   "choices": [
+    "It pushes a steady current through the oxide",
+    "It draws in electrons that join source to drain",
+    "It turns the source into p-type silicon"
+   ],
+   "answer": "It draws in electrons that join source to drain",
+   "why": "The electrons make the p-type surface behave as n-type. In the simple picture, no steady current passes through the gate.",
+   "source": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c3/c3s1/"
+  },
+  {
+   "question": "Dennard’s rule kept the power of each square millimeter level. On what condition?",
+   "choices": [
+    "Each shrink also cut the voltage and the current",
+    "Each shrink kept the voltage the same",
+    "Each shrink left fewer transistors on the chip"
+   ],
+   "answer": "Each shrink also cut the voltage and the current",
+   "why": "It failed when the supply voltage came down to about as low as transistors could work with.",
+   "source": "https://www.rambus.com/?p=1816"
+  },
+  {
+   "question": "A circuit goes from 3.3 V to 1 V, with the same frequency and capacitance. How much switching power is left?",
+   "choices": [
+    "About a third",
+    "About half",
+    "Less than a tenth"
+   ],
+   "answer": "Less than a tenth",
+   "why": "Switching power depends on the square of the voltage.",
+   "source": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c8/c8s1/"
+  },
+  {
+   "question": "How does a high-k film help against electrons tunneling through the gate insulator?",
+   "choices": [
+    "It can be made thicker, and the gate keeps its control",
+    "It can be made thinner than any oxide",
+    "It lets the gate touch the silicon"
+   ],
+   "answer": "It can be made thicker, and the gate keeps its control",
+   "why": "Every cut in an insulator’s thickness makes the tunneling worse.",
+   "source": "https://www.intel.com/pressroom/kits/advancedtech/doodle/ref_HiK-MG/high-k.htm"
+  },
+  {
+   "question": "Which part of a fin can a FinFET’s gate not reach?",
+   "choices": [
+    "Its top",
+    "Its two sides",
+    "Its underside"
+   ],
+   "answer": "Its underside",
+   "why": "Some current still escapes there. Nanosheets leave no side without a gate.",
+   "source": "https://spectrum.ieee.org/the-nanosheet-transistor-is-the-next-and-maybe-last-step-in-moores-law"
+  },
+  {
+   "question": "Which memory holds its bit in two inverters joined in a loop?",
+   "choices": [
+    "SRAM",
+    "DRAM",
+    "Flash"
+   ],
+   "answer": "SRAM",
+   "why": "DRAM keeps charge on a capacitor. Flash keeps charge that shifts a transistor’s threshold.",
+   "source": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s1/"
+  },
+  {
+   "question": "By 2020, why did a new process no longer deliver its transistors’ full gain in speed?",
+   "choices": [
+    "Its transistors switched more slowly",
+    "Its wires were slower",
+    "Its transistors were larger"
+   ],
+   "answer": "Its wires were slower",
+   "why": "Smaller transistors switch faster, but a thinner line resists current more.",
+   "source": "https://semiengineering.com/slower-metal-bogs-down-soc-performance"
+  },
+  {
+   "question": "Which of these was in volume production as of December 2026, by its maker’s account?",
+   "choices": [
+    "Stacked transistors, called CFETs",
+    "Channels a few atoms thick",
+    "Nanosheet transistors"
+   ],
+   "answer": "Nanosheet transistors",
+   "why": "TSMC says that its N2 process began volume production in the fourth quarter of 2025. The other two were research only.",
+   "source": "https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm"
+  }
+ ]
+}

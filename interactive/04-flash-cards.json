@@ -1,0 +1,138 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: how a processor is designed",
+ "cards": [
+  {
+   "front": "Which three factors make up a program’s running time?",
+   "back": "Instruction count, clock cycles per instruction and the length of a cycle.",
+   "hint": "The work",
+   "source": "https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/pipelining.html"
+  },
+  {
+   "front": "Why does the area of a die (the piece of silicon that is cut out and packaged) affect its price?",
+   "back": "A large die is more likely to contain a flaw than a small one, so a smaller share of large dies work.",
+   "hint": "The work",
+   "source": "https://arxiv.org/html/2503.15753v1"
+  },
+  {
+   "front": "What does the RISC-V instruction set fix, and what does it leave open?",
+   "back": "It fixes the operations every chip must offer and the rules for memory. The internal design is left open wherever it can be. A core may run its instructions in order or out of order.",
+   "hint": "The work",
+   "source": "https://docs.riscv.org/reference/isa/v20260120/unpriv/intro.html"
+  },
+  {
+   "front": "When is verification finished?",
+   "back": "Never entirely. Teams set a bar instead. For Pete Hardee of Cadence it is a coverage target that has been met, with no check still failing.",
+   "hint": "The work",
+   "source": "https://semiengineering.com/when-is-verification-done-2"
+  },
+  {
+   "front": "How did the Pentium’s 1994 division bug begin?",
+   "back": "By Ken Shirriff’s analysis, with a slip in the math that left entries out of a lookup table. Intel blamed a faulty script.",
+   "hint": "The work",
+   "source": "https://www.righto.com/2024/12/this-die-photo-of-pentium-shows.html"
+  },
+  {
+   "front": "What does a 5 nm chip cost to design?",
+   "back": "No audited figure was found, only estimates from two research firms, reported by Semiconductor Engineering. IBS gave $542.2 million in 2018 and $416 million in 2022. Gartner gave $210 to 680 million in 2019.",
+   "hint": "The work",
+   "source": "https://semiengineering.com/5nm-vs-3nm/"
+  },
+  {
+   "front": "Why does a core rename registers?",
+   "back": "Programs reuse a small set of register names, which creates conflicts where no data is passed. Mapping the names to physical registers removes them.",
+   "hint": "The core",
+   "source": "https://docs.boom-core.org/en/latest/sections/rename-stage.html"
+  },
+  {
+   "front": "In the BOOM core, what does commit do?",
+   "back": "It makes results final in program order, so a programmer can reason as if each instruction had waited its turn.",
+   "hint": "The core",
+   "source": "https://docs.boom-core.org/en/latest/sections/reorder-buffer.html"
+  },
+  {
+   "front": "How does BOOM repair its register map after a wrong branch guess?",
+   "back": "It goes back to a copy that it saved at the branch. That takes one cycle.",
+   "hint": "The core",
+   "source": "https://docs.boom-core.org/en/latest/sections/rename-stage.html"
+  },
+  {
+   "front": "What does out-of-order execution gain?",
+   "back": "Writer Jason Patterson puts it at roughly 20 to 40% over a similar in-order core. A harder design job is part of the price.",
+   "hint": "The core",
+   "source": "https://www.lighterra.com/papers/modernmicroprocessors/"
+  },
+  {
+   "front": "Why do caches work?",
+   "back": "Because of locality: programs tend to come back to the same data, and to data stored beside it.",
+   "hint": "Memory",
+   "source": "https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/caches.html"
+  },
+  {
+   "front": "How do you work out a cache’s average access time?",
+   "back": "Multiply the miss rate by the miss penalty, then add the hit time.",
+   "hint": "Memory",
+   "source": "https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/caches.html"
+  },
+  {
+   "front": "What does a translation lookaside buffer (TLB) save?",
+   "back": "Trips to memory. It keeps address translations, so a load need not read the page table there each time.",
+   "hint": "Memory",
+   "source": "https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/vm.html"
+  },
+  {
+   "front": "Two cores hold the same line and one wants to write. What happens in a common scheme?",
+   "back": "The writing core announces its intention, and the others mark their copies invalid.",
+   "hint": "Memory",
+   "source": "https://archive.nptel.ac.in/content/storage2/courses/106104024/lecture17/17_4.htm"
+  },
+  {
+   "front": "How do coherence and consistency differ?",
+   "back": "Coherence looks at one memory location at a time. Consistency looks at the order between different ones.",
+   "hint": "Memory",
+   "source": "https://cs.rochester.edu/courses/258/spring2026/notes/02-coherence_etc.txt"
+  },
+  {
+   "front": "RTL",
+   "back": "Register-transfer level: code that says what each register will hold next, and which logic works it out from other registers.",
+   "hint": "Words",
+   "source": "https://ewhansen.host.dartmouth.edu/engs31book/section-datapath-RTL.html"
+  },
+  {
+   "front": "Netlist",
+   "back": "The result of synthesis: the small logic blocks, called cells, that together do what the RTL says.",
+   "hint": "Words",
+   "source": "https://openlane2.readthedocs.io/en/latest/getting_started/newcomers/index.html"
+  },
+  {
+   "front": "Skew",
+   "back": "The gap between the clock’s arrival at one register and at another.",
+   "hint": "Words",
+   "source": "https://openlane2.readthedocs.io/en/latest/usage/timing_closure/index.html"
+  },
+  {
+   "front": "Tape-out",
+   "back": "The hand-over of the finished design files, from which the foundry (a company that makes chips that others designed) makes its masks. Chips are copied from a mask, rather like a photograph from its negative.",
+   "hint": "Words",
+   "source": "https://newsletter.semianalysis.com/p/the-eda-primer-from-rtl-to-silicon"
+  },
+  {
+   "front": "Respin",
+   "back": "Making the chip again with at least some new masks, the patterns that chips are copied from.",
+   "hint": "Words",
+   "source": "https://patents.google.com/patent/US10735004B1/en"
+  },
+  {
+   "front": "Stepping",
+   "back": "A revised version of a chip. At Intel, a new stepping code can mark a repaired or dropped feature, or a better way of making the chip.",
+   "hint": "Words",
+   "source": "https://www.intel.com/content/www/us/en/support/articles/000057218/processors.html"
+  },
+  {
+   "front": "Errata",
+   "back": "Published faults that remain in a chip.",
+   "hint": "Words",
+   "source": "https://docs.kernel.org/arch/arm64/silicon-errata.html"
+  }
+ ]
+}

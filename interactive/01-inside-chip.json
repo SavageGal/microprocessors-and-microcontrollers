@@ -1,0 +1,43 @@
+{
+ "kind": "diagram",
+ "title": "What moved onto the chip",
+ "picture": "../visuals/01-inside-chip.svg",
+ "parts": [
+  {
+   "x": 25,
+   "y": 20,
+   "name": "Control logic",
+   "text": "Directs instructions through the processor and sends the other parts their control signals. On Four-Phase’s AL1 of 1969 this part was not on the chip. Writer Steven Leibson does not count the AL1 as a microprocessor on one chip, because its basic functions needed several."
+  },
+  {
+   "x": 75,
+   "y": 20,
+   "name": "Registers",
+   "text": "Small, very fast stores for the values the processor is working on. AMD64 doubled the general registers to 16 in 2003."
+  },
+  {
+   "x": 17,
+   "y": 50,
+   "name": "Arithmetic logic unit",
+   "text": "Does basic math and logic on whole numbers. On Four-Phase’s AL1 it shared one chip with the registers, but not with the control logic."
+  },
+  {
+   "x": 50,
+   "y": 50,
+   "name": "Cache",
+   "text": "Small, fast memory that keeps recently used data, which will probably be needed again. The 386 had none of its own for code or data. The 486 brought 8 KB onto the chip in 1989."
+  },
+  {
+   "x": 83,
+   "y": 50,
+   "name": "Floating-point unit",
+   "text": "Does arithmetic on decimals, such as 0.1, which it often holds only approximately. For Intel’s family this was a separate, optional chip until the 486 absorbed it in 1989."
+  },
+  {
+   "x": 50,
+   "y": 80,
+   "name": "Bus and pins",
+   "text": "The connections to memory and everything else. The 8008 had to pass 14 address bits and 8 data bits through 18 pins, so signals took turns. Federico Faggin counted about 20 support chips around each 8008."
+  }
+ ]
+}

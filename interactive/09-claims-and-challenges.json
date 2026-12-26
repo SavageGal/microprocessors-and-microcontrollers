@@ -1,0 +1,132 @@
+{
+ "kind": "timeline",
+ "title": "Quantum chips: claims and challenges, 2019 to December 2026. An event with only a year stands first in that year",
+ "events": [
+  {
+   "date": "2019",
+   "title": "Google: Sycamore’s 200 seconds",
+   "text": "Google’s chip Sycamore ran random circuits. Google gave 200 seconds for a million samples, against an estimated 10,000 years on ordinary computers. Status then: Google’s own claim, in the journal Nature. Challenged since: in a reviewed paper posted in 2024, ordinary graphics chips were faster than Sycamore.",
+   "source": "https://arxiv.org/abs/1910.11333"
+  },
+  {
+   "date": "June 2023",
+   "title": "IBM: accurate results from 127 physical qubits",
+   "text": "IBM reported accurate results on circuits too large to simulate by brute force. Status then: IBM’s own claim, in Nature. A preprint of the same month agreed well with the results. That is partial support for the chip’s accuracy, not for an advantage over ordinary computers: in a reviewed paper of 2024, the preprint’s authors found inaccuracies in the results. Challenged since: in another reviewed paper of 2024, an ordinary method was more accurate for the quantities tested.",
+   "source": "https://ideas.repec.org/a/nat/nature/v618y2023i7965d10.1038_s41586-023-06096-3.html"
+  },
+  {
+   "date": "2024",
+   "title": "Ordinary chips overtake Sycamore",
+   "text": "In a paper posted this year, 1,432 graphics chips made 3 million samples in 86.4 seconds. Sycamore had needed 600. In another paper, a Chinese team computed the odds of Sycamore’s outputs exactly and got a fidelity of 0.191%, against an estimated 0.224%. Fidelity tells how close something is to the ideal. That supports the chip’s accuracy, not the 10,000 years. Status: both papers are reviewed.",
+   "source": "https://arxiv.org/html/2406.18889v1"
+  },
+  {
+   "date": "2024",
+   "title": "An ordinary method does better than IBM’s chip",
+   "text": "For the quantities tested, it was more accurate than IBM’s result of 2023, and it could run on a laptop. The authors of the preprint that had agreed with IBM also published a new paper, which found inaccuracies in IBM’s results. Status: both papers are reviewed.",
+   "source": "https://arxiv.org/abs/2306.14887"
+  },
+  {
+   "date": "2025",
+   "title": "Google: a stored logical qubit that improves with size",
+   "text": "On Google’s chip Willow, one logical qubit was stored in 101 physical ones. Each increase of two in the distance of the code cut its error rate by a factor of 2.14. Status then: Google’s own result, in Nature. The limit: this is storing a state, not calculating with it. A Chinese team later saw the same effect. As of December 2026, no challenge was found.",
+   "source": "https://arxiv.org/abs/2408.13687"
+  },
+  {
+   "date": "2025",
+   "title": "D-Wave: an annealer simulates magnetic materials",
+   "text": "D-Wave said that its machine simulated materials called spin glasses with an accuracy that rival approximations could not match in a practical time. An annealer does not use gates and is a different kind of machine. Status then: D-Wave’s own claim, in the journal Science. Challenged in 2026. D-Wave says that its result stands.",
+   "source": "https://arxiv.org/abs/2403.00910"
+  },
+  {
+   "date": "February 2025",
+   "title": "Microsoft: Majorana 1",
+   "text": "Microsoft’s claim is a chip built on a topological superconductor. Status then: the related Nature paper itself left open whether what it saw was topological. By the review file published with it, the results are no evidence of Majorana zero modes, the states that the design needs. Disputed since: Nature published a critique and Microsoft’s reply in June 2026, and in September 2026 the firm Rosetta Quantum still found the question undecided. No independent support was found, as of December 2026.",
+   "source": "https://physicsworld.com/?p=119973"
+  },
+  {
+   "date": "October 2025",
+   "title": "Google: Quantum Echoes",
+   "text": "Google said that a physics calculation on 65 physical qubits of Willow ran 13,000 times faster than the best ordinary method on a leading supercomputer. Status then: Google’s own claim, in Nature. Challenged since: two preprints of December 2026 simulated the 65-qubit case on ordinary computers.",
+   "source": "https://blog.google/innovation-and-ai/technology/research/quantum-echoes-willow-verifiable-quantum-advantage/"
+  },
+  {
+   "date": "November 2025",
+   "title": "Quantinuum: random circuits on Helios",
+   "text": "Quantinuum says that Helios, a machine with 98 physical qubits, ran random circuits that ordinary computers cannot come near to simulating. Status then: a preprint. In June 2026 it appeared in Nature, with the US laboratory Sandia. It is still the maker’s own claim. As of December 2026, neither independent support nor a challenge was found.",
+   "source": "https://arxiv.org/abs/2511.05465"
+  },
+  {
+   "date": "December 2025",
+   "title": "A second team sees Willow’s effect",
+   "text": "A team at the Chinese university USTC also saw the error rate of a logical qubit fall as the code grew, on its own chip. Its factor was 1.40. Google’s was 2.14. Status: a reviewed paper. It supports the effect that Google reported, which is about storing a state.",
+   "source": "https://quantumcomputingreport.com/ustcs-zuchongzhi-3-2-achieves-below-threshold-qec-milestone/"
+  },
+  {
+   "date": "May 2026",
+   "title": "D-Wave answers a challenge",
+   "text": "A Science paper of 2026 had reached lower errors than D-Wave’s annealer on two of the arrangements tested, called lattices, and similar errors on a third. D-Wave replied that this work left out the hardest cases and some lattices and measurements, so that its own result stands. Status: the paper is in a journal, and the reply is D-Wave’s own word.",
+   "source": "https://finance.yahoo.com/sectors/technology/articles/d-wave-quantum-supremacy-result-180000643.html"
+  },
+  {
+   "date": "June 2, 2026",
+   "title": "Microsoft unveils Majorana 2",
+   "text": "Status: disputed. The paper about it is a preprint. It reports only one of the two kinds of measurement that a working qubit would need to show, the analyst Marin Ivezic notes. A 2025 preprint had reported both kinds for Majorana 1, and by his account was criticized too. Majorana 2 has not settled Microsoft’s case.",
+   "source": "https://news.microsoft.com/source/features/innovation/majorana-2-microsoft-discovery-agentic-ai/"
+  },
+  {
+   "date": "June 2026",
+   "title": "Nature publishes a critique and Microsoft’s reply",
+   "text": "The physicist Henry Legg faults the analysis behind Majorana 1, not the raw data, and says that other effects could explain the results. Microsoft replies that its measurements justify the claim. Status: open. In September 2026 the firm Rosetta Quantum still found the question undecided.",
+   "source": "https://www.scientificamerican.com/article/top-quantum-computer-expert-claims-microsofts-topological-qubit-doesnt-hold-up/"
+  },
+  {
+   "date": "July 2026",
+   "title": "IBM: three cases of quantum advantage, with partners",
+   "text": "The phrase means that a quantum computer beats ordinary ones. Status then: IBM’s own claim, in three papers not yet reviewed. Hangleiter of ETH Zurich called all three “good science”, but had doubts about the advantage in two. Those two papers, he says, do not claim one. Challenged since: preprints of August and December 2026 simulated two of the three experiments. IBM’s second version of one of them has been sampled on ordinary chips too.",
+   "source": "https://spectrum.ieee.org/ibm-verifiable-quantum-advantage"
+  },
+  {
+   "date": "August 2026",
+   "title": "The first of IBM’s three cases is simulated",
+   "text": "IBM and the University of Chicago had run a circuit of 70 qubits. This preprint, from Singapore and NVIDIA, simulated it on 256 graphics chips. Its authors later joined IBM’s paper, which now describes a second version with 64 qubits. Status: a preprint, not reviewed.",
+   "source": "https://arxiv.org/html/2608.13110"
+  },
+  {
+   "date": "September 2026",
+   "title": "A simulation comes close to D-Wave’s annealer",
+   "text": "It did so on a hard case of a lattice that the Science paper had left out, and agreed with the annealer within about 8%. But it took hundreds of graphics-chip hours, against seconds on the annealer. Status: a preprint. It gives partial support for the annealer’s accuracy, not for an advantage.",
+   "source": "https://arxiv.org/html/2609.01719"
+  },
+  {
+   "date": "October 2026",
+   "title": "Quantinuum: a logical qubit made of ions",
+   "text": "Quantinuum reported that this stored qubit failed about 5 times in a million correction cycles, with a code of distance 7. Status: the company’s own claim, in a preprint. The limits: the figure rests on only 3 failures, and it is for storing a state, not for calculating.",
+   "source": "https://arxiv.org/html/2610.24077"
+  },
+  {
+   "date": "November 2026",
+   "title": "IBM’s second version is sampled too",
+   "text": "Researchers in China drew samples from the 64-qubit circuit on eight graphics chips. By their account, the samples came closer to the ideal than those of IBM’s chip, in about the same time. A third version, posted in the same month, seems beyond their methods. Status: a preprint, not reviewed.",
+   "source": "https://arxiv.org/html/2611.32757"
+  },
+  {
+   "date": "December 2026",
+   "title": "Gates on logical qubits",
+   "text": "The Chinese universities USTC and Tsinghua ran gates on logical qubits, in a superconducting chip with 107 physical ones. That goes beyond storing. The limit: the logical two-qubit gate reached an average fidelity of only 0.643. A perfect gate would have 1. Status: published in Science.",
+   "source": "https://pandaily.com/ustc-tsinghua-zuchongzhi-3-2-surface-code-logical-operations-science"
+  },
+  {
+   "date": "December 2026",
+   "title": "Two preprints challenge Quantum Echoes",
+   "text": "For each circuit, the first, mostly from NVIDIA, needed seconds on four graphics chips, against two hours on Google’s Willow. It also agreed with the chip’s 65-qubit signals, allowing for noise. That supports the chip’s accuracy, not the claim of speed. The second doubts that such tests can prove an advantage. Status: neither is reviewed.",
+   "source": "https://arxiv.org/html/2612.25068"
+  },
+  {
+   "date": "December 2026",
+   "title": "A second of IBM’s three cases is simulated",
+   "text": "The first of the two preprints on Quantum Echoes also simulated the experiment that IBM and the company Algorithmiq had run. It shares two authors with the paper on that experiment. One value took under two hours on 1,440 processor cores, against about 45 minutes for one setting on the chip. The simulated values came out below the measured ones. Status: a preprint, not reviewed.",
+   "source": "https://arxiv.org/html/2612.25068"
+  }
+ ]
+}

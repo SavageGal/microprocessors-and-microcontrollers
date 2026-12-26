@@ -1,0 +1,83 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself: how a processor is designed",
+ "questions": [
+  {
+   "question": "Which factor of a program’s running time is mostly settled by the compiler and the instruction set?",
+   "choices": [
+    "Clock cycles per instruction",
+    "The length of a cycle",
+    "The instruction count"
+   ],
+   "answer": "The instruction count",
+   "why": "That leaves the hardware team the other two factors.",
+   "source": "https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/pipelining.html"
+  },
+  {
+   "question": "AMD aimed for 40% more of something with its first Zen core. More of what?",
+   "choices": [
+    "Instructions in each clock cycle",
+    "Clock cycles in each second",
+    "Cores in each chip"
+   ],
+   "answer": "Instructions in each clock cycle",
+   "why": "That was AMD’s stated aim, compared with the generation before.",
+   "source": "https://ir.amd.com/news-events/press-releases/detail/709/amd-demonstrates-breakthrough-performance-of-next-generation-zen-processor-core"
+  },
+  {
+   "question": "What does the RISC-V instruction set leave to the designer of a core?",
+   "choices": [
+    "Which operations every chip must offer",
+    "Whether instructions run in order or out of order",
+    "Whether to follow the rules for memory"
+   ],
+   "answer": "Whether instructions run in order or out of order",
+   "why": "The required operations and the rules for memory are fixed. The internal design is left open wherever it can be.",
+   "source": "https://docs.riscv.org/reference/isa/v20260120/unpriv/intro.html"
+  },
+  {
+   "question": "In the BOOM core, in which order do results become final?",
+   "choices": [
+    "The order in which their inputs arrive",
+    "The order in which they finish",
+    "The order of the program"
+   ],
+   "answer": "The order of the program",
+   "why": "The reorder buffer keeps that order, and instructions leave from its oldest end.",
+   "source": "https://docs.boom-core.org/en/latest/sections/reorder-buffer.html"
+  },
+  {
+   "question": "Which method leaves no case out, within what it is asked to prove?",
+   "choices": [
+    "Simulation",
+    "Formal proof",
+    "Emulation"
+   ],
+   "answer": "Formal proof",
+   "why": "It uses math in place of test cases. Its weakness is that large designs can have too many states to handle.",
+   "source": "https://www.mdpi.com/2079-9292/7/6/81"
+  },
+  {
+   "question": "What breaks the hold limit?",
+   "choices": [
+    "Data that changes too early",
+    "Data that arrives too late",
+    "A scan chain that is too long"
+   ],
+   "answer": "Data that changes too early",
+   "why": "Data that arrives too late breaks the other limit, setup.",
+   "source": "https://openlane2.readthedocs.io/en/latest/usage/timing_closure/index.html"
+  },
+  {
+   "question": "In the 2026 Siemens and Wilson survey, what share of custom-chip projects reported success with first silicon?",
+   "choices": [
+    "5%",
+    "14.4%",
+    "40%"
+   ],
+   "answer": "5%",
+   "why": "It was 14.4% in 2024. The figures cover custom chips in general, and Harry Foster of Siemens says this one should not be taken at face value.",
+   "source": "https://blogs.sw.siemens.com/verificationhorizons/2026/09/08/the-2026-functional-verification-study/"
+  }
+ ]
+}

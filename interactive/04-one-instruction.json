@@ -1,0 +1,135 @@
+{
+ "kind": "flow",
+ "title": "One instruction, from fetch to completion, in the BOOM core",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Predict the next address",
+   "text": "BOOM must choose it before it knows where a branch will go. It guesses twice, the second time with a more complex predictor that needs longer. The chart leaves out what happens after a wrong branch guess, or after a load that read memory too early.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Fetch",
+   "text": "The fetched instruction joins a queue.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Decode",
+   "text": "The instruction becomes one or more internal operations, called micro-operations.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Rename",
+   "text": "Each register name is mapped to one of the core’s physical registers. Conflicts that came only from reused names disappear.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Does the operation have all its inputs?",
+   "text": "If several operations are ready together, BOOM’s age-ordered queue goes by their order in the program.",
+   "next": [
+    {
+     "to": "g",
+     "label": "Yes"
+    },
+    {
+     "to": "f",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Stay in the issue queue",
+   "text": "A later operation that has its inputs can overtake this one.",
+   "picture": "../visuals/04-lesson-overtake.svg",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Execute",
+   "text": "A result can skip the register file and reach the next operation directly, over a bypass network. For a load or a store, this step produces the memory address.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Is the instruction at the oldest end of the reorder buffer?",
+   "text": "The reorder buffer keeps the program order of every unfinished instruction. Instructions leave only from its oldest end.",
+   "next": [
+    {
+     "to": "j",
+     "label": "Yes"
+    },
+    {
+     "to": "i",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "Wait in the reorder buffer",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "title": "Does it have a fault or unfinished work?",
+   "text": "An instruction with either one cannot leave.",
+   "next": [
+    {
+     "to": "k",
+     "label": "Neither"
+    },
+    {
+     "to": "i",
+     "label": "Unfinished work"
+    },
+    {
+     "to": "l",
+     "label": "A fault"
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "title": "Commit",
+   "text": "The result becomes final. All results do so in program order, so a programmer can reason as if each instruction had waited its turn."
+  },
+  {
+   "id": "l",
+   "title": "Throw away the contents of the pipeline",
+   "text": "BOOM does this only when every earlier instruction has committed."
+  }
+ ]
+}

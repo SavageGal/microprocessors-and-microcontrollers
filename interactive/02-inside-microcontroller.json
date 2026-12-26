@@ -1,0 +1,61 @@
+{
+ "kind": "diagram",
+ "title": "The blocks of a microcontroller",
+ "picture": "../visuals/02-lesson-blocks.svg",
+ "parts": [
+  {
+   "x": 10.6,
+   "y": 15.8,
+   "name": "Processor core",
+   "text": "Runs the program. In the TMS1000 of 1974 it was a 4-bit design. A 2009 article from the firm Embedded Labs counted over 50 architectures on the market in 2007. By its count, even the largest vendor held no more than 5% of the market. In many families, makers’ own designs gave way to shared, licensed ones."
+  },
+  {
+   "x": 41.7,
+   "y": 15.8,
+   "name": "Program memory",
+   "text": "Holds the program. The TMS1000 had 1 KB, written in the factory. Later kinds, such as EPROM, EEPROM and flash, can be rewritten. ST’s STM32N6 has no flash on the chip at all."
+  },
+  {
+   "x": 72.8,
+   "y": 15.8,
+   "name": "RAM",
+   "text": "Holds the values that the program is working on. The TMS1000 had 32 bytes, and the STM32N6 has 4.2 MB. A guess, worked out from those two figures: that is more than 130,000 times as much."
+  },
+  {
+   "x": 10.6,
+   "y": 45.8,
+   "name": "Timers",
+   "text": "Keep time for the program. Intel’s 8051 of 1980 had two, each 16 bits wide. John Wharton, whose proposal became the 8051, recalled a demand for timers and for a serial port, in a 2008 oral history that Steven Leibson quotes."
+  },
+  {
+   "x": 41.7,
+   "y": 45.8,
+   "name": "Serial port",
+   "text": "Sends and receives data one bit after another. The one in the 8051 is called a UART. Jan Waclawek, who wrote a history of the 8051, mentions many cheaper microcontrollers without one as late as the 2000s."
+  },
+  {
+   "x": 72.8,
+   "y": 45.8,
+   "name": "Analog-to-digital converter (ADC)",
+   "text": "Turns a voltage into a number that the program can use. Motorola’s 68HC11, which Carleton University dates to 1984, had one with eight channels. A guess: control work with analog sensors asked for it."
+  },
+  {
+   "x": 10.6,
+   "y": 75.8,
+   "name": "Motor pulses (PWM)",
+   "text": "Makes the pulses that drive a motor. On TI’s TMS320F240 of 1997 this block shared the chip with flash and an ADC, even though TI announced the part as a signal processor."
+  },
+  {
+   "x": 41.7,
+   "y": 75.8,
+   "name": "CAN, USB and radio",
+   "text": "Links to other machines. CAN is a network that began with the needs of cars. Philips’s P8xC592, with a data sheet of 1996, joined a CAN controller to an 8051-type microcontroller. Philips’s chip business became NXP in 2006. Atmel’s AT91SAM7S of 2004 had USB. Chipcon’s CC2430, announced in September 2005, had a 2.4 GHz radio."
+  },
+  {
+   "x": 72.8,
+   "y": 75.8,
+   "name": "Security and NPU",
+   "text": "Two of the latest additions. In Microchip’s SAM L11, announced in June 2018, the hardware walls the application off from certified code. The neural processing unit (NPU) in ST’s STM32N6 runs trained machine-learning models. Volume supply of that chip began in December 2024."
+  }
+ ]
+}

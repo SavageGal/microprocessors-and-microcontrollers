@@ -1,0 +1,49 @@
+{
+ "kind": "diagram",
+ "title": "A transistor cut open",
+ "picture": "../visuals/03-lesson-transistor-cut.svg",
+ "parts": [
+  {
+   "x": 50,
+   "y": 22.5,
+   "name": "Gate",
+   "text": "The electrode that controls the switch. It never touches the silicon. In an n-channel transistor like this one, a positive voltage on it draws in electrons. The threshold voltage is the gate voltage at which the channel forms."
+  },
+  {
+   "x": 37.8,
+   "y": 44.2,
+   "name": "Oxide",
+   "text": "The insulator between the gate and the silicon. In the simple picture, no steady current passes through it. On leading chips it was cut from about 100 nm to 1.2 nm, and electrons do get through a film that thin. A nanometer (nm) is a millionth of a millimeter."
+  },
+  {
+   "x": 60,
+   "y": 52.2,
+   "name": "Channel",
+   "text": "While the switch is on, the surface of the p-type silicon behaves as n-type. This layer, about 10 nm thick, joins the source to the drain. The current is highest when the channel is wide and short."
+  },
+  {
+   "x": 21.1,
+   "y": 55.8,
+   "name": "Source",
+   "text": "One of the two ends that the channel joins. It is n-type silicon. Phosphorus atoms, for example, make silicon n-type, because they release electrons that can move."
+  },
+  {
+   "x": 78.9,
+   "y": 55.8,
+   "name": "Drain",
+   "text": "The other end. If it sits close to the source, its voltage helps carriers over an energy barrier that only the gate should control. Because of this, a shorter transistor turns on at a lower gate voltage."
+  },
+  {
+   "x": 21.1,
+   "y": 78.3,
+   "name": "Junction",
+   "text": "The dark teal band. Where p-type meets n-type silicon, carriers spread across the boundary and leave a zone with almost none. Biased in the blocking direction, it keeps the source and drain from shorting to the silicon around them. Some current still gets through."
+  },
+  {
+   "x": 50,
+   "y": 75,
+   "name": "Deeper silicon",
+   "text": "The gate barely reaches this far down. In a short, flat transistor the drain voltage can pull current through here, so the device leaks even when it is off. A guess: the later shapes follow one rule, which is to leave no silicon far from the gate."
+  }
+ ]
+}

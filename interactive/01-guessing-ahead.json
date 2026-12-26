@@ -1,0 +1,78 @@
+{
+ "kind": "flow",
+ "title": "How guessing ahead became a security hole",
+ "steps": [
+  {
+   "id": "a",
+   "title": "The program reaches a branch",
+   "text": "There are two possible paths.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "The processor guesses one and runs ahead",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Was the guess right?",
+   "next": [
+    {
+     "to": "d",
+     "label": "Yes"
+    },
+    {
+     "to": "e",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Keep the results",
+   "text": "Time is saved."
+  },
+  {
+   "id": "e",
+   "title": "Throw the work away",
+   "text": "Take the other path.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Traces stay in the cache",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "2018: Spectre",
+   "text": "Researchers showed that secrets can be read from those traces.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Repairs follow",
+   "text": "They cost speed."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "kind": "flow",
+ "title": "One die, from the finished wafer to the last tests",
+ "steps": [
+  {
+   "id": "a",
+   "title": "The lanes of the wafer are tested",
+   "text": "The wafer acceptance test measures test structures in the lanes that will be cut, not the products. It comes before the cutting. That it stands ahead of the next test is only a reading order, and the chart leaves out what follows a bad result. This account of the wafer tests follows Averroes, which sells inspection software to chip factories.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Wafer probe: does this die pass?",
+   "text": "This test measures the die itself, before the wafer is cut.",
+   "next": [
+    {
+     "to": "d",
+     "label": "Yes"
+    },
+    {
+     "to": "c",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "It is not packaged",
+   "text": "Finding a bad die before packaging saves money, because nobody then pays to package it."
+  },
+  {
+   "id": "d",
+   "title": "The wafer is cut along the lanes",
+   "text": "A blade, a laser or plasma etching can do this. By the account of KLA, which promotes the plasma method, the force of a blade may damage dies.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Does the company test again after cutting?",
+   "text": "Some do, because a die that passed on the wafer may have been cracked by the cutting.",
+   "next": [
+    {
+     "to": "f",
+     "label": "Yes"
+    },
+    {
+     "to": "g",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Is the die still good?",
+   "next": [
+    {
+     "to": "g",
+     "label": "Yes"
+    },
+    {
+     "to": "c",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "The die is packaged",
+   "text": "The aim is that only a “known good die” gets this far. Full proof can cost too much: Amy Leong of FormFactor, which makes probe cards, wrote in 2020 that testing every memory die completely before stacking often does not pay.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "The packaged part is tested",
+   "text": "Final test measures the packaged part. Burn-in and, for some chips, a system-level test are further checks. The chart leaves out their order and what happens to a part that fails."
+  }
+ ]
+}

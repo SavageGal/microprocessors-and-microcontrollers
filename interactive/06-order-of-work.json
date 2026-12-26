@@ -1,0 +1,70 @@
+{
+ "kind": "timeline",
+ "title": "Making a chip in ten steps, three of them repeated",
+ "events": [
+  {
+   "date": "Step 1",
+   "title": "Hand over the design and make the masks",
+   "text": "A foundry, a company that makes chips others designed, first gives the designer files that say what its process, its way of making chips, can build. The designer answers with a layout. From this come the masks, which work rather like photographic negatives: chips are copied from them. An industry survey reported in 2017 found that writing the average mask took 6.8 hours.",
+   "source": "https://semiengineering.com/next-gen-mask-writer-race-begins"
+  },
+  {
+   "date": "Step 2",
+   "title": "Turn sand into a wafer",
+   "text": "Carbon strips the oxygen from quartz sand. The silicon that comes out is too dirty for electronics, so it is turned into a compound that can be cleaned, and then into solid silicon again. This is melted. A small seed crystal is raised slowly out of the melt, and new crystal grows on it. The crystal is sliced into wafers, typically about 8 or 12 inches wide, and one side is polished like a mirror.",
+   "picture": "../visuals/06-lesson-crystal.svg",
+   "source": "https://www.mks.com/n/crystal-silicon-wafer-manufacturing"
+  },
+  {
+   "date": "Step 3",
+   "title": "Repeat a short list of operations",
+   "text": "This is not a single event: it recurs throughout steps 5 and 6. The list is short: add a film, print a pattern, etch some material away, implant, polish, clean and measure. Implanting means firing ions into the silicon. A chip has dozens of layers and goes through steps like these hundreds of times.",
+   "source": "https://www.asml.com/en/news/stories/2021/semiconductor-manufacturing-process-steps"
+  },
+  {
+   "date": "Step 4",
+   "title": "Print features finer than the wavelength",
+   "text": "This too recurs throughout steps 5 and 6. With light of 193 nm, and water between lens and wafer, ASML quotes lines 38 nm wide. Beyond that, one exposure, one projection of the mask’s pattern onto the wafer, is not enough: extra steps can turn one line into two, as in the picture. The other way is extreme ultraviolet (EUV) light, with a wavelength of 13.5 nm. ASML gives its EUV machines of the older type a resolution of 13 nm. In 2019 the research center imec put the practical limit of a single exposure higher, at 15 to 16 nm.",
+   "picture": "../visuals/06-lesson-spacers.svg",
+   "source": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+  },
+  {
+   "date": "Step 5",
+   "title": "Build the transistors",
+   "text": "The order here follows one TSMC patent on a FinFET, a transistor built on fins of silicon. In a transistor, the gate switches the current between the source and the drain. Trenches are cut so that fins stand between them. A stand-in gate is laid across, and the source and drain are grown in the fins. The stand-in is then etched away, and an insulator and the real gate take its place. Intel’s engineers had a reason to add the gate metal late: some metals may not survive the heating that the source and drain need.",
+   "source": "https://patents.google.com/patent/US11862638B2/en"
+  },
+  {
+   "date": "Step 6",
+   "title": "Add contacts and wiring",
+   "text": "Contacts link the transistors to the wiring above. In a common form, each is a small hole filled with tungsten. Then comes the wiring, up to 15 metal layers by imec’s count of 2020. Copper wiring works backward: the insulator is cut into the shape of the wires, a barrier goes in to keep copper out of it, and copper then fills the cuts. By imec’s account this method was introduced in chips in 1997.",
+   "picture": "../visuals/06-lesson-copper-wire.svg",
+   "source": "https://www.imec-int.com/en/articles/view-logic-technology-roadmap"
+  },
+  {
+   "date": "Step 7",
+   "title": "Watch defects, yield and time",
+   "text": "Again not a single event: it goes on throughout steps 5 and 6. A die is one of the separate chips on a wafer, and yield is the share of dies that meet their specification. A 2017 article gave 1 to 1.5 days per mask layer as the average. In the same article one researcher, Robert Leachman of UC Berkeley, put the best factories at 0.8 days. Waiting was the largest single part of the time.",
+   "source": "https://semiengineering.com/battling-fab-cycle-times"
+  },
+  {
+   "date": "Step 8",
+   "title": "Test the wafer, cut it and sort the dies",
+   "text": "Two electrical tests come before the cutting, in the account of Averroes, which sells inspection software to chip factories. One measures test structures in the lanes between the dies. The other, wafer probe, tests the dies themselves. The wafer is then cut along the lanes by a blade, a laser or plasma etching. Cutting may crack a die, so some companies test again.",
+   "picture": "../visuals/06-lesson-lanes.svg",
+   "source": "https://averroes.ai/blog/wafer-probe-test"
+  },
+  {
+   "date": "Step 9",
+   "title": "Package the dies",
+   "text": "Fine metal wires can connect a die. A 2020 article, citing TechSearch, still found them in 75 to 80% of packages. A flip chip has bumps instead and is turned face down. Several dies can share a package, side by side or as a tower. As of January 2026, stacks of 12 memory dies were available, according to Hamed Gholami Derami of Brewer Science.",
+   "source": "https://semiengineering.com/the-next-advanced-packages"
+  },
+  {
+   "date": "Step 10",
+   "title": "Test the finished part",
+   "text": "Final test measures the packaged part. Burn-in stresses parts with raised voltage, heat or both, to catch those that would fail early in use. Some companies would gladly do without it, because of its price. Qualification asks a different question. It judges a type of product, not each part on its way to a customer.",
+   "source": "https://technav.ieee.org/topic/burn-in/"
+  }
+ ]
+}

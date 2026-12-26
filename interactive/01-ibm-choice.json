@@ -1,0 +1,59 @@
+{
+ "kind": "flow",
+ "title": "Why IBM’s PC used the Intel 8088",
+ "steps": [
+  {
+   "id": "a",
+   "title": "IBM wants more memory than 8-bit chips can address",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Is an 8-bit chip enough?",
+   "next": [
+    {
+     "to": "c",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "It must be a 16-bit design",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Is Motorola’s 68000 ready?",
+   "text": "It was still at the sample stage, writer Steven Leibson argues.",
+   "next": [
+    {
+     "to": "e",
+     "label": "Not yet"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "The choice is Intel’s 8086 family",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "The 8088 wins",
+   "text": "Its narrower 8-bit data bus makes memory and logic cheaper, Bradley writes."
+  }
+ ]
+}

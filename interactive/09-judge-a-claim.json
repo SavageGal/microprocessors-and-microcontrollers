@@ -1,0 +1,139 @@
+{
+ "kind": "flow",
+ "title": "How to judge a claim about a quantum chip, with examples as of December 2026",
+ "steps": [
+  {
+   "id": "a",
+   "title": "What was measured?",
+   "text": "Claims about quantum chips can be about very different things. Here are four.",
+   "next": [
+    {
+     "to": "b",
+     "label": "Speed against ordinary computers"
+    },
+    {
+     "to": "c",
+     "label": "The accuracy of the chip"
+    },
+    {
+     "to": "d",
+     "label": "A number of qubits"
+    },
+    {
+     "to": "e",
+     "label": "Nothing yet: a plan or a calculation"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Ask which ordinary method it was compared with",
+   "text": "Example: in 2019 Google set 200 seconds on its Sycamore chip against an estimated 10,000 years on ordinary computers. In a reviewed paper posted in 2024, ordinary graphics chips were faster than Sycamore.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Accuracy is not speed",
+   "text": "Example: a preprint of December 2026 agreed with the signals of Google’s Quantum Echoes experiment, allowing for noise. The same preprint also needed only seconds on four graphics chips for each circuit, against two hours on Google’s chip.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Ask what was counted",
+   "text": "Are the qubits physical or logical, and were bad runs thrown away? Example: in September 2026 Infleqtion announced 30 logical qubits from 80 physical ones. Runs that failed a check were discarded, the analyst Marin Ivezic writes.",
+   "picture": "../visuals/09-lesson-discard.svg",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Keep it apart from results",
+   "text": "Example: in October 2026 Alice & Bob calculated that 22,593 of its “cat” qubits, a superconducting kind, could break one kind of encryption, RSA with 2,048-bit keys, in 3.14 days. The conditions: the qubits never flip between 0 and 1, and a correction cycle takes 1 microsecond. It is a calculation, not a demonstration, and no reviewed version was found."
+  },
+  {
+   "id": "f",
+   "title": "Was the work reviewed by other scientists?",
+   "text": "A preprint has not been reviewed, or not yet. A company’s own web post or press release is not a review either.",
+   "next": [
+    {
+     "to": "g",
+     "label": "Yes"
+    },
+    {
+     "to": "h",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Good, but not the last word",
+   "text": "The claim is still the maker’s own. IBM’s result of 2023 was in the journal Nature. A reviewed paper of 2024 then found an ordinary method more accurate, for the quantities tested.",
+   "next": [
+    {
+     "to": "i"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Say so beside the claim",
+   "text": "Example: IBM said in July 2026 that it had three cases of quantum advantage, with partners. The phrase means that a quantum computer beats ordinary ones. The three papers were not yet reviewed, and by December 2026 two of the three experiments had been simulated on ordinary computers.",
+   "next": [
+    {
+     "to": "i"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "Has anyone challenged it?",
+   "next": [
+    {
+     "to": "j",
+     "label": "Yes"
+    },
+    {
+     "to": "k",
+     "label": "None found"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "title": "Read both sides",
+   "text": "Example: a Science paper of 2026 challenged a claim by D-Wave. D-Wave replied in May 2026 that this work left out the hardest cases, so that its own result stands.",
+   "next": [
+    {
+     "to": "l"
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "title": "Finding none proves little",
+   "text": "Example: Quantinuum says that ordinary computers cannot come near to simulating the random circuits of its machine Helios. Neither a challenge to that claim nor independent support for it was found, as of December 2026.",
+   "next": [
+    {
+     "to": "l"
+    }
+   ]
+  },
+  {
+   "id": "l",
+   "title": "Last question: does it do something useful?",
+   "text": "In December 2026 no independently confirmed case was found of useful work that only a quantum computer could do."
+  }
+ ]
+}

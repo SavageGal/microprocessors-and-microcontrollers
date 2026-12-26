@@ -1,0 +1,97 @@
+{
+ "kind": "flow",
+ "title": "Program memory: from the factory to the field",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Mask ROM: the chip factory writes the program",
+   "text": "The starting point, as in the TMS1000. The bill: a factory version for each use. The arrows in this chart are not a list of dates.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "EPROM: the developer writes it, and can erase it",
+   "text": "Ultraviolet light does the erasing. A prototype no longer needs a factory mask. The bill: an expensive window, made of quartz.",
+   "picture": "../visuals/02-lesson-window.svg",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "One-time programmable: the customer writes it once",
+   "text": "There is no window, so the price is lower. The bill: no second chance.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "EEPROM: the developer rewrites it electrically",
+   "text": "The ultraviolet lamp is gone. Microchip’s PIC16C84 of 1993 worked this way.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Flash: the developer writes it, or the product itself",
+   "text": "The program can be changed quickly. The bill: until about 2001, a higher price than one-time memory.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Must the program change after the product is sold?",
+   "text": "In 2018 consultant Jacob Beningo argued that nearly every product needs this.",
+   "next": [
+    {
+     "to": "g",
+     "label": "No"
+    },
+    {
+     "to": "h",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "The program stays as it is"
+  },
+  {
+   "id": "h",
+   "title": "A bootloader puts the new program into flash",
+   "text": "The bootloader is a second program on the chip. Beningo warns that writing your own is real work. For updates over USB, he suggests a chip whose ROM already holds one.",
+   "picture": "../visuals/02-lesson-bootloader.svg",
+   "next": [
+    {
+     "to": "i"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "The product has been updated in the field",
+   "text": "The bill (a guess): a route that lets the maker replace the program can let an attacker do so.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  }
+ ]
+}

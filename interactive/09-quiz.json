@@ -1,0 +1,94 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself: quantum chips, as of December 2026",
+ "questions": [
+  {
+   "question": "What do you get when you read one qubit?",
+   "choices": [
+    "Its two weights",
+    "A single 0 or 1",
+    "Both 0 and 1 at once"
+   ],
+   "answer": "A single 0 or 1",
+   "why": "Reading forces the qubit into one state. You never see the weights.",
+   "source": "https://www.nist.gov/quantum-information-science/quantum-computing-explained"
+  },
+  {
+   "question": "How does a quantum program make a right answer likely?",
+   "choices": [
+    "It tests every answer and reports the best",
+    "It copies the state and compares the copies",
+    "Its gates make the wrong answers lose their weight"
+   ],
+   "answer": "Its gates make the wrong answers lose their weight",
+   "why": "The routes to a wrong answer have to cancel. If all answers had equal weight, a reading would pick one blindly.",
+   "source": "https://www.quantamagazine.org/why-is-quantum-computing-so-hard-to-explain-20210608/"
+  },
+  {
+   "question": "What is a logical qubit?",
+   "choices": [
+    "One protected qubit, held jointly by a group of physical qubits",
+    "Any qubit in a chip that has been switched on",
+    "An ordinary bit in the decoder"
+   ],
+   "answer": "One protected qubit, held jointly by a group of physical qubits",
+   "why": "In Google’s experiment, published in 2025, 101 physical qubits stored one logical qubit.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2408.13687"
+  },
+  {
+   "question": "Why can extra qubits check for errors without spoiling the stored state?",
+   "choices": [
+    "They work on an exact copy of the state",
+    "The checks show that an error happened, but not the state",
+    "They check only after the calculation has ended"
+   ],
+   "answer": "The checks show that an error happened, but not the state",
+   "why": "An exact copy is impossible for a state that you do not know. The checks are repeated again and again.",
+   "source": "https://ar5iv.labs.arxiv.org/html/0905.2794"
+  },
+  {
+   "question": "What did Google’s Willow result, published in Nature in 2025, show?",
+   "choices": [
+    "A stored logical qubit that improves as the code grows",
+    "Two logical qubits that calculate without errors",
+    "A code-breaking machine at work"
+   ],
+   "answer": "A stored logical qubit that improves as the code grows",
+   "why": "It is about storing a state, not calculating with it. A Chinese team later saw the same effect on its own chip.",
+   "source": "https://arxiv.org/abs/2408.13687"
+  },
+  {
+   "question": "A study confirms the accuracy of a quantum chip. What does that say about the maker’s claim that the chip is faster than ordinary computers?",
+   "choices": [
+    "It proves the claim",
+    "It disproves the claim",
+    "Nothing, because speed is a separate question"
+   ],
+   "answer": "Nothing, because speed is a separate question",
+   "why": "One reviewed paper of 2024 supported the accuracy of Google’s Sycamore. In another reviewed paper, posted in 2024, graphics chips were faster than Sycamore.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2212.04749"
+  },
+  {
+   "question": "How does an annealing machine differ from the other machines in this lesson?",
+   "choices": [
+    "It works without gates and looks for an answer of low energy",
+    "It is an ordinary computer that simulates qubits",
+    "It uses only logical qubits"
+   ],
+   "answer": "It works without gates and looks for an answer of low energy",
+   "why": "The problem is written into the machine as settings. It should finish at the lowest energy or close to it.",
+   "source": "https://docs.dwavequantum.com/en/latest/quantum_research/quantum_annealing_intro.html"
+  },
+  {
+   "question": "Alice & Bob gave a figure in October 2026 for breaking RSA-2048 encryption. What kind of figure is it?",
+   "choices": [
+    "The result of a demonstration",
+    "A calculation that holds only under certain conditions",
+    "The number of qubits in a machine on sale"
+   ],
+   "answer": "A calculation that holds only under certain conditions",
+   "why": "It assumes qubits that never flip between 0 and 1, and correction cycles of 1 microsecond.",
+   "source": "https://arxiv.org/abs/2610.37839"
+  }
+ ]
+}

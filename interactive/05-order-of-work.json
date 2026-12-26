@@ -1,0 +1,94 @@
+{
+ "kind": "timeline",
+ "title": "The work in fourteen steps, in reading order",
+ "events": [
+  {
+   "date": "Step 1",
+   "title": "Turn needs into numbers",
+   "text": "For its RP2040, launched in January 2021, Raspberry Pi named three aims: a price that shuts nobody out, fast whole-number arithmetic and adaptable pins. Needs like these end up as numbers. TI, for example, states 1.0 µA in standby with a timer running for its MSPM0L1306.",
+   "source": "https://www.raspberrypi.com/news/raspberry-pi-silicon-pico-now-on-sale/"
+  },
+  {
+   "date": "Step 2",
+   "title": "Plan a family and reuse blocks",
+   "text": "By TI’s own description of July 2025, its MSPM0 parts match pin for pin across eight package options, and software carries over between three speed grades. A guess: a customer can then change memory size or speed late without a new board. Blocks are reused too. Raspberry Pi says that RP2350 took over RP2040’s memories, among other parts.",
+   "source": "https://www.ti.com/document-viewer/lit/html/SLAT162B/GUID-045BFC39-C1C0-4758-9F78-4998FDBC7B53"
+  },
+  {
+   "date": "Step 3",
+   "title": "Choose a core with predictable timing",
+   "text": "Arm’s Cortex-M0+ has a short pipeline of two stages. Arm’s Thomas Ensergueix wrote in 2013 that this lowers power, because a whole rank of registers disappears. The bill (a guess): A lower top clock speed, as each stage has more to do.",
+   "source": "https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/five-things-you-may-not-know-about-arm-cortex-m0"
+  },
+  {
+   "date": "Step 4",
+   "title": "Feed the core from slow flash",
+   "text": "When memory cannot deliver within one processor clock, the core sits out extra cycles, called wait states. TI’s MSPM0G3507-Q1 needs none up to 24 MHz, one up to 48 MHz and two up to 80 MHz. Three remedies are to read more bits at a time, read ahead and remember, or run code from RAM.",
+   "picture": "../visuals/05-lesson-wait-states.svg",
+   "source": "https://ti.com/document-viewer/MSPM0G3505-Q1/datasheet/GUID-XXXXXXXX-SF0T-XXXX-XXXX-000000372734"
+  },
+  {
+   "date": "Step 5",
+   "title": "Answer interrupts on time",
+   "text": "An interrupt is a request that the core answers with a piece of code, its handler. Arm’s Joseph Yiu gives 12 to 16 cycles for four Cortex-M cores, with memory that has no wait states. The bill: In one study of an open RISC-V core, 6 cycles instead of about 33 cost 10% more area than a version with a better interrupt controller alone. Its cycle counts come from simulation.",
+   "picture": "../visuals/05-lesson-latency.svg",
+   "source": "https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/beginner-guide-on-interrupt-latency-and-interrupt-latency-of-the-arm-cortex-m-processors"
+  },
+  {
+   "date": "Step 6",
+   "title": "Let peripherals work alone",
+   "text": "Waking the core for every small event costs time and energy. Nordic’s nRF52840 can link an event in one block to a task in another, with no processor involved. The other problem here is noise: the rest of the chip can spoil the readings of an ADC, the block that turns a voltage into a number.",
+   "source": "https://docs.nordicsemi.com/r/bundle/ps_nrf52840/page/ppi.html"
+  },
+  {
+   "date": "Step 7",
+   "title": "Plan clocks, reset and supply",
+   "text": "The ESP32 has two internal RC oscillators, one main crystal and an optional 32 kHz crystal. An RC oscillator is usually less exact than a crystal. A brown-out detector guards against a sagging supply: the designer chooses a voltage, and a drop past it brings a restart or an interrupt, in Microchip’s description.",
+   "source": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/clk_tree.html"
+  },
+  {
+   "date": "Step 8",
+   "title": "Decide how the chip sleeps",
+   "text": "TI’s MSPM0 switches itself off in steps, from sleep, where the processor’s clock stops, to shutdown, where the core regulator is off. The bill: A deeper sleep takes longer to leave.",
+   "picture": "../visuals/05-lesson-sleep.svg",
+   "source": "https://ti.com/document-viewer/lit/html/SLAAEO9/GUID-8CC1F699-5749-442D-9F12-DEA01D09CD52"
+  },
+  {
+   "date": "Step 9",
+   "title": "Share out the pins",
+   "text": "A guess: a small chip has more functions than pins, which is why they share. On TI’s MSPM0L1228-Q1, a switch at the pin selects a single digital function. The package sets the number of pins. RP2350A has 60, of which 30 are general-purpose, and RP2350B has 80, of which 48 are.",
+   "source": "https://ti.com/document-viewer/MSPM0L1228-Q1/datasheet/GUID-FD94ACD2-9EC9-47BF-8059-8CE66E5C5A91"
+  },
+  {
+   "date": "Step 10",
+   "title": "Build in security and safety",
+   "text": "For security, the ESP32 can check the signature of its next stage of code at start-up. The current scheme needs chip revision 3.0 or later and has to be switched on. For safety, a lockstep design gives the core a twin, and a separate circuit checks that the two agree. In Microchip’s AVR SD parts, a mismatch resets the chip.",
+   "picture": "../visuals/05-lesson-lockstep.svg",
+   "source": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/security/secure-boot-v2.html"
+  },
+  {
+   "date": "Step 11",
+   "title": "Write the software beside the chip",
+   "text": "This step overlaps with others, because such software can be written while the chip is being made. Raspberry Pi says it developed RP2040’s boot ROM on an FPGA, a chip whose circuits can be rearranged after it is made. The team could also write and try out its software on an FPGA copy of RP2040, although the copy ran at 48 MHz and the chip at 133 MHz. The team then spent several months on the development kit as mass production was being prepared.",
+   "source": "https://www.raspberrypi.com/news/the-journey-to-raspberry-silicon/"
+  },
+  {
+   "date": "Step 12",
+   "title": "Tell samples from finished parts",
+   "text": "TI marks early MSPM0 samples with an X and warns that they may not match the final electrical figures. Parts with the production mark have been fully characterized, the company says.",
+   "source": "https://www.ti.com/document-viewer/MSPM0L1305/datasheet/GUID-3F8C32B0-AD84-4262-BFE3-EAC8450A6B9D"
+  },
+  {
+   "date": "Step 13",
+   "title": "List the faults and revise the chip",
+   "text": "Raspberry Pi reported a design fault in the pads of A2, the version of RP2350 it had launched. In some cases an input pin could leak current. In July 2025 it announced a revised version, A4, whose slightly altered pads, it says, no longer have this leak. Espressif publishes an errata list, a list of known faults, for the ESP32.",
+   "source": "https://www.raspberrypi.com/news/rp2350-a4/"
+  },
+  {
+   "date": "Step 14",
+   "title": "Keep supplying it",
+   "text": "As of December 2026, Espressif promises the ESP32 for at least 15 years from January 2016. In a post of December 2025, ST commits to 10 years for STM32, renewed each year. A guess: such promises matter because a customer’s product may need requalifying if a chip disappears.",
+   "source": "https://www.espressif.com/en/products/longevity-commitment"
+  }
+ ]
+}

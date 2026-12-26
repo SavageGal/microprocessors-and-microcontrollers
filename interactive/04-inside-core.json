@@ -1,0 +1,79 @@
+{
+ "kind": "diagram",
+ "title": "A processor core and its caches",
+ "picture": "../visuals/04-lesson-core.svg",
+ "parts": [
+  {
+   "x": 12.4,
+   "y": 16.5,
+   "name": "Predict and fetch",
+   "text": "Chooses the next address before the core knows where a branch will go. BOOM, an open-source RISC-V core, guesses twice. Fetched instructions then join a queue, which is not drawn."
+  },
+  {
+   "x": 31.2,
+   "y": 16.5,
+   "name": "Decode",
+   "text": "Turns each instruction into one or more internal operations, called micro-operations. This is how BOOM does it, and other cores differ in detail."
+  },
+  {
+   "x": 50,
+   "y": 16.5,
+   "name": "Rename",
+   "text": "Programs reuse a small set of register names, which creates conflicts where no data is passed. BOOM maps each name to one of its physical registers, and these false conflicts disappear."
+  },
+  {
+   "x": 68.8,
+   "y": 16.5,
+   "name": "Issue queue",
+   "text": "An operation that still lacks an input stays here, and a later one can overtake it. If several are ready together, BOOM’s age-ordered queue goes by their order in the program."
+  },
+  {
+   "x": 87.6,
+   "y": 16.5,
+   "name": "Execute",
+   "text": "In BOOM a result can skip the register file and reach the next operation directly, over a bypass network, which is not drawn. For a load or a store, this step produces the memory address."
+  },
+  {
+   "x": 31.2,
+   "y": 43.7,
+   "name": "Reorder buffer",
+   "text": "Keeps the program order of every unfinished instruction, so that results become final in that order. In AMD’s Zen 5 it has 448 entries. In the three games that analyst Chester Lam tested, it ran full on many occasions. Not every link inside the core is drawn."
+  },
+  {
+   "x": 78.2,
+   "y": 43.7,
+   "name": "Physical registers",
+   "text": "Reaching a register takes about one cycle. On Zen 5, in the same three games, the integer registers were often the first thing to run short."
+  },
+  {
+   "x": 15.6,
+   "y": 78,
+   "name": "Address translation",
+   "text": "Programs use virtual addresses, and hardware converts them to physical ones. The translation lookaside buffer (TLB) is a cache for these translations. Ariane, an open RISC-V chip, has two, with 16 entries each. Translation has its own box here only to keep the map simple."
+  },
+  {
+   "x": 35.3,
+   "y": 78,
+   "name": "First-level cache",
+   "text": "Caches work because programs tend to come back to the same data, and to data stored beside it. For AMD’s Zen 4, writer Jason Patterson lists about 4 cycles for this level. The map does not show where a real chip puts each cache."
+  },
+  {
+   "x": 50,
+   "y": 78,
+   "name": "Second-level cache",
+   "text": "About 14 cycles in Patterson’s list for Zen 4. A guess: chips have several levels because a small cache is quick to answer and a large one misses less often."
+  },
+  {
+   "x": 64.7,
+   "y": 78,
+   "name": "Third-level cache",
+   "text": "About 49 cycles in Patterson’s list for Zen 4. In Intel’s Xeon 6 this cache has no single home: a network called a mesh joins the cores, and each core’s stop on it holds a slice."
+  },
+  {
+   "x": 84.5,
+   "y": 78,
+   "name": "Main memory",
+   "text": "Fetching from here takes several hundred cycles. The caches are there to hide that gap."
+  }
+ ]
+}

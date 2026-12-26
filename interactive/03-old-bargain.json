@@ -1,0 +1,94 @@
+{
+ "kind": "flow",
+ "title": "Why the old bargain failed",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Make the transistor smaller",
+   "text": "Halve its dimensions, for example, and it runs twice as fast.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "The rule: cut the voltage and the current to match",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Does the transistor turn off sharply enough for the voltage to fall further?",
+   "next": [
+    {
+     "to": "d",
+     "label": "Yes"
+    },
+    {
+     "to": "e",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "The power stays level",
+   "text": "A square millimeter of chip needs no more power than before, even with more transistors in it. Shrink again.",
+   "next": [
+    {
+     "to": "a"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Turning off has a floor",
+   "text": "To change the current tenfold takes at least about 60 mV of gate voltage at room temperature. No conventional bulk transistor gets that low. A millivolt (mV) is a thousandth of a volt.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "A lower threshold leaks more",
+   "text": "The threshold is the gate voltage that turns the transistor on. A guess, worked out from the floor: lowering it by 120 mV multiplies the off-state current by up to 100.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "The voltage stops falling",
+   "text": "Leakage helped to hold the threshold up. The supply voltage was about as low as transistors could work with.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Dennard’s rule fails",
+   "text": "IBM’s own history blames current leaking through ever smaller transistors, which turned into heat. Leakage warms the chip, and a warmer chip leaks more.",
+   "next": [
+    {
+     "to": "j"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "title": "Change the transistor itself",
+   "text": "Engineers changed its materials, then its shape, to win back control."
+  }
+ ]
+}

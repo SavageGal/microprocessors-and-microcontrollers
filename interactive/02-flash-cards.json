@@ -1,0 +1,142 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: how the microcontroller evolved",
+ "cards": [
+  {
+   "front": "What was TI’s TMS1802NC of 1971?",
+   "back": "A single chip for a calculator, with a processor, memory, and input and output. TI’s patent describes a ROM with room for 320 instructions.",
+   "hint": "History",
+   "source": "https://eejournal.com/article/a-history-of-early-microcontrollers-part-1-calculator-chips-came-first"
+  },
+  {
+   "front": "How did TI’s TMS1000 differ from a calculator chip?",
+   "back": "It was sold for general use. The 4-bit family was announced in 1974.",
+   "hint": "History",
+   "source": "https://www.computerhistory.org/siliconengine/general-purpose-microcontroller-family-is-announced/"
+  },
+  {
+   "front": "Why did Intel’s 8748 matter?",
+   "back": "The customer could erase its program memory and use it again. A prototype or a short production run no longer needed a factory mask.",
+   "hint": "History",
+   "source": "https://www.computerhistory.org/siliconengine/general-purpose-microcontroller-family-is-announced/"
+  },
+  {
+   "front": "What did an Intel 8048 do in the IBM PC?",
+   "back": "It scanned the keyboard.",
+   "hint": "History",
+   "source": "https://archive.org/stream/IBMPCIBM5150TechnicalReference6322507APR84/IBM%20PC%20IBM_5150_Technical_Reference_6322507_APR84_djvu.txt"
+  },
+  {
+   "front": "Who was the lead customer for Motorola’s MC6801?",
+   "back": "General Motors (GM). By Steven Leibson’s account, the multiply instruction was there for GM.",
+   "hint": "History",
+   "source": "https://eejournal.com/article/a-history-of-early-microcontrollers-part-5-the-motorola-6801"
+  },
+  {
+   "front": "What was General Instrument’s PIC1650?",
+   "back": "Steven Leibson dates it to 1976 and writes that it was to be the peripheral chip for the CP1600, a 16-bit processor. The maker’s own 1977 catalog sold it as an 8-bit single-chip microcomputer.",
+   "hint": "History",
+   "source": "https://eejournal.com/article/a-history-of-early-microcontrollers-part-9-the-general-instruments-pic1650"
+  },
+  {
+   "front": "Who won the legal dispute over the single-chip computer?",
+   "back": "Gary Boone. In June 1998 a United States appeals court decided the contest with Gilbert Hyatt in his favor.",
+   "hint": "History",
+   "source": "https://www.law.cornell.edu/patent/comments/96_1514.htm"
+  },
+  {
+   "front": "When was Arm’s Cortex-M3 announced?",
+   "back": "On October 19, 2004.",
+   "hint": "History",
+   "source": "https://us.design-reuse.com/news/8927/arm-cortex-m3-processor-performance-cost-applications.html"
+  },
+  {
+   "front": "What sets a microcontroller apart from a microprocessor system?",
+   "back": "Not the parts list, since both have a processor, ROM and RAM. It is the job: the work is small enough for one chip.",
+   "hint": "Ideas",
+   "source": "https://www.computerhistory.org/siliconengine/general-purpose-microcontroller-family-is-announced/"
+  },
+  {
+   "front": "Why is there no single first microcontroller?",
+   "back": "It depends on whether a chip sold for one purpose counts. If so, the answer is a calculator chip. If not, the sources used here point to TI’s TMS1000.",
+   "hint": "Ideas",
+   "source": "https://eejournal.com/article/a-history-of-early-microcontrollers-part-1-calculator-chips-came-first"
+  },
+  {
+   "front": "What bears on the long life of the 8051?",
+   "back": "Many suppliers with usually compatible versions (Jan Waclawek’s view), jobs that do not change, such as typing (John Wharton’s view), and a second life inside other chips, such as TI’s CC2540.",
+   "hint": "Ideas",
+   "source": "https://www.cpushack.com/Historyofthe8051.html"
+  },
+  {
+   "front": "What does a shared core give chip makers, and what does it take?",
+   "back": "A guess: it gives a processor that no single maker had to design, and takes away the core as a selling point.",
+   "hint": "Ideas"
+  },
+  {
+   "front": "Why does the benchmark ULPBench exist?",
+   "back": "Makers’ claims about low power need a common test. ULPBench, released in March 2014, measures ultra-low-power microcontrollers by one agreed method.",
+   "hint": "Ideas",
+   "source": "https://eembc.org/press/pressrelease/140304.htm"
+  },
+  {
+   "front": "What new problem may updates after sale have opened?",
+   "back": "A guess: a security problem. A route that lets the maker replace the program can let an attacker do so.",
+   "hint": "Ideas"
+  },
+  {
+   "front": "Why are 8-bit parts still sold?",
+   "back": "Wayne Freeman of Microchip, which sells them, named price and energy use in 2016. A guess: existing designs, proven code and known tools probably count for more.",
+   "hint": "Ideas",
+   "source": "https://www.electronicdesign.com/technologies/embedded/digital-ics/processors/microcontrollers/article/21802087/11-myths-about-8-bit-microcontrollers"
+  },
+  {
+   "front": "Mask ROM",
+   "back": "Program memory that is written in the chip factory.",
+   "hint": "Words",
+   "source": "https://archive.org/stream/bitsavers_intel80489sersManualJul78_18547955/9800270D_MCS-48_Family_Users_Manual_Jul78_djvu.txt"
+  },
+  {
+   "front": "EPROM",
+   "back": "Program memory that is erased with ultraviolet light, through a quartz window, and can then be used again.",
+   "hint": "Words",
+   "source": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/eprom.html"
+  },
+  {
+   "front": "One-time programmable (OTP)",
+   "back": "The customer writes the program once. The chip has no window, so its price is lower.",
+   "hint": "Words",
+   "source": "https://computerhistory.org/blog/pioneers-of-semiconductor-non-volatile-memory-nvm-the-first-four-decades/"
+  },
+  {
+   "front": "Bootloader",
+   "back": "A second program on the chip. Its task is to get the application into flash.",
+   "hint": "Words",
+   "source": "https://community.st.com/s/article/why-do-we-need-a-bootloader-in-a-microcontroller"
+  },
+  {
+   "front": "Bond-out chip",
+   "back": "A version of a processor made with extra connections, so that engineers could see inside it while it ran.",
+   "hint": "Words",
+   "source": "https://hackaday.com/2025/10/01/lost-techniques-cpu-in-circuit-emulation"
+  },
+  {
+   "front": "CAN",
+   "back": "Controller Area Network. Work began at Bosch in 1983, because cars needed something that no existing network offered.",
+   "hint": "Words",
+   "source": "https://www.can-cia.org/can-knowledge/history-of-can-technology"
+  },
+  {
+   "front": "NPU",
+   "back": "Neural processing unit. As Amazon Web Services defines it, its one job is inference, which means running a trained model.",
+   "hint": "Words",
+   "source": "https://aws.amazon.com/what-is/npu/"
+  },
+  {
+   "front": "RISC-V",
+   "back": "An instruction set that anyone may use without paying royalties.",
+   "hint": "Words",
+   "source": "https://riscv.org/about/"
+  }
+ ]
+}

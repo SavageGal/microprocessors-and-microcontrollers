@@ -1,0 +1,94 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself",
+ "questions": [
+  {
+   "question": "Why do factories check overlay as soon as the resist pattern exists?",
+   "choices": [
+    "A bad wafer can still be printed again",
+    "The dies have already been cut apart",
+    "The mask is used up after one wafer"
+   ],
+   "answer": "A bad wafer can still be printed again",
+   "why": "Overlay is how well one layer lines up with the layer beneath. At this point a wafer that fails can go back to printing.",
+   "source": "https://semiengineering.com/how-overlay-keeps-pace-with-euv-patterning/"
+  },
+  {
+   "question": "Which line width does ASML quote for printing with 193 nm light?",
+   "choices": [
+    "13 nm",
+    "38 nm",
+    "193 nm"
+   ],
+   "answer": "38 nm",
+   "why": "That is about a fifth of the wavelength. The 13 nm is ASML’s figure for its older type of EUV machine.",
+   "source": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+  },
+  {
+   "question": "In the TSMC patent on a FinFET, what happens to the stand-in gate?",
+   "choices": [
+    "It becomes the source and drain",
+    "It stays as the finished gate",
+    "It is etched away and replaced"
+   ],
+   "answer": "It is etched away and replaced",
+   "why": "An insulator and then the real gate electrode take its place.",
+   "source": "https://patents.google.com/patent/US11862638B2/en"
+  },
+  {
+   "question": "Why is copper wiring said here to work backward?",
+   "choices": [
+    "The insulator is cut to shape before the copper goes in",
+    "The wiring is made before the transistors",
+    "The wafer is cut into dies before it is wired"
+   ],
+   "answer": "The insulator is cut to shape before the copper goes in",
+   "why": "The cuts have the shape of the wires. Copper fills them, and polishing takes off the surplus.",
+   "source": "https://www.iue.tuwien.ac.at/phd/orio/node10.html"
+  },
+  {
+   "question": "What was the largest single part of a wafer’s time in the factory, by the 2017 article?",
+   "choices": [
+    "Printing",
+    "Waiting",
+    "Polishing"
+   ],
+   "answer": "Waiting",
+   "why": "The article gave 1 to 1.5 days per mask layer as the average, and waiting took the largest share.",
+   "source": "https://semiengineering.com/battling-fab-cycle-times"
+  },
+  {
+   "question": "What does the wafer acceptance test measure?",
+   "choices": [
+    "The packaged parts",
+    "The dies themselves",
+    "Test structures in the lanes"
+   ],
+   "answer": "Test structures in the lanes",
+   "why": "By the account of Averroes, it does not touch the products. Wafer probe tests the dies, and final test the packaged parts.",
+   "source": "https://averroes.ai/blog/wafer-probe-test"
+  },
+  {
+   "question": "What does the underfill below a flip chip do?",
+   "choices": [
+    "It carries the signals to the substrate",
+    "It shares out the stress on the joints",
+    "It melts to form the joints"
+   ],
+   "answer": "It shares out the stress on the joints",
+   "why": "Silicon and substrate expand by different amounts, which strains the outer joints. Underfill extends their fatigue life about tenfold.",
+   "source": "https://technav.ieee.org/topic/flip-chip-solder-joints/"
+  },
+  {
+   "question": "How many masks did Sam Geha of Cypress say, in 2018, that flash adds at 28 nm?",
+   "choices": [
+    "None",
+    "9 to 18",
+    "40 to 50"
+   ],
+   "answer": "9 to 18",
+   "why": "At 40 nm he put it at 8 to 13. Flash is an extra process inside the process.",
+   "source": "https://semiengineering.com/embedded-flash-scaling-limits"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "kind": "flow",
+ "title": "The life of a part, from announcement to last orders, with examples as of December 2026",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Announced",
+   "text": "The maker names the part and its plans. Infineon announced its Aurix RC1 in November 2026. The examples change along the way, so no single part is followed from start to end. Not every part has to pass every step in this order.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Sampling",
+   "text": "Trial parts are with customers. Three of ST’s new parts for vehicles and safety work, the STM32A4, A5 and A9, were at this stage in November 2026.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "In mass production",
+   "text": "Now the part is made in quantity. Nordic’s nRF54LS05A and nRF54LS05B had come this far by November 10, 2026.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "At the distributors",
+   "text": "This can come later than mass production. Nordic said on that same day that distributors would have the two parts only “soon”.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Years of supply",
+   "text": "Some makers promise a number of years. NXP names at least 10 or 15 years from launch, for products in its program.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Does something change?",
+   "text": "Two changes are shown here, both with an example from NXP. There can be others.",
+   "next": [
+    {
+     "to": "e",
+     "label": "No"
+    },
+    {
+     "to": "g",
+     "label": "Hardly anyone orders it"
+    },
+    {
+     "to": "h",
+     "label": "Its factory is sold"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "The promise may change",
+   "text": "NXP says that its promise may change if a product has had no substantial orders for 12 months."
+  },
+  {
+   "id": "h",
+   "title": "An old part may be dropped, not moved",
+   "text": "In August 2026 Nokia agreed to buy NXP’s site in Chandler, Arizona. NXP then gave notice that some older products made there would not move to another factory.",
+   "next": [
+    {
+     "to": "i"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "Last orders",
+   "text": "For the parts on NXP’s notice, customers can place last orders until August 6, 2027. MC908 and MC9S08 part numbers are among them. Whether NXP had promised these parts for a number of years was not looked up."
+  }
+ ]
+}

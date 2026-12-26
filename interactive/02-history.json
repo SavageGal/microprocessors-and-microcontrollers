@@ -1,0 +1,136 @@
+{
+ "kind": "timeline",
+ "title": "Fifty-five years in twenty-one steps",
+ "events": [
+  {
+   "date": "1971",
+   "title": "A calculator chip from TI",
+   "text": "Texas Instruments (TI) announced the TMS1802NC on September 17. It put a processor, memory, and input and output on one chip. TI’s patent describes a ROM with room for a program of 320 instructions. The open question: Does a chip sold for one purpose count as a microcontroller?",
+   "source": "https://eejournal.com/article/a-history-of-early-microcontrollers-part-1-calculator-chips-came-first"
+  },
+  {
+   "date": "1974",
+   "title": "TI TMS1000",
+   "text": "A 4-bit chip for general use. In volume it cost $2, or, by writer Steven Leibson’s account, $2 or $3. The bill: The program was fixed in the silicon, so each new use needed its own version from the factory.",
+   "picture": "../visuals/02-lesson-mask.svg",
+   "source": "https://www.computerhistory.org/siliconengine/general-purpose-microcontroller-family-is-announced/"
+  },
+  {
+   "date": "1976",
+   "title": "Intel 8048 and 8748",
+   "text": "Intel introduced its 8-bit MCS-48 family, one design with two kinds of program memory. The program of the 8048 was written in the factory. The 8748 had a memory called EPROM that the customer could erase and use again, so a prototype no longer needed a factory mask. By Steven Leibson’s reading of the engineers’ oral history, the 8748 came out first. The bill: An EPROM chip needs an expensive window, made of quartz.",
+   "picture": "../visuals/02-lesson-window.svg",
+   "source": "https://www.computerhistory.org/siliconengine/general-purpose-microcontroller-family-is-announced/"
+  },
+  {
+   "date": "1976",
+   "title": "PIC1650",
+   "text": "General Instrument had a 16-bit processor, the CP1600. Steven Leibson dates the PIC1650 to this year and writes that it was to be the processor’s peripheral chip. The maker’s own 1977 catalog already sold it as an 8-bit single-chip microcomputer. By the Computer History Museum’s account, the family did well in cheap consumer goods. Later: By Microchip Technology’s own account, it was spun off from General Instrument in 1989.",
+   "source": "https://eejournal.com/article/a-history-of-early-microcontrollers-part-9-the-general-instruments-pic1650"
+  },
+  {
+   "date": "1977",
+   "title": "Motorola MC6801",
+   "text": "Steven Leibson and the CPU Shack site both give this year, though CPU Shack notes that most sources say 1978. The lead customer was General Motors (GM). By Leibson’s account, the multiply instruction was there for GM, which government limits on pollution and fuel use had pushed toward a carburetor run by electronics. Later: Leibson puts GM’s use at 25,000 Motorola microcontrollers a day by the second half of 1980. No second source was found for that number.",
+   "source": "https://eejournal.com/article/a-history-of-early-microcontrollers-part-5-the-motorola-6801"
+  },
+  {
+   "date": "1980",
+   "title": "Intel 8051",
+   "text": "It had 4 KB of ROM, 128 bytes of RAM, two timers and a serial port. Intel licensed the design to other makers, and puts its own sales of the family at 100 million by the end of the first ten years. The weak spot: It was not quick. One instruction cycle took 12 ticks of the clock.",
+   "source": "https://intel.com/content/www/us/en/history/virtual-vault/articles/wrinkles-and-the-mcs-51.html"
+  },
+  {
+   "date": "1989",
+   "title": "Motorola 68332",
+   "text": "In April Motorola already had a 32-bit microcontroller of its own design. By its own reckoning, none had come earlier. Going to 32 bits did not need a processor shared between makers.",
+   "source": "https://www.techmonitor.ai/?p=247211"
+  },
+  {
+   "date": "1993",
+   "title": "Microchip PIC16C84",
+   "text": "An 8-bit part with EEPROM, a memory that can be erased without an ultraviolet lamp. Its lead designer, Rod Drake, said that users could now “change their code on the fly”. By IEEE Spectrum’s figures it cost under $5, and rival parts about four times as much. By the account of Jan Waclawek, who wrote a history of the 8051, Atmel put flash on an 8051, the 89C51, in the same decade.",
+   "source": "https://spectrum.ieee.org/chip-hall-of-fame-microchip-technology-pic-16c84-microcontroller"
+  },
+  {
+   "date": "1996",
+   "title": "Atmel AVR",
+   "text": "IEEE Spectrum gives this year for the first part sold, the AT90S8515. Atmel’s annual report for 1998 says that the family was announced in June 1997. The design grew out of the dissatisfaction of two students at a Norwegian university with existing microcontrollers. It is a RISC design, which uses a smaller set of instructions to gain efficiency. One of its aims was to be easy to program. Later: In April 2016 Microchip completed its purchase of Atmel.",
+   "source": "https://spectrum.ieee.org/chip-hall-of-fame-atmel-atmega8"
+  },
+  {
+   "date": "2001",
+   "title": "Flash can cost less",
+   "text": "Flash had been more expensive than memory that can be written only once. By November the gap could run the other way, by as much as 15%, according to Electronic Design’s report on Microchip’s flash parts.",
+   "source": "https://www.electronicdesign.com/technologies/embedded/digital-ics/article/21772574/pmos-technology-kicks-flash-mcu-price-below-otp"
+  },
+  {
+   "date": "2004",
+   "title": "Low power as a selling point",
+   "text": "In August TI was promoting its MSP430 with a standby current of 0.8 µA (millionths of an amp) at best, real-time clock included, and a wake-up in under six microseconds. The year shown is that of these figures. The catch: Figures like these are the makers’ own, and the test conditions may differ.",
+   "source": "https://phys.org/news/2004-08-texas-instruments-ultra-low-power-msp430-technology.html"
+  },
+  {
+   "date": "2004",
+   "title": "Arm Cortex-M3",
+   "text": "Chip makers could already license a 32-bit core, the ARM7TDMI. On October 19 Arm announced one meant for small controllers. By Arm’s account it had interrupt handling built in, and a single wire was enough for debugging. The bill (a guess): Makers lost the core as a selling point. In 2015 Trevor Martin of the tools firm Hitex saw them left to compete on peripherals.",
+   "picture": "../visuals/02-lesson-shared-core.svg",
+   "source": "https://us.design-reuse.com/news/8927/arm-cortex-m3-processor-performance-cost-applications.html"
+  },
+  {
+   "date": "2005",
+   "title": "Arduino",
+   "text": "Massimo Banzi taught at a design institute in Ivrea, Italy. He had been using the BASIC Stamp, and a working set of it cost around $100. Its replacement, Arduino, had a target price of $30. Atmel’s ATmega8 powered the early boards. Later: Sales had passed a quarter of a million by October 2011, clones aside.",
+   "source": "https://spectrum.ieee.org/the-making-of-arduino"
+  },
+  {
+   "date": "2006",
+   "title": "Luminary Micro",
+   "text": "In March Luminary Micro announced parts with the Cortex-M3 core, at prices from $1. The company called them the first anywhere in silicon. In May Electronic Design described them as “the first 32-bit microcontrollers based on the ARM Cortex-M3 processor”. Later: By a 2009 article from the firm Embedded Labs, the core had 28 licensees by March 2009, among them six of the world’s ten largest chip companies.",
+   "source": "https://us.design-reuse.com/news/12919/luminary-micro-32-bit-microcontrollers-1-00-launch-products-arm-cortex-m3-processor.html"
+  },
+  {
+   "date": "2009",
+   "title": "EFM32 Gecko",
+   "text": "In October Norway’s Energy Micro announced a low-power part with the Cortex-M3 core. The company claimed that existing microcontrollers needed four times as much energy. Later: In March 2014 the benchmark group EEMBC released ULPBench, one agreed way to measure ultra-low-power parts.",
+   "source": "https://design-reuse.com/news/21860/energy-micro-arm-microcontroller.html"
+  },
+  {
+   "date": "2010",
+   "title": "TI LaunchPad",
+   "text": "In June TI priced this MSP430 kit at $4.30, with a USB emulator, a tool for debugging, on the board. What changed (a guess): A tool that once needed a company budget became something a student could buy.",
+   "picture": "../visuals/02-lesson-kits.svg",
+   "source": "https://www.eejournal.com/article/20100623-07/"
+  },
+  {
+   "date": "2018",
+   "title": "Security in hardware",
+   "text": "In June Microchip announced the SAM L11 with Arm’s TrustZone, in which, by Microchip’s account, hardware walls the application off from certified code. Later: Law now pushes the same way. Reporting duties under the European Union’s Cyber Resilience Act began on September 11, 2026, and the whole act applies from December 11, 2027.",
+   "source": "https://www.elektormagazine.com/news/microchip-releases-first-32-bit-mcus-to-feature-robust-chip-level-security-and-arm-trustzone-technology?view=print"
+  },
+  {
+   "date": "2019",
+   "title": "RISC-V as the main core",
+   "text": "RISC-V is an instruction set that anyone may use without paying royalties. GigaDevice announced its GD32V series in August, and claims to have been first with a 32-bit general-purpose RISC-V microcontroller. The catch: Renesas makes a similar claim for parts of March 2024, which have a core of its own.",
+   "source": "https://www.gigadevice.com/about/news-and-event/news/gigadevice-unveils-the-gd32v-series-with-risc-v-core"
+  },
+  {
+   "date": "2022",
+   "title": "WCH CH32V003",
+   "text": "In October this 32-bit RISC-V part was reported at under 10 cents in quantity. A guess, worked out from the reported figures: It has 16 times the program memory of the TMS1000 for less than a twentieth of the price, before allowing for inflation.",
+   "source": "https://riscv.org/ecosystem-news/2022/10/10-cents-ch32v003-risc-v-mcu-offers-2kb-sram-16kb-flash-in-sop8-to-qfn20-packages-jean-luc-aufranc"
+  },
+  {
+   "date": "2024",
+   "title": "ST STM32N6",
+   "text": "Volume supply began in December. The chip has a neural processing unit (NPU), a block that runs trained machine-learning models, rated at up to 600 billion operations a second. The twist: It has no flash on the chip. A guess: Program memory outside the chip weakens the old definition of a microcontroller.",
+   "source": "https://www.eenewseurope.com/en/st-rolls-out-ai-microcontroller-family/"
+  },
+  {
+   "date": "2026",
+   "title": "New parts at the cheap end",
+   "text": "In March TI said that its MSPM0G5187 has an NPU, costs under $1 each when bought by the thousand, and is in production. In April Microchip announced a new 8-bit family, the PIC16F13276, which it quotes at $0.32 upward in volume.",
+   "source": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-03-10-ti-expands-microcontroller-portfolio-and-software-ecosystem-to-enable-edge-ai-in-every-device"
+  }
+ ]
+}
