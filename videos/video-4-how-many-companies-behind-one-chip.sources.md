@@ -28,5 +28,5 @@ Each fact comes from the checked daily read with the same number, and there from
 
 Looked up on December 24, 2026.
 
-Drawings: made for this topic, the same as in the lessons. Written with AI help, checked against quotations from its sources. The voice is a computer
-voice: Kokoro v1.0, voice af_heart, [Apache 2.0](https://huggingface.co/hexgrad/Kokoro-82M).
+Drawings: made for this topic, the same as in the lessons. Written with AI help. The facts come from notes that AI agents checked against quotations
+from their sources. The voice is a computer voice: Kokoro v1.0, voice af_heart, [Apache 2.0](https://huggingface.co/hexgrad/Kokoro-82M).

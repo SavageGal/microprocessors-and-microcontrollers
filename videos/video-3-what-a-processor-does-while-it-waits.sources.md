@@ -20,9 +20,9 @@ Each fact comes from the checked daily read with the same number, and there from
 | 6 | 1:37 | The processor takes no part, shown for Nordic's nRF52840 | [Nordic](https://docs.nordicsemi.com/r/bundle/ps_nrf52840/page/ppi.html) |
 | 7, 8 | 1:58 | A deeper sleep takes longer to leave | [DigiKey](https://www.digikey.com/en/articles/wakeup-time-as-a-low-power-specification) |
 | 7 | 1:58 | The order of the steps, from sleep to shutdown | The modes of TI's MSPM0: [TI](https://ti.com/document-viewer/lit/html/SLAAEO9/GUID-8CC1F699-5749-442D-9F12-DEA01D09CD52) |
-| 8 | 2:09 | A cache makes timing uneven | [Linux kernel documentation](https://docs.kernel.org/arch/arm/tcm.html) |
+| 8 | 2:10 | A cache makes timing uneven | [Linux kernel documentation](https://docs.kernel.org/arch/arm/tcm.html) |
 
 Looked up on December 23 and 24, 2026, and one detail about three TI chips on December 26.
 
-Drawings: made for this topic, the same as in the lessons. Written with AI help, checked against quotations from its sources. The voice is a computer
-voice: Kokoro v1.0, voice af_heart, [Apache 2.0](https://huggingface.co/hexgrad/Kokoro-82M).
+Drawings: made for this topic, the same as in the lessons. Written with AI help. The facts come from notes that AI agents checked against quotations
+from their sources. The voice is a computer voice: Kokoro v1.0, voice af_heart, [Apache 2.0](https://huggingface.co/hexgrad/Kokoro-82M).
